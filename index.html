@@ -431,6 +431,7 @@ button.slot:hover{opacity:1;border-color:var(--acc);color:var(--acc)}
 @keyframes su{from{transform:translateY(24px);opacity:.6}}
 .sheet.wide{max-width:1100px}
 .sheet.mid{max-width:800px}
+.sheet.sm{max-width:460px}
 .sh-h{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:0;background:var(--card);padding:18px 0 12px;z-index:3;border-bottom:1px solid var(--line);margin-bottom:6px}
 .sh-h h3{font-size:17px;font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sh-sec{font-size:13px;font-weight:700;margin:22px 0 4px;display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -588,6 +589,110 @@ button.slot:hover{opacity:1;border-color:var(--acc);color:var(--acc)}
 .note.ok{border-color:color-mix(in srgb,var(--pos) 40%,var(--line));background:var(--pos-s)}
 .ag-stbox{margin-bottom:18px}
 .ag-stbox:empty{display:none}
+
+/* ═════════ নতুন নকশা ২০২৬-১১-১৬: এক নিয়মে সব পাতা ═════════ */
+.s13{font-size:13px}
+.soft{display:inline-block;font-size:11.5px;font-weight:600;padding:0 8px;border-radius:99px;background:var(--card2);color:var(--ink3);border:1px solid var(--line)}
+.mdl.m-none{background:var(--card2);color:var(--ink3);border:1px dashed var(--line)}
+.btn.ico{width:38px;padding:0;height:38px}.btn.sm.ico{width:32px;height:32px}
+.btn{min-height:38px}.btn.sm{min-height:32px}.btn.xs{min-height:26px}
+.crumb{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink3);margin:0 0 14px}
+.crumb a:hover{color:var(--acc)}.crumb b{color:var(--ink2);font-weight:600}.crumb .ic{width:13px;height:13px}
+/* ⋯ মেনু */
+.dd{position:relative;display:inline-flex}
+.dd-m{display:none;position:absolute;top:calc(100% + 6px);left:0;min-width:220px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:var(--sh2);z-index:40}
+.dd.right .dd-m{left:auto;right:0}
+.dd.open .dd-m{display:block;animation:fi .12s}
+.dd-m button{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:9px 11px;border-radius:9px;font-size:13.5px;color:var(--ink2)}
+.dd-m button:hover{background:var(--hover);color:var(--ink)}
+.dd-m button.red{color:var(--neg)}
+.dd-m hr{border:0;border-top:1px solid var(--line);margin:5px 0}
+.dd.open>.btn{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
+/* প্রোফাইলের মাথা */
+.pv{overflow:visible}
+.pv-h{display:flex;gap:20px;align-items:flex-start;padding:22px 24px 20px}
+.pv-h .avbtn .av.lg{width:80px;height:80px;border-radius:22px;font-size:28px}
+.pv-h .g{flex:1;min-width:0}
+.pv-name{display:flex;align-items:center;gap:6px}
+.pv-name h2{font-size:25px;font-weight:700;line-height:1.25;letter-spacing:-.01em;overflow-wrap:anywhere}
+.pen{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;color:var(--ink3);flex:none}
+.pen:hover{background:var(--hover);color:var(--acc)}
+.pv .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px;color:var(--ink3);font-size:13.5px}
+.pv .meta .sep{opacity:.6}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 11px 0 6px;border-radius:9px;background:var(--card2);border:1px solid var(--line);font-size:12.5px;color:var(--ink2);max-width:260px}
+.chip span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip>.ic{margin-left:4px}
+.chip .pl{width:20px;height:20px;font-size:10px;border-radius:6px}
+a.chip:hover{border-color:color-mix(in srgb,var(--acc) 40%,var(--line));color:var(--ink)}
+.chip.add{border-style:dashed;background:none;color:var(--ink3);padding:0 11px}
+.chip.add:hover{color:var(--acc);border-color:var(--acc)}
+.pv-acts{display:flex;gap:8px;align-items:center;flex:none}
+.pv-s{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.pv-s .st{padding:15px 22px;border-left:1px solid var(--line);min-width:0;text-align:left;color:var(--ink)}
+.pv-s .st:first-child{border-left:0}
+.pv-s .st small{display:block;color:var(--ink3);font-size:12.5px}
+.pv-s .st b{display:block;font-size:18.5px;font-weight:700;margin-top:2px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pv-s .st>span{display:block;font-size:12.5px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pv-s .st .bar{height:5px;margin-top:8px}
+.home-s{margin-bottom:18px;border-top:1px solid var(--line)}
+.home-s .st{cursor:pointer;background:none;border-top:0;border-right:0;border-bottom:0}
+.home-s .st:hover{background:var(--hover)}
+.home-s .st:first-child{border-radius:var(--r) 0 0 var(--r)}.home-s .st:last-child{border-radius:0 var(--r) var(--r) 0}
+.home-s .st b{font-size:24px}
+/* প্রোফাইলের ট্যাব */
+.ptabs2{display:flex;gap:2px;margin:20px 0 16px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.ptabs2 button{padding:10px 16px;color:var(--ink3);font-weight:500;font-size:14px;border-bottom:2px solid transparent;margin-bottom:-1px;display:flex;gap:7px;align-items:center;white-space:nowrap}
+.ptabs2 button:hover{color:var(--ink)}
+.ptabs2 button.on{color:var(--ink);border-color:var(--acc);font-weight:600}
+.ptabs2 em{font-style:normal;font-size:11.5px;background:var(--card2);color:var(--ink3);border-radius:99px;padding:0 7px;min-width:20px;text-align:center}
+@media(min-width:1181px){.prof{grid-template-columns:minmax(0,1fr) 330px;gap:18px}}
+.nodeal{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.nodeal .g{flex:1;min-width:200px}.nodeal .muted{font-size:13px}
+/* চুক্তির কার্ড */
+.dc{margin-bottom:16px}
+.dc-h{display:flex;gap:14px;align-items:flex-start;padding:18px 22px 16px;flex-wrap:wrap}
+.dc-h .g{flex:1;min-width:240px}
+.dc-h h3{font-size:16.5px;font-weight:700;line-height:1.4;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dc-h .sub{color:var(--ink3);font-size:13px;margin-top:3px}
+.dc-h .acts{display:flex;gap:8px;align-items:center}
+.dc-n{padding:0 22px 14px}
+.dc-b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+.dc-b>div{padding:16px 22px;min-width:0}
+.dc-b>div+div{border-left:1px solid var(--line)}
+.dc-b h4{font-size:12.5px;color:var(--ink3);font-weight:600;margin-bottom:12px;display:flex;justify-content:space-between;gap:10px}
+.dc-b h4 span{font-weight:500}
+.dc-b h5{font-size:12px;color:var(--ink3);font-weight:600;margin:14px 0 4px}
+.dc-del .sc small{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px}
+.dc-del .chip{height:26px;font-size:12px}
+.dc-b .ki{border-top:1px solid var(--line);padding:9px 0}
+.dc-b .ki:first-of-type{border-top:0;padding-top:2px}
+.dc-b .ki.click{cursor:pointer;border-radius:8px}
+.dc-b .ki.click:hover .g{color:var(--acc)}
+.dc-f{display:flex;gap:8px;align-items:center;padding:12px 22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink3)}
+.dc-f.note-t{display:block;color:var(--ink2)}
+.past-dl{border-top:1px solid var(--line)}
+.past summary{display:flex;gap:8px;align-items:center}
+.past[open] summary .ic{transform:rotate(90deg)}
+/* ডান পাশ */
+.side-card h4{align-items:center}
+.side-card .lk{font-size:12.5px;color:var(--acc);font-weight:600}
+.side-card .kv b{max-width:60%;text-align:right}
+.ell{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fu{font-size:14.5px;font-weight:600}
+.note-t{font-size:13.5px;color:var(--ink2);white-space:pre-wrap;line-height:1.6}
+/* আজ */
+.clear{display:flex;gap:10px;align-items:center;padding:6px 20px 14px;color:var(--ink3);font-size:13.5px}
+.clear .ic{color:var(--pos)}
+/* তালিকা */
+.tb-c .wsub{display:flex!important;gap:8px;align-items:center;flex-wrap:wrap}
+.tb-c .wsub .pls .pl{width:18px;height:18px;font-size:9.5px;border-radius:5px}
+@media(max-width:1180px){.pv-s{grid-template-columns:1fr 1fr}.pv-s .st:nth-child(3){border-left:0}.pv-s .st:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:760px){
+  .pv-h{flex-wrap:wrap;padding:18px}.pv-acts{width:100%}.pv-acts>.btn{flex:1}
+  .dc-b{grid-template-columns:1fr}.dc-b>div+div{border-left:0;border-top:1px solid var(--line)}
+  .dc-h .acts{width:100%}.dc-h .acts>.btn{flex:1}
+  .pv-s .st{padding:12px 16px}.pv-s .st b{font-size:16px}
+}
 </style>
 </head>
 <body>
@@ -1241,7 +1346,40 @@ var BN = {
   "For an agreement made outside PR Desk (for example in Word) that the creator has signed and sent back.": "PR Desk-এর বাইরে (যেমন Word-এ) বানানো যে চুক্তিপত্রে ক্রিয়েটর সই করে ফেরত দিয়েছেন, তার জন্য।",
   "Not linked to a contract": "কোনো চুক্তির সাথে নয়",
   "Saved to Google Drive as \"… - SIGNED.pdf\" and shown as Signed in the list.": "Google Drive-এ \"… - SIGNED.pdf\" নামে জমা হবে, আর তালিকায় \"সই সম্পন্ন\" দেখাবে।",
-  "Signed agreement": "সই করা চুক্তিপত্র"
+  "Signed agreement": "সই করা চুক্তিপত্র",
+  /* নতুন নকশা */
+  "Active contracts": "চলতি চুক্তি",
+  "{0} creators": "{0} জন ক্রিয়েটর",
+  "Follow-up": "খোঁজ নেওয়া",
+  "Contract ends": "চুক্তি শেষ",
+  "Coming up": "সামনে যা আছে",
+  "{0}/{1} content": "{0}/{1} কনটেন্ট",
+  "info missing": "তথ্য বাকি",
+  "Change name": "নাম বদলান",
+  "Edit details": "তথ্য বদলান",
+  "Delete creator": "ক্রিয়েটর মুছুন",
+  "No content yet.": "এখনো কোনো কনটেন্ট নেই।",
+  "No agreement papers yet — make one, or add the signed copy of one made outside PR Desk.": "এখনো কোনো চুক্তিপত্র নেই — নতুন বানান, অথবা PR Desk-এর বাইরে বানানো চুক্তির সই করা কপি যোগ করুন।",
+  "Pick a date": "তারিখ বাছুন",
+  "none active now": "এখন কোনোটা চলছে না",
+  "none yet": "এখনো নেই",
+  "Ad proof": "বিজ্ঞাপনের প্রমাণ",
+  "months with proof": "যত মাসের প্রমাণ এসেছে",
+  "Content in {0}": "{0}-এর কনটেন্ট",
+  "paid so far": "এ পর্যন্ত দেওয়া",
+  "{0} due": "{0} বাকি",
+  "next {0} · {1}": "পরেরটা {0} · {1}",
+  "{0} paid so far": "এ পর্যন্ত {0} দেওয়া",
+  "All paid": "সব দেওয়া হয়েছে",
+  "ends {0}": "শেষ {0}",
+  "{0} active contracts": "{0}টা চুক্তি চলছে",
+  "Nothing written yet.": "এখনো কিছু লেখা হয়নি।",
+  "Nothing received yet.": "এখনো কিছু আসেনি।",
+  "{0} of {1} received": "{1}টার মধ্যে {0}টা এসেছে",
+  "{0} received": "{0}টা এসেছে",
+  "{0} paid · {1} due": "{0} দেওয়া · {1} বাকি",
+  "Contracts, content and payments stay linked — only the name changes.": "চুক্তি, কনটেন্ট আর টাকার হিসাব আগের মতোই জোড়া থাকবে — শুধু নাম বদলাবে।",
+  "Name changed": "নাম বদলানো হয়েছে"
 };
 
 /* কিস্তির নাম — পুরনো শিটে বাংলায় লেখা ("১ম কিস্তি", "পুরো টাকা (অগ্রিম)"), নতুনগুলো ইংরেজিতে; যে ভাষা চালু সেই ভাষায় দেখানো */
@@ -1738,10 +1876,12 @@ function homePage() {
   var w = new Date(), dname = WDAY[LANG][w.getDay()];
   var html = '<div class="top"><div class="grow"><h1>' + hi + (S.set.me ? ', ' + esc(String(S.set.me).replace(/^Md\.?\s*/i, '').split(' ')[0]) : '') + '</h1><p>' + dname + ', ' + dLong(td) + ' · ' + (tasks.length ? t('{0} tasks today', N(tasks.length)) : t('Nothing urgent today')) + '</p></div>' +
     '<div class="acts"><button class="btn" data-a="search-open">' + icon('search', 's') + t('Search') + '</button></div></div>';
-  html += '<div class="grid3">' +
-    '<button class="card kpi" data-a="jump" data-k="todo"><small>' + t("Today's tasks") + '</small><b>' + N(tasks.length) + '</b><div class="sub">' + t('{0} payments · {1} follow-ups · {2} content', N(pays.length), N(fus.length), N(cts.length + pfs.length)) + '</div></button>' +
-    '<button class="card kpi' + (overN ? ' bad' : '') + '" data-go="#payments"><small>' + t('Due this month') + '</small><b>' + tkS(mdAmt) + '</b><div class="sub">' + (overN ? t('{0} overdue', N(overN)) : t('{0} payments', N(monthDue.length))) + '</div></button>' +
-    '<button class="card kpi" data-go="#reports" data-tab="monthly"><small>' + t('Content received in {0}', MON[LANG][+cm.slice(5) - 1]) + '</small><b>' + N(gotM) + '</b><div class="sub">' + (expLeft ? t('{0} more expected from monthly contracts', N(expLeft)) : t('from all contracts')) + '</div></button></div>';
+  var actN = activeDeals().length;
+  html += '<div class="card pv-s home-s">' +
+    '<button class="st" data-a="jump" data-k="todo"><small>' + t("Today's tasks") + '</small><b>' + N(tasks.length) + '</b><span>' + (tasks.length ? t('{0} payments · {1} follow-ups · {2} content', N(pays.length), N(fus.length), N(cts.length + pfs.length)) : t('Nothing urgent today')) + '</span></button>' +
+    '<button class="st" data-go="#payments"><small>' + t('Due this month') + '</small><b' + (overN ? ' class="neg"' : '') + '>' + tkS(mdAmt) + '</b><span>' + (overN ? t('{0} overdue', N(overN)) : t('{0} payments', N(monthDue.length))) + '</span></button>' +
+    '<button class="st" data-go="#reports" data-tab="monthly"><small>' + t('Content received in {0}', MON[LANG][+cm.slice(5) - 1]) + '</small><b>' + N(gotM) + '</b><span>' + (expLeft ? t('{0} more expected from monthly contracts', N(expLeft)) : t('from all contracts')) + '</span></button>' +
+    '<button class="st" data-go="#contracts"><small>' + t('Active contracts') + '</small><b>' + N(actN) + '</b><span>' + t('{0} creators', N(S.partners.filter(function (p) { return stageOf(p) === 'active'; }).length)) + '</span></button></div>';
   var lim = S.open.todo ? 999 : 8, shown = 0;
   var sec = function (title, color, list, fn) {
     if (!list.length) return '';
@@ -1773,11 +1913,30 @@ function homePage() {
     });
   html += '<div class="two"><div class="card" id="todoCard"><div class="ch"><h3>' + t('To do today') + '</h3></div>' +
     (tasks.length ? todo + (tasks.length > 8 ? '<button class="more" data-a="more" data-k="todo">' + (S.open.todo ? t('Show less') : t('Show all {0}', N(tasks.length))) + '</button>' : '<div style="height:8px"></div>')
-      : empty('check', t('All clear — nothing to do today.'))) + '</div>' +
+      : '<div class="clear">' + icon('check') + '<span>' + t('All clear — nothing to do today.') + '</span></div>') + upcomingHtml() + '</div>' +
     '<div>' + (tidy.n ? '<div class="card tidy"><div class="g"><b>' + t('Tidy up old data') + '</b><small>' + t('{0} items from the old sheet still need a look — kept apart from today\'s tasks', N(tidy.n)) + '</small></div><button class="btn sm" data-go="#tidy">' + t('Open') + '</button></div>' : '') +
     '<div class="card"><div class="ch"><h3>' + t('Recent content') + '</h3><span class="grow"></span><a href="#reports" data-tab="monthly" data-go="#reports">' + t('All') + ' →</a></div>' +
-    (recent.length ? '<div class="rows">' + recent.map(function (c) { return contentRow(c); }).join('') + '</div>' : empty('inbox', t('No content logged yet.') + '<br>' + t('When someone delivers, press "Add content".'))) + '</div></div></div>';
+    (recent.length ? '<div class="rows">' + recent.map(function (c) { return contentRow(c); }).join('') + '</div>' : '<div class="clear" style="padding-top:0">' + icon('inbox') + '<span>' + t('No content logged yet.') + '</span></div>') + '</div></div></div>';
   return html;
+}
+
+/* সামনের ৩০ দিন — টাকা, খোঁজ, চুক্তি শেষ (আজকের তালিকায় যা নেই) */
+function upcomingHtml() {
+  var td = today(), wk = addDays(td, Math.max(7, num(S.set.remindDays))), end = addDays(td, 30), L = [];
+  S.pays.filter(function (k) { return payLive(k) && payOpen(k) && k.due && k.due > wk && k.due <= end; }).forEach(function (k) {
+    var d = S.D[k.did] || {}, p = S.P[d.pid] || {};
+    L.push({ d: k.due, h: '<div class="row click" data-a="pay-open" data-id="' + esc(k.id) + '">' + dateBox(k.due) + '<div class="g"><div class="t">' + esc(p.name || d.title || '') + '</div><div class="s">' + esc(lbl(k.label)) + ' · ' + rel(k.due) + '</div></div><b class="nw">' + tk(k.amount) + '</b></div>' });
+  });
+  S.partners.filter(function (p) { return p.next && p.next > td && p.next <= addDays(td, 14) && stageOf(p) !== 'dropped'; }).forEach(function (p) {
+    L.push({ d: p.next, h: '<div class="row click" data-go="#p/' + esc(p.id) + '">' + dateBox(p.next) + '<div class="g"><div class="t">' + esc(p.name) + '</div><div class="s">' + t('Follow-up') + (p.nextNote ? ' · ' + esc(p.nextNote) : '') + ' · ' + rel(p.next) + '</div></div></div>' });
+  });
+  activeDeals().filter(function (d) { return d.end && d.end >= td && d.end <= addDays(td, Math.max(30, num(S.set.endWarn) || 30)); }).forEach(function (d) {
+    var p = S.P[d.pid] || {};
+    L.push({ d: d.end, h: '<div class="row click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '">' + dateBox(d.end, 'warn') + '<div class="g"><div class="t">' + esc(p.name || '') + '</div><div class="s">' + t('Contract ends') + ' · ' + esc(d.title) + ' · ' + rel(d.end) + '</div></div></div>' });
+  });
+  if (!L.length) return '';
+  L.sort(function (a, b) { return a.d < b.d ? -1 : 1; });
+  return '<div class="grp" style="margin-top:4px"><span class="dot" style="background:var(--ink3)"></span>' + t('Coming up') + '<span class="c">' + N(L.length) + '</span></div><div class="rows">' + L.slice(0, 8).map(function (x) { return x.h; }).join('') + '</div><div style="height:8px"></div>';
 }
 
 /* ═════════ Creators ═════════ */
@@ -1808,141 +1967,190 @@ function creatorList() {
   });
   if (!L.length) return empty('users', t('Nobody here.'));
   var lim = S.open.cl ? L.length : 80;
-  var head = '<tr><th>' + t('Creator') + '</th><th class="hm">' + t('Platforms') + '</th><th class="hm">' + t('Contact') + '</th><th>' + (f.tab === 'talks' ? t('Next follow-up') : f.tab === 'prospect' ? '' : t('Current contract')) + '</th><th class="hm">' + t('Last contact') + '</th></tr>';
-  return '<table class="tb">' + head + L.slice(0, lim).map(function (p) {
+  var head = '<tr><th>' + t('Creator') + '</th><th>' + (f.tab === 'talks' ? t('Next follow-up') : f.tab === 'prospect' ? '' : t('Current contract')) + '</th><th class="hm" style="text-align:right">' + t('Last contact') + '</th></tr>';
+  return '<table class="tb tb-c">' + head + L.slice(0, lim).map(function (p) {
     var ls = allLinks(p), fo = fMax(p), ds = (S.DB[p.id] || []).filter(function (d) { return d.status === 'active'; });
-    var plats = ls.filter(function (x) { return ['yt', 'fb', 'ig', 'tt'].indexOf(x.k) !== -1; }).slice(0, 4).map(function (x) { return plIcon(x.k); }).join('');
-    var contact = (p.phone ? plIcon('wa') : '') + (p.email ? plIcon('mail') : '');
+    var plats = ls.filter(function (x) { return ['yt', 'fb', 'ig', 'tt'].indexOf(x.k) !== -1; }).slice(0, 4).map(function (x) { return plIcon(x.k); }).join('') + (p.phone ? plIcon('wa') : '') + (p.email ? plIcon('mail') : '');
+    var sub = [esc(p.cat || t(KINDS[p.kind] || 'Creator')), fo ? N(fFmt(fo)) : ''].filter(Boolean).join(' · ');
     var col;
-    if (f.tab === 'prospect') col = '<div class="pls" style="justify-content:flex-end"><button class="btn xs" data-a="stage" data-id="' + esc(p.id) + '" data-v="contacted">' + t('Move to talks') + '</button><button class="btn xs ghost" data-a="stage" data-id="' + esc(p.id) + '" data-v="cancel" title="' + t('Drop') + '">' + icon('x', 's') + '</button></div>';
-    else if (ds.length) { var d = ds[0], c = calc(d); col = mdl(d.model) + ' <span class="muted" style="font-size:12.5px">' + (d.plan === 'month' && c.cur ? t('{0}: {1}/{2}', MON3[LANG][+curM().slice(5) - 1], N(c.cur.got), N(c.cur.exp)) : N(c.got) + (c.exp ? '/' + N(c.exp) : '')) + (c.total ? ' · ' + tkS(c.paid) + '/' + tkS(c.total) : '') + '</span>'; }
+    if (f.tab === 'prospect') col = '<div class="pls"><button class="btn xs" data-a="stage" data-id="' + esc(p.id) + '" data-v="contacted">' + t('Move to talks') + '</button><button class="btn xs ghost" data-a="stage" data-id="' + esc(p.id) + '" data-v="cancel" title="' + t('Drop') + '">' + icon('x', 's') + '</button></div>';
+    else if (ds.length) {
+      var d = ds[0], c = calc(d), bits = [];
+      if (d.plan === 'month' && c.cur) bits.push(t('{0}: {1}/{2}', MON3[LANG][+curM().slice(5) - 1], N(c.cur.got), N(c.cur.exp)));
+      else if (c.exp) bits.push(t('{0}/{1} content', N(c.got), N(c.exp)));
+      if (c.total) bits.push(tkS(c.paid) + ' / ' + tkS(c.total));
+      if (c.missing.length && MODELS[d.model]) bits.push('<span class="soft">' + t('info missing') + '</span>');
+      col = (MODELS[d.model] ? mdl(d.model) : '<span class="soft">' + t('info missing') + '</span>') + (bits.length ? ' <span class="muted s13">' + bits.join(' · ') + '</span>' : '');
+    }
     else if (p.next) col = '<span class="pill ' + (p.next < td ? 'bad' : p.next === td ? 'warn' : '') + '">' + icon('clock', 's') + ' ' + (Math.abs(dd(td, p.next)) <= 7 ? rel(p.next) : dShort(p.next)) + '</span>';
     else col = f.tab === 'all' ? stagePill(p) : '<span class="muted">—</span>';
-    return '<tr class="click" data-go="#p/' + esc(p.id) + '"><td><div class="who">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name) + '</b><small>' + esc(p.cat || t(KINDS[p.kind] || 'Creator')) + '</small></div></div></td>' +
-      '<td class="hm"><div class="pls">' + plats + (fo ? '<span class="muted" style="font-size:12.5px;margin-left:6px">' + N(fFmt(fo)) + '</span>' : '') + '</div></td><td class="hm"><div class="pls">' + contact + '</div></td>' +
-      '<td>' + col + '</td><td class="hm muted nw">' + (p.lastContact ? dShort(p.lastContact) : '—') + '</td></tr>';
+    return '<tr class="click" data-go="#p/' + esc(p.id) + '"><td><div class="who">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name) + '</b><small class="wsub">' + sub + (plats ? '<span class="pls">' + plats + '</span>' : '') + '</small></div></div></td>' +
+      '<td>' + col + '</td><td class="hm muted nw" style="text-align:right">' + (p.lastContact ? dShort(p.lastContact) : '—') + '</td></tr>';
   }).join('') + '</table>' + (L.length > lim ? '<button class="more" data-a="more" data-k="cl">' + t('Show all {0}', N(L.length)) + '</button>' : '');
 }
 
-/* ═════════ Creator profile ═════════ */
+/* ═════════ Creator profile (নতুন নকশা ২০২৬-১১-১৬) ═════════
+ * মাথা: ছবি · নাম (পাশে পেন্সিল) · অবস্থা · লিংক-চিপ · দুটো বোতাম + ⋯ ; নিচে ৪-ঘরের সারসংক্ষেপ
+ * ট্যাব: চুক্তি / কনটেন্ট / চুক্তিপত্র / যোগাযোগের খাতা ; ডানে: যোগাযোগ, পরের খোঁজ, অবস্থা, নোট */
 var LG2 = { pid: '', via: 'phone', next: '' };
+function ddMenu(items, cls) {   // ⋯ মেনু: items = [[data-a, লেখা, attrs, 'red'|'']] বা 'hr'
+  return '<div class="dd' + (cls ? ' ' + cls : '') + '"><button class="btn ico" data-a="dd" aria-label="' + t('More') + '" title="' + t('More') + '">' + icon('dots') + '</button><div class="dd-m">' +
+    items.filter(Boolean).map(function (x) { return x === 'hr' ? '<hr>' : '<button data-a="' + x[0] + '" ' + (x[2] || '') + (x[3] ? ' class="' + x[3] + '"' : '') + '>' + x[1] + '</button>'; }).join('') + '</div></div>';
+}
+function shortLink(u) {   // লম্বা লিংক → ছোট চিপ
+  var k = platOf(u), key = linkKey(u).replace(/^[^/]+\//, ''), name = { fb: 'Facebook', yt: 'YouTube', ig: 'Instagram', tt: 'TikTok', drv: 'Drive' }[k] || key.split('/')[0];
+  var tail = key.replace(/^profile\.php\?id=/, '').split(/[/?#&]/)[0];
+  if (tail.length > 14) tail = '…' + tail.slice(-8);
+  return '<a class="chip" href="' + esc(u) + '" target="_blank" rel="noopener">' + plIcon(k) + '<span>' + esc(name) + (tail && tail !== name.toLowerCase() ? ' · ' + esc(tail) : '') + '</span></a>';
+}
+function linkText(s) { return /^https?:\/\//i.test(String(s || '').trim()) ? shortLink(String(s).trim()) : esc(s); }
 function profilePage(id) {
   var p = S.P[id];
   if (!p) return '<div class="card">' + empty('user', t('Creator not found.') + '<br><a class="lnk-a" href="#creators">← ' + t('Creators') + '</a>') + '</div>';
   var td = today(), st = stageOf(p), deals = (S.DB[id] || []).slice().sort(function (a, b) { return (b.start || '') < (a.start || '') ? -1 : 1; });
   var act = deals.filter(function (d) { return d.status === 'active'; }), past = deals.filter(function (d) { return d.status !== 'active'; });
-  var cs = S.CP[id] || [], logs = S.LB[id] || [], fo = fMax(p);
+  var cs = S.CP[id] || [], logs = S.LB[id] || [], fo = fMax(p), papers = agOfPartner(id);
   if (LG2.pid !== id) LG2 = { pid: id, via: 'phone', next: st === 'talks' || st === 'prospect' ? addDays(td, num(S.set.fuDays) || 3) : '' };
-  var first = deals.map(function (d) { return d.start; }).filter(Boolean).sort()[0];
-  var wa = waHref(p);
-  var hero = '<div class="card"><div class="hero"><button class="avbtn" data-a="photo" data-id="' + esc(p.id) + '" title="' + t('Profile photo') + '">' + av(p, true) + '<span class="cam">' + icon('edit', 's') + '</span></button>' + '<div class="g"><h2>' + esc(p.name) + '</h2>' +
-    '<div class="meta">' + stagePill(p) + (p.code ? '<span class="pill" title="' + t('Code in agreement numbers') + '">' + esc(p.code) + '</span>' : '') + (p.cat ? '<span>' + esc(p.cat) + '</span>' : '') + (fo ? '<span>·</span><span>' + t('{0} followers', N(fFmt(fo))) + '</span>' : '') +
-    (first ? '<span>·</span><span>' + t('Working together since {0}', N(first.slice(0, 4))) + '</span>' : '') + (p.kind !== 'creator' ? '<span>·</span><span>' + t(KINDS[p.kind] || '') + '</span>' : '') + '</div>' +
-    '<div class="acts"><button class="btn grad" data-a="propose" data-id="' + esc(p.id) + '">' + icon('send', 's') + t('Send proposal') + '</button>' +
-    (p.phone ? '<a class="btn" href="tel:' + esc(telOf(p)) + '">' + icon('phone', 's') + t('Call') + '</a>' : '') +
-    (wa ? '<a class="btn" href="' + esc(wa) + '" target="_blank" rel="noopener">' + icon('chat', 's') + 'WhatsApp</a>' : '') +
-    (p.email ? '<a class="btn" href="mailto:' + esc(p.email) + '">' + icon('mail', 's') + t('Email') + '</a>' : '') +
-    '<button class="btn" data-a="ag-new" data-pid="' + esc(p.id) + '">' + icon('pen', 's') + t('Agreement paper') + '</button>' +
-    '<button class="btn" data-a="creator-edit" data-id="' + esc(p.id) + '">' + icon('edit', 's') + t('Edit') + '</button>' +
-    '<button class="btn ghost" data-a="creator-del" data-id="' + esc(p.id) + '">' + icon('trash', 's') + t('Delete') + '</button></div></div></div>' +
-    '<div class="links">' + allLinks(p).map(function (x) {
-      return '<a class="lnk" href="' + esc(x.u) + '" target="_blank" rel="noopener">' + plIcon(x.k) + '<span><b>' + esc(x.t) + '</b><small>' + esc(linkKey(x.u).replace(/^[^/]+\//, '')) + (x.f ? ' · ' + N(esc(x.f)) : '') + '</small></span></a>';
-    }).join('') +
-    '<button class="lnk add" data-a="' + (p.yt ? 'yt-refresh' : 'creator-edit') + '" data-id="' + esc(p.id) + '"><span class="pl" style="background:var(--card);color:var(--ink2)">+</span><span><b>' + (p.yt ? t('Fetch links from YouTube') : t('Add link')) + '</b><small>' + (p.yt ? t('Facebook, Instagram, TikTok…') : t('YouTube, Facebook, …')) + '</small></span></button></div></div>';
-
-  var dealsHtml = act.map(function (d) { return dealBlock(d); }).join('');
-  if (!act.length) dealsHtml = '<div class="card cpad" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:200px"><b>' + t('No active contract') + '</b><div class="muted" style="font-size:13px">' +
-    (past.length ? t('{0} earlier contract(s) below.', N(past.length)) : t('When the deal is agreed, add the contract here — payments and content are tracked from it.')) + '</div></div>' +
-    '<button class="btn pri" data-a="deal-new" data-pid="' + esc(p.id) + '">' + icon('plus', 's') + t('New contract') + '</button></div>';
-  if (past.length) dealsHtml += '<div class="card"><details class="past"' + (act.length ? '' : ' open') + '><summary>' + t('Earlier contracts ({0})', N(past.length)) + '</summary>' + past.map(function (d) { return dealBlock(d, true); }).join('') + '</details></div>';
-  if (act.length) dealsHtml += '<div style="margin:-6px 0 16px;text-align:right"><button class="btn sm ghost" data-a="deal-new" data-pid="' + esc(p.id) + '">' + icon('plus', 's') + t('Another contract') + '</button></div>';
-
+  var first = deals.map(function (d) { return d.start; }).filter(Boolean).sort()[0], wa = waHref(p);
+  /* মাথা */
+  var chips = allLinks(p).map(function (x) { return '<a class="chip" href="' + esc(x.u) + '" target="_blank" rel="noopener">' + plIcon(x.k) + '<span>' + esc(x.t) + (x.f ? ' · ' + N(esc(x.f)) : '') + '</span></a>'; }).join('') +
+    (p.phone ? '<a class="chip" href="tel:' + esc(telOf(p)) + '">' + icon('phone', 's') + '<span>' + esc(p.phone) + '</span></a>' + (wa ? '<a class="chip" href="' + esc(wa) + '" target="_blank" rel="noopener">' + plIcon('wa') + '<span>WhatsApp</span></a>' : '') : '<button class="chip add" data-a="creator-edit" data-id="' + esc(p.id) + '">+ ' + t('Phone') + '</button>') +
+    (p.email ? '<a class="chip" href="mailto:' + esc(p.email) + '">' + icon('mail', 's') + '<span>' + esc(p.email) + '</span></a>' : '<button class="chip add" data-a="creator-edit" data-id="' + esc(p.id) + '">+ ' + t('Email') + '</button>') +
+    (allLinks(p).length ? '' : '<button class="chip add" data-a="' + (p.yt ? 'yt-refresh' : 'creator-edit') + '" data-id="' + esc(p.id) + '">+ ' + t('Link') + '</button>');
+  var hero = '<div class="card pv"><div class="pv-h">' +
+    '<button class="avbtn" data-a="photo" data-id="' + esc(p.id) + '" title="' + t('Profile photo') + '">' + av(p, true) + '<span class="cam">' + icon('edit', 's') + '</span></button>' +
+    '<div class="g"><div class="pv-name"><h2>' + esc(p.name) + '</h2><button class="pen" data-a="rename" data-id="' + esc(p.id) + '" title="' + t('Change name') + '" aria-label="' + t('Change name') + '">' + icon('edit', 's') + '</button></div>' +
+    '<div class="meta">' + stagePill(p) + (p.code ? '<span class="pill" title="' + t('Code in agreement numbers') + '">' + esc(p.code) + '</span>' : '') + (p.cat ? '<span>' + esc(p.cat) + '</span>' : '') +
+    (fo ? '<span class="sep">·</span><span>' + t('{0} followers', N(fFmt(fo))) + '</span>' : '') + (first ? '<span class="sep">·</span><span>' + t('Working together since {0}', N(first.slice(0, 4))) + '</span>' : '') +
+    (p.kind !== 'creator' ? '<span class="sep">·</span><span>' + t(KINDS[p.kind] || '') + '</span>' : '') + '</div>' +
+    '<div class="chips">' + chips + '</div></div>' +
+    '<div class="pv-acts"><button class="btn" data-a="ag-new" data-pid="' + esc(p.id) + '">' + icon('pen', 's') + t('Agreement paper') + '</button>' +
+    '<button class="btn grad" data-a="propose" data-id="' + esc(p.id) + '">' + icon('send', 's') + t('Send proposal') + '</button>' +
+    ddMenu([['creator-edit', icon('edit', 's') + t('Edit details'), 'data-id="' + esc(p.id) + '"'], ['rename', icon('pen', 's') + t('Change name'), 'data-id="' + esc(p.id) + '"'],
+      ['photo', icon('user', 's') + t('Profile photo'), 'data-id="' + esc(p.id) + '"'], p.yt ? ['yt-refresh', icon('renew', 's') + t('Fetch links from YouTube'), 'data-id="' + esc(p.id) + '"'] : null,
+      ['deal-new', icon('plus', 's') + t('New contract'), 'data-pid="' + esc(p.id) + '"'], 'hr', ['creator-del', icon('trash', 's') + t('Delete creator'), 'data-id="' + esc(p.id) + '"', 'red']], 'right') + '</div></div>' +
+    profileStats(p, act, deals) + '</div>';
+  /* ট্যাব */
+  var tab = (S.ptab && S.ptab[id]) || 'deals';
+  var TABS = [['deals', t('Contracts'), deals.length], ['content', t('Content'), cs.length], ['papers', t('Agreement papers'), papers.length], ['log', t('Contact history'), logs.length]];
+  var tabs = '<div class="ptabs2">' + TABS.map(function (x) { return '<button data-a="ptab" data-id="' + esc(id) + '" data-v="' + x[0] + '" class="' + (tab === x[0] ? 'on' : '') + '">' + x[1] + '<em>' + N(x[2]) + '</em></button>'; }).join('') + '</div>';
+  var body;
+  if (tab === 'content') body = '<div class="card">' + (cs.length ? '<div class="rows">' + cs.map(function (c) { return contentRow(c, { noName: true }); }).join('') + '</div>' : empty('film', t('No content yet.'))) + '</div>';
+  else if (tab === 'papers') body = '<div class="card"><div class="ch"><h3>' + t('Agreement papers') + '</h3><span class="grow"></span><button class="btn sm" data-a="ag-import" data-pid="' + esc(id) + '">' + icon('up', 's') + t('Signed copy') + '</button><button class="btn sm pri" data-a="ag-new" data-pid="' + esc(id) + '">' + icon('plus', 's') + t('New') + '</button></div>' +
+    (papers.length ? '<div class="rows ag-rows">' + agRows(papers) + '</div>' : '<div class="muted cpad" style="padding-top:4px;font-size:13.5px">' + t('No agreement papers yet — make one, or add the signed copy of one made outside PR Desk.') + '</div>') + '</div>';
+  else if (tab === 'log') body = logCardHtml(p, logs);
+  else {
+    body = act.map(function (d) { return dealBlock(d); }).join('');
+    if (!act.length) body = '<div class="card cpad nodeal"><div class="g"><b>' + t('No active contract') + '</b><div class="muted">' +
+      (past.length ? t('{0} earlier contract(s) below.', N(past.length)) : t('When the deal is agreed, add the contract here — payments and content are tracked from it.')) + '</div></div>' +
+      '<button class="btn pri" data-a="deal-new" data-pid="' + esc(p.id) + '">' + icon('plus', 's') + t('New contract') + '</button></div>';
+    if (past.length) body += '<div class="card"><details class="past"' + (act.length ? '' : ' open') + '><summary>' + icon('right', 's') + t('Earlier contracts ({0})', N(past.length)) + '</summary>' + past.map(function (d) { return dealBlock(d, true); }).join('') + '</details></div>';
+  }
+  /* ডান পাশ */
+  var side = '<div class="card side-card"><h4>' + t('Contact') + '<button class="lk" data-a="creator-edit" data-id="' + esc(p.id) + '">' + t('Edit') + '</button></h4>' +
+    '<div class="kv"><span>' + t('Phone / WhatsApp') + '</span><b>' + (p.phone ? esc(p.phone) : '<span class="muted">—</span>') + '</b></div>' +
+    '<div class="kv"><span>' + t('Email') + '</span><b class="ell">' + (p.email ? esc(p.email) : '<span class="muted">—</span>') + '</b></div>' +
+    (p.person ? '<div class="kv"><span>' + t('Manager') + '</span><b>' + esc(p.person) + '</b></div>' : '') +
+    (p.budget ? '<div class="kv"><span>' + t('Rate / budget') + '</span><b>' + esc(p.budget) + '</b></div>' : '') + '</div>' +
+    (st === 'dropped' || ((st === 'active' || st === 'worked') && !p.next) ? '' : '<div class="card side-card"><h4>' + t('Next follow-up') + (p.next ? '<button class="lk" data-a="next-clear" data-id="' + esc(p.id) + '">' + t('Clear') + '</button>' : '') + '</h4>' +
+      '<div class="fu' + (p.next && p.next < td ? ' neg' : '') + '">' + (p.next ? dLong(p.next) + ' <span class="muted">· ' + rel(p.next) + '</span>' : '<span class="muted">' + t('Not set') + '</span>') + '</div>' + (p.nextNote ? '<div class="muted" style="font-size:13px">' + esc(p.nextNote) + '</div>' : '') +
+      '<div class="pls" style="margin-top:10px">' + [num(S.set.fuDays) || 3, 7, 14, 30].map(function (x) { return '<button class="btn xs" data-a="next-set" data-id="' + esc(p.id) + '" data-d="' + x + '">+' + N(x) + ' ' + t('days') + '</button>'; }).join('') +
+      '<button class="btn xs" data-a="next-pick" data-id="' + esc(p.id) + '" title="' + t('Pick a date') + '">' + icon('cal', 's') + '</button></div></div>') +
+    '<div class="card side-card"><h4>' + t('Status') + '</h4>' + (st === 'active' || st === 'worked' ? '<div class="muted" style="font-size:12.5px;margin:-2px 0 8px">' + t('Set automatically from contracts.') + '</div>' : '') +
+    '<div class="seg full" id="stSeg">' + [['prospect', 'Prospect'], ['contacted', 'In talks'], ['cancel', 'Dropped']].map(function (x) {
+      var on = (x[0] === 'prospect' && p.stage === 'prospect') || (x[0] === 'cancel' && p.stage === 'cancel') || (x[0] === 'contacted' && ['todo', 'contacted', 'talking', 'hold'].indexOf(p.stage) !== -1);
+      return '<button data-v="' + x[0] + '" data-id="' + esc(p.id) + '" class="' + (on ? 'on' : '') + '">' + t(x[1]) + '</button>';
+    }).join('') + '</div></div>' +
+    (p.note || p.src ? '<div class="card side-card"><h4>' + t('Notes') + '<button class="lk" data-a="creator-edit" data-id="' + esc(p.id) + '">' + t('Edit') + '</button></h4><div class="note-t">' + esc(p.note || '') + '</div>' + (p.src ? '<div class="muted" style="font-size:12px;margin-top:6px">' + t('Source') + ': ' + esc(p.src) + '</div>' : '') + '</div>' : '');
+  return '<div class="crumb"><a href="#creators" data-go="#creators">' + t('Creators') + '</a>' + icon('right', 's') + '<b>' + esc(p.name) + '</b></div>' + hero + tabs +
+    '<div class="prof"><div>' + body + '</div><div>' + side + '</div></div>';
+}
+/* মাথার নিচের ৪টা ঘর — চলতি চুক্তি থাকলে তার অবস্থা, নাহলে মোট হিসাব */
+function profileStats(p, act, deals) {
+  var cell = function (lab, val, sub, bar, cls) { return '<div class="st' + (cls ? ' ' + cls : '') + '"><small>' + lab + '</small><b>' + val + '</b>' + (sub ? '<span>' + sub + '</span>' : '') + (bar != null ? '<div class="bar' + (bar >= 100 ? ' ok' : '') + '"><i style="width:' + Math.max(0, Math.min(100, bar)) + '%"></i></div>' : '') + '</div>'; };
+  if (!act.length) {
+    var paid = 0, got = 0; deals.forEach(function (d) { var c = calc(d); paid += c.paid; got += c.got; });
+    return '<div class="pv-s">' + cell(t('Contracts'), N(deals.length), deals.length ? t('none active now') : t('none yet')) + cell(t('Content received'), N(got)) +
+      cell(t('Total paid'), tk(paid)) + cell(t('Last contact'), p.lastContact ? dShort(p.lastContact) : '—', p.next ? t('Next follow-up: {0}', rel(p.next)) : '') + '</div>';
+  }
+  var d = act[0], c = calc(d), cm = curM();
+  var cnt = c.ad ? cell(t('Ad proof'), N(c.pm.filter(function (r) { return r.w; }).length) + ' / ' + N(c.pm.filter(function (r) { return r.st !== 'future'; }).length), t('months with proof'))
+    : d.plan === 'month' && c.cur ? cell(t('Content in {0}', MON[LANG][+cm.slice(5) - 1]), N(c.cur.got) + ' / ' + N(c.cur.exp), c.short ? '<span class="neg">' + t('{0} missed from earlier months', N(c.short)) + '</span>' : '', c.cur.exp ? c.cur.got / c.cur.exp * 100 : 0)
+    : cell(t('Content received'), N(c.got) + (c.exp ? ' / ' + N(c.exp) : ''), '', c.exp ? c.got / c.exp * 100 : null);
+  var due = c.open + c.unk, nx = c.next;
+  var money = c.over ? cell(t('Payments'), '<span class="neg">' + t('{0} overdue', N(c.over)) + '</span>', tk(c.paid) + ' ' + t('paid so far'), null, '')
+    : due ? cell(t('Payments'), t('{0} due', tkS(due)), nx && nx.due ? t('next {0} · {1}', tkS(nx.amount), dShort(nx.due)) : t('{0} paid so far', tkS(c.paid)))
+    : d.model === 'per' ? cell(t('Payments'), t('{0} each', tkS(d.rate)), t('{0} paid so far', tkS(c.paid)))
+    : cell(t('Payments'), c.total ? '<span class="pos">' + t('All paid') + '</span>' : '—', c.total ? tk(c.paid) : '');
+  var term = c.mTotal ? cell(t('Term'), t('{0}/{1} months', N(c.mGone), N(c.mTotal)), d.end ? t('ends {0}', dShort(d.end)) : '', c.mGone / c.mTotal * 100) : cell(t('Term'), '—', t('No term set'));
+  return '<div class="pv-s">' + cell(act.length > 1 ? t('{0} active contracts', N(act.length)) : t('Current contract'), esc(d.title), mdlText(d.model)) + cnt + money + term + '</div>';
+}
+function mdlText(m) { return MODELS[m] ? t(MODELS[m].s) : t('Type not set'); }
+function logCardHtml(p, logs) {
   var nxTxt = LG2.next ? t('Next follow-up: {0}', rel(LG2.next)) : t('No follow-up');
-  var logCard = '<div class="card"><div class="ch"><h3>' + t('Contact history') + '</h3><span class="c">' + N(logs.length) + '</span></div>' +
-    '<div class="compose"><textarea class="in" id="lgText" placeholder="' + t('Write what was discussed…') + '"></textarea>' +
+  return '<div class="card"><div class="compose" style="margin-top:16px"><textarea class="in" id="lgText" placeholder="' + t('Write what was discussed…') + '"></textarea>' +
     '<div class="crow"><div class="seg" id="lgVia">' + ['phone', 'mail', 'wa', 'meet'].map(function (k) { return '<button data-v="' + k + '" class="' + (LG2.via === k ? 'on' : '') + '">' + t(VIAS[k][1]) + '</button>'; }).join('') + '</div><span class="grow"></span>' +
     '<span class="muted nw" style="font-size:12.5px" id="lgNx">' + nxTxt + '</span>' + [num(S.set.fuDays) || 3, 7, 14].map(function (x) { return '<button class="btn xs" data-a="lg-next" data-d="' + x + '">+' + N(x) + '</button>'; }).join('') +
     '<button class="btn xs ghost" data-a="lg-next" data-d="">' + t('None') + '</button><button class="btn sm pri" data-a="lg-save" data-id="' + esc(p.id) + '">' + t('Save') + '</button></div></div>' +
     (logs.length ? '<div class="tl">' + logs.map(function (l) {
       var v = VIAS[l.via] || VIAS.other;
       return '<div class="tli"><span class="i">' + icon(v[0], 's') + '</span><div class="g">' + esc(l.text).replace(/\n/g, '<br>') + '<small>' + dLong(l.date) + ' · ' + t(v[1]) + '</small></div><button class="x" data-a="log-del" data-id="' + esc(l.id) + '" title="' + t('Delete') + '">' + icon('x', 's') + '</button></div>';
-    }).join('') + '</div>' : '') + '</div>';
-
-  var paidAll = 0, dueAll = 0;
-  deals.forEach(function (d) { var c = calc(d); paidAll += c.paid; dueAll += c.open; });
-  var side = agProfileCard(p.id) + '<div class="card side-card"><h4>' + t('Contact') + '</h4>' +
-    '<div class="kv"><span>' + t('Phone / WhatsApp') + '</span><b>' + (p.phone ? esc(p.phone) : '—') + '</b></div>' +
-    '<div class="kv"><span>' + t('Email') + '</span><b>' + (p.email ? esc(p.email) : '—') + '</b></div>' +
-    (p.person ? '<div class="kv"><span>' + t('Manager') + '</span><b>' + esc(p.person) + '</b></div>' : '') +
-    (p.budget ? '<div class="kv"><span>' + t('Rate / budget') + '</span><b>' + esc(p.budget) + '</b></div>' : '') + '</div>' +
-    (st === 'dropped' || st === 'active' || st === 'worked' && !p.next ? '' : '<div class="card side-card"><h4>' + t('Next follow-up') + '</h4>' +
-      '<div style="font-size:14.5px;font-weight:600' + (p.next && p.next < td ? ';color:var(--neg)' : '') + '">' + (p.next ? dLong(p.next) + ' · ' + rel(p.next) : t('Not set')) + '</div>' + (p.nextNote ? '<div class="muted" style="font-size:13px">' + esc(p.nextNote) + '</div>' : '') +
-      '<div class="pls" style="margin-top:10px">' + [num(S.set.fuDays) || 3, 7, 14, 30].map(function (x) { return '<button class="btn xs" data-a="next-set" data-id="' + esc(p.id) + '" data-d="' + x + '">+' + N(x) + ' ' + t('days') + '</button>'; }).join('') +
-      '<button class="btn xs" data-a="next-pick" data-id="' + esc(p.id) + '">' + icon('cal', 's') + '</button>' + (p.next ? '<button class="btn xs ghost" data-a="next-clear" data-id="' + esc(p.id) + '">' + t('Clear') + '</button>' : '') + '</div></div>') +
-    '<div class="card side-card"><h4>' + t('All work so far') + '</h4>' +
-    '<div class="kv"><span>' + t('Contracts') + '</span><b>' + N(deals.length) + (act.length ? ' (' + t('{0} active', N(act.length)) + ')' : '') + '</b></div>' +
-    '<div class="kv"><span>' + t('Content received') + '</span><b>' + N(deals.reduce(function (s, d) { return s + calc(d).got; }, 0)) + '</b></div>' +
-    '<div class="kv"><span>' + t('Total paid') + '</span><b>' + tk(paidAll) + '</b></div>' +
-    '<div class="kv"><span>' + t('Due') + '</span><b' + (dueAll ? ' class="neg"' : '') + '>' + tk(dueAll) + '</b></div></div>' +
-    '<div class="card side-card"><h4>' + t('Status') + '</h4>' + (st === 'active' || st === 'worked' ? '<div class="muted" style="font-size:13px;margin-bottom:8px">' + t('Set automatically from contracts.') + '</div>' : '') +
-    '<div class="seg full" id="stSeg">' + [['prospect', 'Prospect'], ['contacted', 'In talks'], ['cancel', 'Dropped']].map(function (x) {
-      var on = (x[0] === 'prospect' && p.stage === 'prospect') || (x[0] === 'cancel' && p.stage === 'cancel') || (x[0] === 'contacted' && ['todo', 'contacted', 'talking', 'hold'].indexOf(p.stage) !== -1);
-      return '<button data-v="' + x[0] + '" data-id="' + esc(p.id) + '" class="' + (on ? 'on' : '') + '">' + t(x[1]) + '</button>';
-    }).join('') + '</div></div>' +
-    (p.note || p.src ? '<div class="card side-card"><h4>' + t('Notes') + '</h4><div style="font-size:13.5px;color:var(--ink2);white-space:pre-wrap">' + esc(p.note || '') + '</div>' + (p.src ? '<div class="muted" style="font-size:12px;margin-top:6px">' + t('Source') + ': ' + esc(p.src) + '</div>' : '') + '</div>' : '');
-  return '<div class="top" style="margin-bottom:14px"><button class="btn ghost" data-a="back">' + icon('left', 's') + t('Back') + '</button></div>' + hero +
-    '<div class="prof"><div>' + dealsHtml + logCard + '</div><div>' + side + '</div></div>';
+    }).join('') + '</div>' : '<div class="muted" style="padding:0 20px 18px;font-size:13.5px">' + t('Nothing written yet.') + '</div>') + '</div>';
 }
 
-/* চুক্তির কার্ড — কী কী দেবেন | টাকা | পাওয়া কাজ */
+/* চুক্তির কার্ড — মাথা (শিরোনাম · ধরন · মেয়াদ | চুক্তিপত্র · কনটেন্ট যোগ · ⋯) ; নিচে দুই ভাগ: কনটেন্ট | টাকা */
 function dealBlock(d, inPast) {
-  var c = calc(d), td = today();
+  var c = calc(d);
   var term = d.start ? dLong(d.start) + ' – ' + (d.end ? dLong(d.end) : t('open-ended')) : t('No term set');
-  var head = '<div class="ch" id="deal-' + esc(d.id) + '"><h3>' + esc(d.title) + '</h3>' + mdl(d.model) + '<span class="muted" style="font-size:13px">' + term + (c.total ? ' · ' + tk(c.total) + (d.model === 'per' ? ' (' + t('est.') + ')' : '') : '') + '</span>' +
-    (d.status !== 'active' ? '<span class="pill">' + t(DST[d.status]) + '</span>' : c.ended ? '<span class="pill bad">' + t('Term ended') + '</span>' : '') + '<span class="grow"></span>' +
-    '<button class="btn sm" data-a="ag-new" data-did="' + esc(d.id) + '">' + icon('pen', 's') + t('Agreement paper') + '</button>' +
-    '<button class="btn sm" data-a="ag-import" data-pid="' + esc(d.pid) + '" data-did="' + esc(d.id) + '">' + icon('up', 's') + t('Signed copy') + '</button>' +
-    (d.status === 'active' ? '<button class="btn sm" data-a="renew" data-id="' + esc(d.id) + '">' + icon('renew', 's') + t('Renew') + '</button>' : '') +
-    '<button class="btn sm ghost" data-a="deal-edit" data-id="' + esc(d.id) + '">' + t('Edit') + '</button>' +
-    (d.status === 'active' ? '<button class="btn sm ghost" data-a="deal-st" data-id="' + esc(d.id) + '" data-v="done">' + t('Mark ended') + '</button>' : '<button class="btn sm ghost" data-a="deal-st" data-id="' + esc(d.id) + '" data-v="active">' + t('Reopen') + '</button>') + '</div>';
-  if (c.missing.length) head += '<div style="padding:0 20px 10px"><div class="note warn">' + t('Missing: {0}', c.missing.join(', ')) + ' — <a href="#" class="lnk-a" data-a="deal-edit" data-id="' + esc(d.id) + '">' + t('fill in') + '</a></div></div>';
-  var prevD = d.prev ? S.D[d.prev] : null, nextD = S.deals.filter(function (x) { return x.prev === d.id; })[0];
-  if (prevD || nextD) head += '<div style="padding:0 20px 10px;font-size:12.5px" class="muted">' + icon('renew', 's') + ' ' + (prevD ? t('Renewal of {0}', '<a class="lnk-a" href="#p/' + esc(d.pid) + '/' + esc(prevD.id) + '">' + esc(prevD.title) + '</a>') : '') + (nextD ? (prevD ? ' · ' : '') + t('Renewed as {0}', '<a class="lnk-a" href="#p/' + esc(d.pid) + '/' + esc(nextD.id) + '">' + esc(nextD.title) + '</a>') : '') + '</div>';
-  // কী কী দেবেন
+  var bits = [term];
+  if (d.model === 'per' && d.rate) bits.push(t('{0} each', tk(d.rate)));
+  else if (c.total) bits.push(tk(c.total));
+  var actv = d.status === 'active';
+  var head = '<div class="dc-h" id="deal-' + esc(d.id) + '"><div class="g"><h3>' + esc(d.title) + ' ' + mdl(d.model) +
+    (!actv ? ' <span class="pill">' + t(DST[d.status]) + '</span>' : c.ended ? ' <span class="pill bad">' + t('Term ended') + '</span>' : '') + '</h3><div class="sub">' + bits.join(' · ') + '</div></div>' +
+    '<div class="acts"><button class="btn sm" data-a="ag-new" data-did="' + esc(d.id) + '">' + icon('pen', 's') + t('Agreement paper') + '</button>' +
+    (actv && !c.ad ? '<button class="btn sm pri" data-a="content-new" data-did="' + esc(d.id) + '">' + icon('plus', 's') + t('Add content') + '</button>' : actv && c.ad ? '<button class="btn sm pri" data-a="proof-new" data-did="' + esc(d.id) + '">' + icon('plus', 's') + t('Add proof') + '</button>' : '') +
+    ddMenu([['ag-import', icon('up', 's') + t('Add signed copy'), 'data-pid="' + esc(d.pid) + '" data-did="' + esc(d.id) + '"'], actv ? ['renew', icon('renew', 's') + t('Renew'), 'data-id="' + esc(d.id) + '"'] : null,
+      ['deal-edit', icon('edit', 's') + t('Edit contract'), 'data-id="' + esc(d.id) + '"'], 'hr',
+      actv ? ['deal-st', icon('flag', 's') + t('Mark ended'), 'data-id="' + esc(d.id) + '" data-v="done"', 'red'] : ['deal-st', icon('undo', 's') + t('Reopen'), 'data-id="' + esc(d.id) + '" data-v="active"']], 'right') + '</div></div>';
+  if (c.missing.length) head += '<div class="dc-n"><div class="note warn">' + t('Missing: {0}', c.missing.join(', ')) + ' — <a href="#" class="lnk-a" data-a="deal-edit" data-id="' + esc(d.id) + '">' + t('fill in') + '</a></div></div>';
+  // কনটেন্ট: কী কী দেবেন + যা পাওয়া গেছে
   var del = '';
   if (c.ad) del = adDeliverables(d, c);
   else if (d.plan === 'month' && c.months.length) {
     del += '<div class="mgrid">' + c.months.map(function (r) {
       var slots = r.cs.map(function (x) { return '<button class="slot got" data-a="content-edit" data-id="' + esc(x.id) + '" title="' + esc(x.title || '') + '">✓</button>'; }).join('');
-      for (var i = r.got; i < r.exp; i++) slots += r.st === 'future' || d.status !== 'active' ? '<span class="slot"></span>' : '<button class="slot" data-a="content-new" data-did="' + esc(d.id) + '" data-m="' + r.m + '" title="' + t('Add content') + '">+</button>';
+      for (var i = r.got; i < r.exp; i++) slots += r.st === 'future' || !actv ? '<span class="slot"></span>' : '<button class="slot" data-a="content-new" data-did="' + esc(d.id) + '" data-m="' + r.m + '" title="' + t('Add content') + '">+</button>';
       return '<div class="mo ' + r.st + '"><div class="mh">' + mShort(r.m) + '<span>' + (r.st === 'ok' ? '✓' : r.st === 'future' ? '' : N(r.got) + '/' + N(r.exp)) + '</span></div><div class="slots">' + slots + '</div></div>';
     }).join('') + '</div>';
-    if (c.items.length > 1) del += '<div style="margin-top:10px">' + c.items.map(function (i) { return '<div class="sc"><span>' + esc(i.name) + '</span><b>' + t('{0} a month', N(i.qty)) + '</b></div>'; }).join('') + '</div>';
+    if (c.items.length > 1) del += '<div style="margin-top:12px">' + c.items.map(function (i) { return '<div class="sc"><span>' + esc(i.name) + '</span><b>' + t('{0} a month', N(i.qty)) + '</b>' + (i.where ? '<small>' + linkText(i.where) + '</small>' : '') + '</div>'; }).join('') + '</div>';
   } else if (c.items.length) {
     del = c.items.map(function (i) {
       var w = i.qty > 0 ? Math.min(100, Math.round(i.got / i.qty * 100)) : (i.got ? 100 : 0);
-      return '<div class="sc"><span>' + esc(i.name) + '</span><b>' + N(i.got) + (i.qty > 0 ? '/' + N(i.qty) : '') + '</b>' + (i.qty > 0 ? '<div class="bar' + (i.got >= i.qty ? ' ok' : '') + '"><i style="width:' + w + '%"></i></div>' : '<small>' + t('as needed') + (i.where ? ' · ' + esc(i.where) : '') + '</small>') + (i.qty > 0 && i.where ? '<small>' + esc(i.where) + '</small>' : '') + '</div>';
+      return '<div class="sc"><span>' + esc(i.name) + '</span><b>' + N(i.got) + (i.qty > 0 ? '/' + N(i.qty) : '') + '</b>' + (i.qty > 0 ? '<div class="bar' + (i.got >= i.qty ? ' ok' : '') + '"><i style="width:' + w + '%"></i></div>' : '') +
+        ((i.qty > 0 ? '' : t('as needed')) || i.where ? '<small>' + [(i.qty > 0 ? '' : t('as needed')), i.where ? linkText(i.where) : ''].filter(Boolean).join(' · ') + '</small>' : '') + '</div>';
     }).join('');
-  } else del = '<div class="muted" style="font-size:13px">' + (d.model === 'install' || d.model === 'upfront' ? t('Not applicable') : t('Not set')) + '</div>';
-  if (c.mTotal && !c.ad) del += '<div class="sc" style="margin-top:6px"><span class="muted">' + t('Term') + '</span><b>' + t('{0}/{1} months', N(c.mGone), N(c.mTotal)) + '</b><div class="bar time"><i style="width:' + Math.round(c.mGone / c.mTotal * 100) + '%"></i></div></div>';
+  }
+  var got = c.ad ? adProofs(d, c) : c.cs.slice(0, S.open['cs' + d.id] ? 200 : 4).map(function (x) {
+    var it = (d.items || []).filter(function (i) { return i.k === x.item; })[0], fk = Object.keys(x.links || {})[0];
+    return '<div class="ki">' + (fk ? plIcon(fk) : plIcon('drv')) + '<div class="g click" data-a="content-edit" data-id="' + esc(x.id) + '">' + esc(x.title || (it ? it.name : t('Content'))) + '<small>' + dShort(x.date) + (d.plan === 'month' ? ' · ' + mShort(x.month) : '') + '</small></div>' + workLinks(x) + '</div>';
+  }).join('') + (c.cs.length > 4 ? '<button class="btn xs ghost" data-a="more" data-k="cs' + esc(d.id) + '">' + (S.open['cs' + d.id] ? t('Show less') : t('Show all {0}', N(c.cs.length))) + '</button>' : '');
+  if (!c.ad && !c.cs.length) got = '<div class="muted s13">' + (c.got ? t('{0} received before (no links)', N(c.got)) : t('Nothing received yet.')) + '</div>';
+  var leftH = c.ad ? t('Ad airtime') : t('Content'), leftS = c.ad ? '' : (c.exp ? t('{0} of {1} received', N(c.got), N(c.exp)) : t('{0} received', N(c.got)));
+  var left = '<div><h4>' + leftH + '<span>' + leftS + '</span></h4>' + (del ? '<div class="dc-del">' + del + '</div>' : '') +
+    (c.ad ? '<h4 style="margin-top:16px">' + t('Proof each month') + '<span>' + t('{0} of {1}', N(c.pm.filter(function (r) { return r.w; }).length), N(c.pm.filter(function (r) { return r.st !== 'future'; }).length)) + '</span></h4>' : (del ? '<h5>' + t('Received') + '</h5>' : '')) + got +
+    (c.mTotal && !c.ad && d.plan !== 'month' ? '<div class="sc" style="margin-top:14px"><span class="muted">' + t('Term') + '</span><b>' + t('{0}/{1} months', N(c.mGone), N(c.mTotal)) + '</b><div class="bar time"><i style="width:' + Math.round(c.mGone / c.mTotal * 100) + '%"></i></div></div>' : '') + '</div>';
   // টাকা
   var money = c.ks.length ? c.ks.map(function (k) {
     var ck = k.st === 'paid' ? '<span class="ck ok">✓</span>' : k.st === 'unk' ? '<span class="ck unk"></span>' : k.st === 'req' ? '<span class="ck req">↗</span>' : payOver(k) ? '<span class="ck bad"></span>' : '<span class="ck no"></span>';
     var tag = k.st === 'unk' ? ' <span class="pill warn">' + t('Verify') + '</span>' : payOver(k) ? ' <span class="pill bad">' + t('Overdue') + '</span>' : k.st === 'req' ? ' <span class="pill info">' + t('With accounts') + '</span>' : '';
-    return '<div class="ki click" data-a="pay-open" data-id="' + esc(k.id) + '" style="cursor:pointer">' + ck + '<div class="g">' + esc(lbl(k.label)) + tag + '<small>' + (k.st === 'paid' ? t('Paid {0}', k.paidAt ? dShort(k.paidAt) : '') : k.due ? dShort(k.due) : t('no date')) + '</small></div><b>' + tk(payAmt(k)) + '</b></div>';
-  }).join('') : '<div class="muted" style="font-size:13px">' + (d.model === 'per' ? t('Each content adds {0} here.', tk(d.rate)) : t('No payments set.')) + '</div>';
-  // পাওয়া কাজ (বিজ্ঞাপনে: মাসের প্রমাণ)
-  var got = c.ad ? adProofs(d, c) : (c.cs.length ? c.cs.slice(0, S.open['cs' + d.id] ? 200 : 5).map(function (x) {
-    var it = (d.items || []).filter(function (i) { return i.k === x.item; })[0], fk = Object.keys(x.links || {})[0];
-    return '<div class="ki">' + (fk ? plIcon(fk) : plIcon('drv')) + '<div class="g click" data-a="content-edit" data-id="' + esc(x.id) + '" style="cursor:pointer">' + esc(x.title || (it ? it.name : t('Content'))) + '<small>' + dShort(x.date) + (d.plan === 'month' ? ' · ' + mShort(x.month) : '') + '</small></div>' + workLinks(x) + '</div>';
-  }).join('') + (c.cs.length > 5 ? '<button class="btn xs ghost" data-a="more" data-k="cs' + esc(d.id) + '">' + (S.open['cs' + d.id] ? t('Show less') : t('Show all {0}', N(c.cs.length))) + '</button>' : '')
-    : '<div class="muted" style="font-size:13px">' + (c.got ? t('{0} received before (no links)', N(c.got)) : t('Nothing yet.')) + '</div>') +
-    (d.status === 'active' ? '<button class="btn sm pri w" style="margin-top:10px" data-a="content-new" data-did="' + esc(d.id) + '">' + icon('plus', 's') + t('Add content') + '</button>' : '');
-  return '<div class="' + (inPast ? '' : 'card') + '" style="' + (inPast ? 'border-top:1px solid var(--line)' : 'margin-bottom:16px') + '">' + head +
-    '<div class="deal3"><div><h4>' + (c.ad ? t('Ad airtime') : t('Deliverables')) + '</h4>' + del + '</div>' +
-    '<div><h4>' + t('Payments') + ' · <span>' + t('{0} paid, {1} due', tkS(c.paid), tkS(c.open + c.unk)) + '</span></h4>' + money + '</div>' +
-    '<div><h4>' + (c.ad ? t('Proof each month') + ' · <span>' + t('{0} of {1}', N(c.pm.filter(function (r) { return r.w; }).length), N(c.pm.filter(function (r) { return r.st !== 'future'; }).length)) + '</span>' : t('Received') + ' · <span>' + N(c.got) + '</span>') + '</h4>' + got + '</div></div>' +
-    (d.note ? '<div style="padding:0 20px 16px"><div class="note">' + esc(d.note).replace(/\n/g, '<br>') + '</div></div>' : '') + '</div>';
+    return '<div class="ki click" data-a="pay-open" data-id="' + esc(k.id) + '">' + ck + '<div class="g">' + esc(lbl(k.label)) + tag + '<small>' + (k.st === 'paid' ? t('Paid {0}', k.paidAt ? dShort(k.paidAt) : '') : k.due ? dShort(k.due) : t('no date')) + '</small></div><b>' + tk(payAmt(k)) + '</b></div>';
+  }).join('') : '<div class="muted s13">' + (d.model === 'per' ? t('Each content adds {0} here.', tk(d.rate)) : t('No payments set.')) + '</div>';
+  var right = '<div><h4>' + t('Payments') + '<span>' + t('{0} paid · {1} due', tkS(c.paid), tkS(c.open + c.unk)) + '</span></h4>' + money + '</div>';
+  var prevD = d.prev ? S.D[d.prev] : null, nextD = S.deals.filter(function (x) { return x.prev === d.id; })[0];
+  var foot = (prevD || nextD ? '<div class="dc-f">' + icon('renew', 's') + '<span>' + (prevD ? t('Renewal of {0}', '<a class="lnk-a" href="#p/' + esc(d.pid) + '/' + esc(prevD.id) + '">' + esc(prevD.title) + '</a>') : '') + (nextD ? (prevD ? ' · ' : '') + t('Renewed as {0}', '<a class="lnk-a" href="#p/' + esc(d.pid) + '/' + esc(nextD.id) + '">' + esc(nextD.title) + '</a>') : '') + '</span></div>' : '') +
+    (d.note ? '<div class="dc-f note-t">' + esc(d.note).replace(/\n/g, '<br>') + '</div>' : '');
+  return '<div class="' + (inPast ? 'dc past-dl' : 'card dc') + '">' + head + '<div class="dc-b">' + left + right + '</div>' + foot + '</div>';
 }
 
 /* ═════════ Contracts ═════════ */
@@ -1967,7 +2175,7 @@ function contractsPage() {
         var money = d.model === 'upfront' && c.ks.length && c.ks.every(function (k) { return k.st === 'paid'; }) ? '<span class="pill ok">' + t('{0} paid in full', tkS(c.paid)) + '</span>'
           : d.model === 'per' ? '<div class="mini"><span>' + t('{0} each', tkS(d.rate)) + '</span></div>' : c.total ? '<div class="mini"><span>' + tkS(c.paid) + ' / ' + tkS(c.total) + '</span></div><div class="bar ok"><i style="width:' + Math.min(100, Math.round(c.paid / c.total * 100)) + '%"></i></div>' : '<span class="muted">—</span>';
         var nxt = c.over ? '<span class="neg" style="font-weight:600">' + t('{0} overdue', N(c.over)) + '</span>' : c.next ? '<span>' + tkS(c.next.amount) + (c.next.due ? ' · ' + dShort(c.next.due) : '') + '</span>' : c.unk ? '<span class="warn">' + t('{0} to verify', N(c.ks.filter(function (k) { return k.st === 'unk'; }).length)) + '</span>' : d.model === 'per' ? '<span class="muted">' + t('On delivery') + '</span>' : '<span class="muted">—</span>';
-        return '<tr class="click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><td><div class="who">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name || '—') + '</b><small>' + esc(d.title) + (c.missing.length ? ' · <span class="warn">' + t('needs info') + '</span>' : '') + '</small></div></div></td>' +
+        return '<tr class="click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><td><div class="who">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name || '—') + '</b><small>' + esc(d.title) + (c.missing.length ? ' · <span class="soft">' + t('needs info') + '</span>' : '') + '</small></div></div></td>' +
           '<td>' + mdl(d.model) + '</td><td class="hm" style="min-width:170px">' + term + '</td><td style="min-width:120px">' + cont + '</td><td class="hm" style="min-width:150px">' + money + '</td><td class="hm">' + nxt + '</td></tr>';
       }).join('') + '</table>' : empty('deal', t('No contracts here.'))) + '</div>');
 }
@@ -2114,6 +2322,14 @@ function contentForm(o) {
     foot(c ? '<button class="btn red" data-a="cf-del">' + icon('trash', 's') + t('Delete') + '</button>' : '', 'cf-save'));
 }
 
+/* ---------- শুধু নাম বদলানো (প্রোফাইলে নামের পাশের পেন্সিল) ---------- */
+function renameForm(id) {
+  var p = S.P[id]; if (!p) return;
+  openSheet(t('Change name'), '<label class="fl">' + t('Name') + '</label><input class="in" id="rn_name" value="' + esc(p.name) + '">' +
+    '<div class="muted" style="font-size:12.5px;margin-top:8px">' + t('Contracts, content and payments stay linked — only the name changes.') + '</div>' + foot('', 'rename-save" data-id="' + esc(id)), { cls: 'sm' });
+  setTimeout(function () { var e = $('rn_name'); if (e) { e.focus(); e.select(); } }, 60);
+}
+
 /* ---------- ক্রিয়েটর ---------- */
 var STAGE_SET = [['prospect', 'Prospect'], ['contacted', 'In talks'], ['cancel', 'Dropped']];
 function creatorForm(id, pre) {
@@ -2123,9 +2339,9 @@ function creatorForm(id, pre) {
   var stOpts = STAGE_SET.map(function (x) { return [x[0], t(x[1])]; });
   if (['prospect', 'contacted', 'cancel'].indexOf(p.stage) === -1) stOpts.unshift([p.stage, ['todo', 'talking', 'hold'].indexOf(p.stage) !== -1 ? t('In talks') : t('Worked before')]);
   openSheet(id ? t('Edit') + ' — ' + esc(p.name) : t('New creator'),
-    (id ? '<div style="padding-top:10px">' + photoBox(id) + '</div>' : '<div class="muted" style="font-size:12.5px;margin-top:10px">' + t('The photo comes from their YouTube or Facebook after saving — or add one later.') + '</div>') +
     '<label class="fl">' + t('Name') + ' *</label><input class="in" id="f_name" value="' + esc(p.name || '') + '">' +
     '<div id="fDup"></div>' +
+    (id ? '<div style="padding-top:12px">' + photoBox(id) + '</div>' : '<div class="muted" style="font-size:12.5px;margin-top:8px">' + t('The photo comes from their YouTube or Facebook after saving — or add one later.') + '</div>') +
     '<div class="g3"><div><label class="fl">' + t('Type') + '</label>' + sel(objOpts(KINDS), p.kind, 'id="f_kind"') + '</div>' +
     '<div><label class="fl">' + t('Category') + '</label><input class="in" id="f_cat" list="catList" value="' + esc(p.cat || '') + '" placeholder="' + t('Pick or type') + '"><datalist id="catList">' + (S.set.cats || []).map(function (c) { return '<option value="' + esc(c) + '">'; }).join('') + '</datalist></div>' +
     '<div><label class="fl">' + t('Status') + '</label>' + sel(stOpts, p.stage, 'id="f_stage"') + '</div></div>' +
@@ -4237,6 +4453,7 @@ function stageSet(id, v, btn) {
 /* ═════════ সব ক্লিক ═════════ */
 document.addEventListener('click', function (ev) {
   var tg = ev.target;
+  document.querySelectorAll('.dd.open').forEach(function (x) { if (!x.contains(tg) || tg.closest('.dd-m [data-a]')) x.classList.remove('open'); });
   if (!$('menu').hidden && !$('menu').contains(tg) && !$('menuBtn').contains(tg) && !tg.closest('[data-a="menu-open"]')) $('menu').hidden = true;
   if (tg.closest('a[data-close]')) { closeOv(); return; }
   var el = tg.closest('[data-go],[data-a],.seg button,.tabs button,.ptabs button');
@@ -4286,6 +4503,14 @@ document.addEventListener('click', function (ev) {
     case 'ag-signed': AG.view = 'signed'; agRedrawLeft(); break;
     case 'ag-signed-go': agSignedGo(a); break;
     case 'ag-import': agImportOpen(a.dataset.pid, a.dataset.did || ''); break;
+    case 'dd': var ddw = a.closest('.dd'); document.querySelectorAll('.dd.open').forEach(function (x) { if (x !== ddw) x.classList.remove('open'); }); ddw.classList.toggle('open'); ev.stopPropagation(); break;
+    case 'ptab': S.ptab = S.ptab || {}; S.ptab[id] = a.dataset.v; rerender(); break;
+    case 'rename': renameForm(id); break;
+    case 'rename-save':
+      var nn = $('rn_name').value.trim(); if (!nn) { toast(t('Enter a name.')); $('rn_name').focus(); return; }
+      var po = JSON.parse(JSON.stringify(S.P[id])); po.name = nn;
+      savePartner(po, a, function () { closeOv(); rerender(); toast(t('Name changed')); });
+      break;
     case 'ag-import-go': agImportGo(a); break;
     case 'ag-amend': agAmend(a); break;
     case 'ag-cmp': AG.view = 'cmp'; agRedrawLeft(); break;
