@@ -1232,7 +1232,16 @@ var BN = {
   "Amendment date": "সংশোধনীর তারিখ",
   "What changes": "কী বদলাচ্ছে",
   "1 page · A4": "১ পাতা · A4",
-  "Write each change as a line starting with \"- \" under \"## Amendments\". Everything else in the original agreement stays the same.": "\"## Amendments\"-এর নিচে প্রতিটা বদল \"- \" দিয়ে শুরু করে আলাদা লাইনে লিখুন। আসল চুক্তির বাকি সব যেমন আছে তেমনই থাকবে।"
+  "Write each change as a line starting with \"- \" under \"## Amendments\". Everything else in the original agreement stays the same.": "\"## Amendments\"-এর নিচে প্রতিটা বদল \"- \" দিয়ে শুরু করে আলাদা লাইনে লিখুন। আসল চুক্তির বাকি সব যেমন আছে তেমনই থাকবে।",
+  "Made outside PR Desk": "PR Desk-এর বাইরে বানানো",
+  "Add a signed copy": "সই করা কপি যোগ করুন",
+  "These agreement papers made in PR Desk are waiting for a signed copy:": "PR Desk-এ বানানো এই চুক্তিপত্রগুলো সই করা কপির অপেক্ষায়:",
+  "Final since {0}": "{0} থেকে চূড়ান্ত",
+  "Or: an agreement made outside PR Desk": "অথবা: PR Desk-এর বাইরে বানানো চুক্তি",
+  "For an agreement made outside PR Desk (for example in Word) that the creator has signed and sent back.": "PR Desk-এর বাইরে (যেমন Word-এ) বানানো যে চুক্তিপত্রে ক্রিয়েটর সই করে ফেরত দিয়েছেন, তার জন্য।",
+  "Not linked to a contract": "কোনো চুক্তির সাথে নয়",
+  "Saved to Google Drive as \"… - SIGNED.pdf\" and shown as Signed in the list.": "Google Drive-এ \"… - SIGNED.pdf\" নামে জমা হবে, আর তালিকায় \"সই সম্পন্ন\" দেখাবে।",
+  "Signed agreement": "সই করা চুক্তিপত্র"
 };
 
 /* কিস্তির নাম — পুরনো শিটে বাংলায় লেখা ("১ম কিস্তি", "পুরো টাকা (অগ্রিম)"), নতুনগুলো ইংরেজিতে; যে ভাষা চালু সেই ভাষায় দেখানো */
@@ -1892,6 +1901,7 @@ function dealBlock(d, inPast) {
   var head = '<div class="ch" id="deal-' + esc(d.id) + '"><h3>' + esc(d.title) + '</h3>' + mdl(d.model) + '<span class="muted" style="font-size:13px">' + term + (c.total ? ' · ' + tk(c.total) + (d.model === 'per' ? ' (' + t('est.') + ')' : '') : '') + '</span>' +
     (d.status !== 'active' ? '<span class="pill">' + t(DST[d.status]) + '</span>' : c.ended ? '<span class="pill bad">' + t('Term ended') + '</span>' : '') + '<span class="grow"></span>' +
     '<button class="btn sm" data-a="ag-new" data-did="' + esc(d.id) + '">' + icon('pen', 's') + t('Agreement paper') + '</button>' +
+    '<button class="btn sm" data-a="ag-import" data-pid="' + esc(d.pid) + '" data-did="' + esc(d.id) + '">' + icon('up', 's') + t('Signed copy') + '</button>' +
     (d.status === 'active' ? '<button class="btn sm" data-a="renew" data-id="' + esc(d.id) + '">' + icon('renew', 's') + t('Renew') + '</button>' : '') +
     '<button class="btn sm ghost" data-a="deal-edit" data-id="' + esc(d.id) + '">' + t('Edit') + '</button>' +
     (d.status === 'active' ? '<button class="btn sm ghost" data-a="deal-st" data-id="' + esc(d.id) + '" data-v="done">' + t('Mark ended') + '</button>' : '<button class="btn sm ghost" data-a="deal-st" data-id="' + esc(d.id) + '" data-v="active">' + t('Reopen') + '</button>') + '</div>';
@@ -3876,16 +3886,18 @@ function agRows(list, showName) {
   return list.map(function (a) {
     var F = a.data || {}, mdlS = (AG_MODELS.filter(function (x) { return x[0] === F.model; })[0] || ['', ''])[1];
     var sub = [a.ref ? '<b class="ag-refc">' + esc(a.ref) + '</b>' : '', dShort(a.date), F.kind === 'ad' ? t('Advertisement') : '', mdlS ? t(mdlS) : '', F.model === 'per' && F.rate ? t('{0} each', tkS(F.rate)) : F.total ? tkS(F.total) : ''].filter(Boolean).join(' · ');
-    var stp = agStPill(a.status || 'draft');
-    return '<div class="row"><span class="pl p-web">' + icon('deal') + '</span><div class="g click" data-a="ag-open" data-id="' + esc(a.id) + '"><div class="t">' + esc(showName ? a.name : (F.title ? String(F.title).charAt(0) + String(F.title).slice(1).toLowerCase() : t('Agreement paper'))) + '</div><div class="s">' + sub + '</div><div style="margin-top:4px">' + stp + '</div></div>' +
-      (a.signedFile ? '<a class="btn xs" href="' + esc(a.signedFile) + '" target="_blank" rel="noopener" title="' + t('Open the signed copy') + '">' + icon('check', 's') + t('Signed') + '</a>' : '') +
-      (a.file ? '<a class="btn xs" href="' + esc(a.file) + '" target="_blank" rel="noopener" title="' + t('Open PDF in Google Drive') + '">' + icon('ext', 's') + 'PDF</a>' : '<span class="pill warn" title="' + t('Not in Drive yet') + '">' + t('No PDF') + '</span>') +
+    var stp = agStPill(a.status || 'draft') + (F.imported ? ' <span class="pill">' + t('Made outside PR Desk') + '</span>' : '');
+    var openA = F.imported && a.signedFile ? 'href="' + esc(a.signedFile) + '" target="_blank" rel="noopener"' : 'data-a="ag-open" data-id="' + esc(a.id) + '"';
+    return '<div class="row"><span class="pl p-web">' + icon('deal') + '</span><' + (F.imported ? 'a' : 'div') + ' class="g click" ' + openA + ' style="color:inherit;text-decoration:none"><div class="t">' + esc(showName ? a.name : F.imported ? t('Signed agreement') : (F.title ? String(F.title).charAt(0) + String(F.title).slice(1).toLowerCase() : t('Agreement paper'))) + '</div><div class="s">' + sub + '</div><div style="margin-top:4px">' + stp + '</div></' + (F.imported ? 'a' : 'div') + '>' +
+      (a.status === 'final' ? '<button class="btn xs pri" data-a="ag-open" data-id="' + esc(a.id) + '" data-view="signed">' + icon('up', 's') + t('Add signed copy') + '</button>' : '') +
+      (a.signedFile && !F.imported ? '<a class="btn xs" href="' + esc(a.signedFile) + '" target="_blank" rel="noopener" title="' + t('Open the signed copy') + '">' + icon('check', 's') + t('Signed') + '</a>' : '') +
+      (a.file ? '<a class="btn xs" href="' + esc(a.file) + '" target="_blank" rel="noopener" title="' + t('Open PDF in Google Drive') + '">' + icon('ext', 's') + 'PDF</a>' : F.imported ? '' : '<span class="pill warn" title="' + t('Not in Drive yet') + '">' + t('No PDF') + '</span>') +
       '<button class="btn xs ghost" data-a="ag-del" data-id="' + esc(a.id) + '" title="' + t('Remove from this list (the PDF stays in Drive)') + '">' + icon('trash', 's') + '</button></div>';
   }).join('');
 }
 function agProfileCard(pid) {
   var L = agOfPartner(pid);
-  return '<div class="card side-card"><h4 style="display:flex;align-items:center;gap:8px">' + t('Agreement papers') + '<span class="grow"></span><button class="btn xs" data-a="ag-new" data-pid="' + esc(pid) + '">' + icon('plus', 's') + t('New') + '</button></h4>' +
+  return '<div class="card side-card"><h4 style="display:flex;align-items:center;gap:8px">' + t('Agreement papers') + '<span class="grow"></span><button class="btn xs" data-a="ag-import" data-pid="' + esc(pid) + '" title="' + t('Add a signed copy') + '">' + icon('up', 's') + t('Signed copy') + '</button><button class="btn xs" data-a="ag-new" data-pid="' + esc(pid) + '">' + icon('plus', 's') + t('New') + '</button></h4>' +
     (L.length ? '<div class="rows ag-rows">' + agRows(L) + '</div>' : '<div class="muted" style="font-size:13px">' + t('None yet.') + '</div>') + '</div>';
 }
 function agListPage() {
@@ -4101,14 +4113,13 @@ function agSignedHtml() {
     '<div class="ag-dl"><button class="btn grad" data-a="ag-signed-go" style="flex:1">' + icon('up', 's') + t('Save signed copy') + '</button></div>';
 }
 function agReadFile(f) { return new Promise(function (res, rej) { var r = new FileReader(); r.onload = function () { res(r.result); }; r.onerror = rej; r.readAsDataURL(f); }); }
-function agSignedGo(btn) {
-  var files = Array.prototype.slice.call(($('agsg_files') || {}).files || []), date = $('agsg_date').value;
-  if (!files.length) { toast(t('Choose the signed PDF or photos first')); return; }
+/* বাছাই করা ফাইল → একটা PDF (base64)। ভুল হলে বার্তা দেখিয়ে null */
+function agFilesPdf(files) {
+  if (!files.length) { toast(t('Choose the signed PDF or photos first')); return null; }
   var pdfs = files.filter(function (f) { return /pdf$/i.test(f.type) || /\.pdf$/i.test(f.name); }), imgs = files.filter(function (f) { return /^image\//.test(f.type); });
-  if (pdfs.length > 1 || (pdfs.length && imgs.length)) { toast(t('Choose one PDF, or only photos'), 4500); return; }
-  if (files.reduce(function (s, f) { return s + f.size; }, 0) > 30 * 1024 * 1024) { toast(t('The files are too large (over 30 MB)'), 4500); return; }
-  var lbl = btn.innerHTML; btn.disabled = true; btn.innerHTML = t('Please wait…');
-  var make = pdfs.length ? agReadFile(pdfs[0]).then(function (u) { return String(u).split(',')[1]; })
+  if (pdfs.length > 1 || (pdfs.length && imgs.length)) { toast(t('Choose one PDF, or only photos'), 4500); return null; }
+  if (files.reduce(function (s, f) { return s + f.size; }, 0) > 30 * 1024 * 1024) { toast(t('The files are too large (over 30 MB)'), 4500); return null; }
+  return pdfs.length ? agReadFile(pdfs[0]).then(function (u) { return String(u).split(',')[1]; })
     : agLib('jspdf', function () { return !!(window.jspdf && window.jspdf.jsPDF); }).then(function () {
       var doc = new window.jspdf.jsPDF({ unit: 'pt', format: 'a4', compress: true });
       return imgs.reduce(function (pr, f, i) {
@@ -4124,6 +4135,11 @@ function agSignedGo(btn) {
         });
       }, Promise.resolve()).then(function () { return doc.output('datauristring').split(',')[1]; });
     });
+}
+function agSignedGo(btn) {
+  var files = Array.prototype.slice.call(($('agsg_files') || {}).files || []), date = $('agsg_date').value;
+  var make = agFilesPdf(files); if (!make) return;
+  var lbl = btn.innerHTML; btn.disabled = true; btn.innerHTML = t('Please wait…');
   make.then(function (b64) { return api('apiAgreeSigned', [{ aid: AG.aid, pdf: b64, signedAt: date }]); }).then(function (r) {
     upsert(S.agrees, r.agree); AG.rec = r.agree; AG.view = ''; agRedrawLeft(); rerender(); toast(t('Signed copy saved to Google Drive'));
   }, function () { btn.disabled = false; btn.innerHTML = lbl; });
@@ -4161,6 +4177,38 @@ function agCmpHtml() {
     '<div class="g2"><div><label class="fl">' + t('From') + '</label>' + sel(opts, AG.cmp[0], 'id="agc_a"') + '</div><div><label class="fl">' + t('To') + '</label>' + sel(opts, AG.cmp[1], 'id="agc_b"') + '</div></div>' +
     '<div class="muted" style="font-size:12px;margin:8px 0"><ins>' + t('added') + '</ins> · <del>' + t('removed') + '</del></div>' +
     '<div class="ag-diff">' + (A && Bv ? (A.text === Bv.text ? '<div class="muted">' + t('No change in the wording.') + '</div>' : agDiff(A.text, Bv.text)) : '') + '</div>';
+}
+
+/* ---------- সই করা কপি যোগ (প্রোফাইল / চুক্তির কার্ড থেকে) ----------
+ * চূড়ান্ত অথচ সই-বাকি চুক্তিপত্র থাকলে সেগুলোর জন্য; না থাকলে বা বাইরে বানানো হলে — নতুন "সই সম্পন্ন" রেকর্ড */
+function agImportOpen(pid, did) {
+  var p = S.P[pid] || {}, waiting = (S.agrees || []).filter(function (a) { return a.pid === pid && a.status === 'final' && (!did || !a.did || a.did === did); });
+  var deals = (S.DB[pid] || []).slice().sort(function (a, b) { return (b.start || '') < (a.start || '') ? -1 : 1; });
+  var d0 = did ? S.D[did] : deals.filter(function (d) { return d.status === 'active'; })[0] || deals[0];
+  var refGuess = d0 && /^[A-Z]{2,5}\/[A-Z]{3}\/[A-Z0-9]+\/[A-Z0-9-]+/i.test(d0.title || '') ? String(d0.title).trim().toUpperCase() : '';
+  var h = '';
+  if (waiting.length) h += '<div class="note" style="margin-top:8px">' + t('These agreement papers made in PR Desk are waiting for a signed copy:') + '<div class="rows" style="margin:6px -6px 0">' + waiting.map(function (a) {
+    return '<div class="row" style="padding:8px 6px"><div class="g"><div class="t">' + esc(a.ref || t('Agreement paper')) + '</div><div class="s">' + t('Final since {0}', dShort(a.finalAt)) + '</div></div><button class="btn xs pri" data-a="ag-open" data-id="' + esc(a.id) + '" data-view="signed">' + t('Add signed copy') + '</button></div>'; }).join('') + '</div></div>' +
+    '<div class="sh-sec">' + t('Or: an agreement made outside PR Desk') + '</div>';
+  else h += '<div class="muted" style="font-size:12.5px;margin-top:6px">' + t('For an agreement made outside PR Desk (for example in Word) that the creator has signed and sent back.') + '</div>';
+  h += '<input type="hidden" id="agi_pid" value="' + esc(pid) + '">' +
+    '<label class="fl">' + t('Contract') + '</label>' + sel([['', t('Not linked to a contract')]].concat(deals.map(function (d) { return [d.id, d.title + (d.start ? ' · ' + dShort(d.start) : '')]; })), d0 ? d0.id : '', 'id="agi_did"') +
+    '<label class="fl">' + t('Agreement number') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="agi_ref" value="' + esc(refGuess) + '" placeholder="TEE/CCA/…" style="text-transform:uppercase">' +
+    '<div class="g2"><div><label class="fl">' + t('Agreement date') + '</label><input class="in" type="date" id="agi_date" value="' + esc((d0 && d0.start) || today()) + '"></div>' +
+    '<div><label class="fl">' + t('Date signed') + '</label><input class="in" type="date" id="agi_signed" value="' + today() + '"></div></div>' +
+    '<label class="fl">' + t('Signed copy') + ' <em>(' + t('one PDF, or photos of each page in order') + ')</em></label><input class="in" type="file" id="agi_files" accept="application/pdf,image/*" multiple>' +
+    '<div class="muted" style="font-size:12px;margin-top:8px">' + t('Saved to Google Drive as "… - SIGNED.pdf" and shown as Signed in the list.') + '</div>' +
+    foot('', 'ag-import-go', icon('up', 's') + t('Save signed copy'));
+  openSheet(t('Signed copy') + ' — ' + esc(p.name || ''), h, { cls: 'mid' });
+}
+function agImportGo(btn) {
+  var pid = $('agi_pid').value, p = S.P[pid] || {}, files = Array.prototype.slice.call($('agi_files').files || []);
+  var make = agFilesPdf(files); if (!make) return;
+  var lbl = btn.innerHTML; btn.disabled = true; btn.innerHTML = t('Please wait…');
+  make.then(function (b64) {
+    return api('apiAgreeImportSigned', [{ pid: pid, did: $('agi_did').value, name: p.name || '', ref: $('agi_ref').value.trim(), date: $('agi_date').value, signedAt: $('agi_signed').value, pdf: b64 }]);
+  }).then(function (r) { S.agrees = S.agrees || []; upsert(S.agrees, r.agree); closeOv(); rerender(); toast(t('Signed copy saved to Google Drive')); },
+    function () { btn.disabled = false; btn.innerHTML = lbl; });
 }
 
 /* ═════════════════════════ PR Desk — events, login, start ═════════════════════════ */
@@ -4237,6 +4285,8 @@ document.addEventListener('click', function (ev) {
     case 'ag-final': agFinalize(a); break;
     case 'ag-signed': AG.view = 'signed'; agRedrawLeft(); break;
     case 'ag-signed-go': agSignedGo(a); break;
+    case 'ag-import': agImportOpen(a.dataset.pid, a.dataset.did || ''); break;
+    case 'ag-import-go': agImportGo(a); break;
     case 'ag-amend': agAmend(a); break;
     case 'ag-cmp': AG.view = 'cmp'; agRedrawLeft(); break;
     case 'ag-del': agDelete(id, a); break;
