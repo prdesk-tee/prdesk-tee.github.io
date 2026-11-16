@@ -263,6 +263,14 @@ button.kpi:hover{border-color:color-mix(in srgb,var(--acc) 40%,var(--line))}
 .grp{padding:8px 20px 4px;font-size:12.5px;font-weight:700;color:var(--ink3);display:flex;align-items:center;gap:8px;margin-top:6px}
 .grp .dot{width:7px;height:7px;border-radius:50%}
 .grp .c{font-weight:600;margin-left:auto}
+.grp-n{padding:0 20px 6px 35px;font-size:12px;color:var(--ink3);line-height:1.5}
+.mrt td.mr{text-align:center;padding:10px 6px}.mrt th.cur{color:var(--acc)}
+.mrc{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;white-space:nowrap;font-style:normal}
+.mrc.ok{background:var(--pos-s);color:var(--pos)}.mrc.bad{background:var(--neg-s);color:var(--neg)}.mrc.wait{background:var(--warn-s);color:var(--warn)}
+.mrc.pre,.mrc.none{color:var(--ink3);background:none}.mrc.run{background:var(--card2);color:var(--ink2)}.mrc.out{background:none;min-width:22px}
+.mr-leg{display:flex;flex-wrap:wrap;gap:6px 16px;padding:12px 20px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3)}
+.mr-leg span{display:inline-flex;align-items:center;gap:6px}.mr-leg .mrc{padding:1px 8px;min-width:0}.mr-leg .mrc.out{border:1px dashed var(--line);height:16px;width:22px;border-radius:6px}
+.mo.pre{opacity:.55}.mo.pre .mh span{color:var(--ink3)}
 .row{display:flex;align-items:center;gap:14px;padding:13px 20px;border-top:1px solid var(--line);min-width:0}
 .rows>.row:first-child{border-top:0}
 .row .g{flex:1;min-width:0}
@@ -1159,6 +1167,35 @@ var BN = {
   "sec": "সেকেন্ড",
   "times": "বার",
 
+  /* রিপোর্ট ও আজকের ব্যাখ্যা (২০২৬-১১-১৬) */
+  "Installments from your contracts that are late or due within {0} days.": "চুক্তির যে কিস্তির দিন পেরিয়ে গেছে, বা {0} দিনের মধ্যে দিতে হবে।",
+  "Creators whose follow-up date has come (you set it when logging a contact).": "যাঁদের সাথে আবার কথা বলার দিন এসে গেছে (যোগাযোগ লেখার সময় যে তারিখ দিয়েছিলেন)।",
+  "Ad contracts where you asked for a monthly report or photo.": "যে বিজ্ঞাপনের চুক্তিতে প্রতি মাসে রিপোর্ট বা ছবি চেয়েছেন।",
+  "{0}: {1} of {2} received": "{0}: {2}টার {1}টা এসেছে",
+  "Not received: {0}": "আসেনি: {0}",
+  "Monthly contracts (\"every month\") where a month's content has not arrived. Months before you added the contract here are not counted.": "\"প্রতি মাসে\" ধরনের চুক্তি, যেখানে কোনো মাসের কনটেন্ট আসেনি। এখানে চুক্তি তোলার আগের মাসগুলো গোনা হয় না।",
+  "Proof (optional)": "প্রমাণ (ঐচ্ছিক)",
+  "Ask them for proof every month (report or photo) — remind me if a month is missing": "প্রতি মাসে প্রমাণ (রিপোর্ট বা ছবি) চাইব — কোনো মাসেরটা না এলে মনে করাবে",
+  "Before this contract was added to PR Desk": "PR Desk-এ এই চুক্তি তোলার আগের মাস",
+  "Proof is optional for this contract — add it when you have it. To get reminders, turn it on in Edit contract.": "এই চুক্তিতে প্রমাণ বাধ্যতামূলক নয় — হাতে এলে যোগ করে রাখুন। মনে করানো চাইলে \"চুক্তি বদলান\"-এ চালু করুন।",
+  "proof every month": "প্রতি মাসে প্রমাণ",
+  "{0} in total · {1} received": "মোট {0}টা · এসেছে {1}টা",
+  "no fixed number": "নির্দিষ্ট সংখ্যা নেই",
+  "running": "চলছে",
+  "waiting": "অপেক্ষায়",
+  "received": "এসেছে",
+  "not received": "আসেনি",
+  "received (or proof given)": "এসেছে (বা প্রমাণ দিয়েছে)",
+  "monthly content not received": "মাসের কনটেন্ট আসেনি",
+  "this month — still waiting": "চলতি মাস — এখনো অপেক্ষায়",
+  "before the contract was added here — not counted": "এখানে চুক্তি তোলার আগে — গোনা হয় না",
+  "nothing that month (no monthly target)": "সে মাসে কিছু আসেনি (মাসিক লক্ষ্য নেই)",
+  "ad running, proof not required": "বিজ্ঞাপন চলছে, প্রমাণ বাধ্যতামূলক নয়",
+  "blank = outside the contract term": "ফাঁকা = চুক্তির মেয়াদের বাইরে",
+  "every active contract, last 6 months": "সব চলতি চুক্তি, শেষ ৬ মাস",
+  "Creator · contract · what is expected": "ক্রিয়েটর · চুক্তি · কী আসার কথা",
+  "No contracts in these months.": "এই মাসগুলোতে কোনো চুক্তি নেই।",
+
   /* লগইন */
   'Profile photo': 'প্রোফাইলের ছবি', 'Profile photos': 'প্রোফাইলের ছবি', 'From YouTube': 'YouTube থেকে', 'From Facebook': 'Facebook থেকে', 'Uploaded': 'আপলোড করা', 'From an image link': 'ছবির লিংক থেকে',
   'Added by you': 'আপনার দেওয়া', 'No photo found automatically': 'নিজে থেকে ছবি পাওয়া যায়নি', 'No photo yet': 'এখনো ছবি নেই', 'From their links': 'তাঁদের লিংক থেকে', 'Upload': 'আপলোড',
@@ -1663,7 +1700,7 @@ function dealMonths(d) {
 /* একটা চুক্তির হিসাব — কনটেন্ট, টাকা, মেয়াদ, কী দেওয়া নেই */
 function calc(d) {
   var cs = S.CB[d.id] || [], ks = S.KB[d.id] || [], td = today(), cm = td.slice(0, 7), items = d.items || [];
-  var o = { cs: cs, ks: ks, items: [], months: [], perM: 0, exp: 0, got: 0, short: 0, cur: null };
+  var o = { cs: cs, ks: ks, items: [], months: [], perM: 0, exp: 0, got: 0, short: 0, cur: null }, crM = String(d.created || '').slice(0, 7);
   var base = items.reduce(function (s, it) { return s + num(it.base); }, 0);
   o.got = base + cs.length;
   o.items = items.map(function (it) { return { k: it.k, name: it.name, qty: num(it.qty), where: it.where, got: num(it.base) + cs.filter(function (c) { return c.item === it.k; }).length }; });
@@ -1671,7 +1708,8 @@ function calc(d) {
     o.perM = items.reduce(function (s, it) { return s + num(it.qty); }, 0);
     o.months = dealMonths(d).map(function (m) {
       var mc = cs.filter(function (c) { return c.month === m; });
-      var st = m > cm ? 'future' : mc.length >= o.perM ? 'ok' : m === cm ? 'cur' : 'short';
+      // PR Desk-এ চুক্তি তোলার আগের মাস = 'pre' (হিসাব রাখা হয়নি — অনুপস্থিত নয়)
+      var st = m > cm ? 'future' : mc.length >= o.perM ? 'ok' : m === cm ? 'cur' : crM && m < crM ? 'pre' : 'short';
       if (st === 'short' && d.status === 'active') o.short += o.perM - mc.length;
       var r = { m: m, exp: o.perM, got: mc.length, cs: mc, st: st }; if (m === cm) o.cur = r; return r;
     });
@@ -1686,10 +1724,10 @@ function calc(d) {
   o.total = d.model === 'per' ? num(d.rate) * (o.exp || 0) : (num(d.total) || ks.reduce(function (s, k) { return s + num(k.amount); }, 0));
   var ms = dealMonths(d); o.mTotal = ms.length; o.mGone = ms.filter(function (m) { return m <= cm; }).length;
   o.ended = !!(d.end && d.end < td); o.endIn = d.end ? dd(td, d.end) : null;
-  o.ad = !!(d.ad && num(d.ad.qty)); o.pm = []; o.missProof = 0;
+  o.ad = !!(d.ad && num(d.ad.qty)); o.pm = []; o.missProof = 0; o.proofOn = !!(d.ad && d.ad.proof);
   if (o.ad) {   // বিজ্ঞাপন: প্রতি মাসের প্রমাণ
     var pf = S.PB[d.id] || [];
-    o.pm = ms.map(function (m) { var w = pf.filter(function (x) { return x.month === m; })[0]; return { m: m, w: w, st: w ? 'ok' : m > cm ? 'future' : m === cm ? 'cur' : 'miss' }; });
+    o.pm = ms.map(function (m) { var w = pf.filter(function (x) { return x.month === m; })[0]; return { m: m, w: w, st: w ? 'ok' : m > cm ? 'future' : !o.proofOn ? 'run' : m === cm ? 'cur' : crM && m < crM ? 'pre' : 'miss' }; });
     if (d.status === 'active') o.missProof = o.pm.filter(function (r) { return r.st === 'miss'; }).length;
   }
   o.missing = [];
@@ -1832,7 +1870,7 @@ function payRow(k, opt) {
   var when = k.due && k.st !== 'paid' ? ' · ' + (over ? '<span class="neg nw">' + t('{0} days overdue', N(dd(k.due, today()))) + '</span>' : now ? '<span class="warn nw">' + t('today') + '</span>' : '<span class="nw">' + rel(k.due) + '</span>') : '';
   var acts = payActs(k) + (k.st === 'paid' && opt.undo ? '<button class="btn xs ghost" data-a="pay-due" data-id="' + esc(k.id) + '" title="' + t('Undo') + '">' + icon('undo', 's') + '</button>' : '');
   return '<div class="row">' + dateBox(k.due, k.st === 'paid' ? '' : over ? 'bad' : now ? 'warn' : '') +
-    '<div class="g' + (opt.noLink ? '' : ' click') + '"' + (opt.noLink ? '' : ' data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"') + '><div class="t">' + esc(p.name || d.title || '') + ' <span>· ' + esc(lbl(k.label)) + '</span></div>' +
+    '<div class="g' + (opt.noLink ? '' : ' click') + '"' + (opt.noLink ? '' : ' data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"') + '><div class="t">' + esc(p.name || d.title || '') + ' <span>· ' + esc(lbl(k.label)) + (p.name && d.title ? ' · ' + esc(d.title) : '') + '</span></div>' +
     '<div class="s"><b style="color:var(--ink)" class="nw">' + tk(payAmt(k)) + '</b> · ' + payStatus(k) + when + '</div></div>' +
     (acts ? '<div class="acts">' + acts + '</div>' : '') + '</div>';
 }
@@ -1883,17 +1921,17 @@ function homePage() {
     '<button class="st" data-go="#reports" data-tab="monthly"><small>' + t('Content received in {0}', MON[LANG][+cm.slice(5) - 1]) + '</small><b>' + N(gotM) + '</b><span>' + (expLeft ? t('{0} more expected from monthly contracts', N(expLeft)) : t('from all contracts')) + '</span></button>' +
     '<button class="st" data-go="#contracts"><small>' + t('Active contracts') + '</small><b>' + N(actN) + '</b><span>' + t('{0} creators', N(S.partners.filter(function (p) { return stageOf(p) === 'active'; }).length)) + '</span></button></div>';
   var lim = S.open.todo ? 999 : 8, shown = 0;
-  var sec = function (title, color, list, fn) {
+  var sec = function (title, color, list, fn, why) {
     if (!list.length) return '';
     var rows = list.filter(function () { return shown++ < lim; }).map(fn).join('');
-    return '<div class="grp"><span class="dot" style="background:' + color + '"></span>' + title + '<span class="c">' + N(list.length) + '</span></div><div class="rows">' + rows + '</div>';
+    return '<div class="grp"><span class="dot" style="background:' + color + '"></span>' + title + '<span class="c">' + N(list.length) + '</span></div>' + (why ? '<div class="grp-n">' + why + '</div>' : '') + '<div class="rows">' + rows + '</div>';
   };
-  var todo = sec(t('Payments due'), 'var(--neg)', pays, function (x) { return payRow(x.k); }) +
+  var todo = sec(t('Payments due'), 'var(--neg)', pays, function (x) { return payRow(x.k); }, t('Installments from your contracts that are late or due within {0} days.', N(Math.max(7, num(S.set.remindDays))))) +
     sec(t('Follow-ups'), 'var(--info)', fus, function (x) {
       var p = x.p, over = p.next < td;
       return '<div class="row">' + av(p) + '<div class="g click" data-go="#p/' + esc(p.id) + '"><div class="t">' + esc(p.name) + '</div><div class="s">' + (p.nextNote ? esc(p.nextNote) + ' · ' : '') + (over ? '<span class="neg">' + t('since {0}', rel(p.next)) + '</span>' : t('today')) + '</div></div>' +
         '<div class="acts">' + (p.phone ? '<a class="btn sm" href="tel:' + esc(telOf(p)) + '">' + t('Call') + '</a>' : '') + '<button class="btn sm" data-a="log" data-id="' + esc(p.id) + '">' + t('Log') + '</button><button class="btn sm ghost" data-a="snooze" data-id="' + esc(p.id) + '">' + t('Tomorrow') + '</button></div></div>';
-    }) +
+    }, t('Creators whose follow-up date has come (you set it when logging a contact).')) +
     sec(t('Signed agreement not received'), 'var(--warn)', sgs, function (x) {
       var a = x.a, p = S.P[a.pid] || { name: a.name };
       return '<div class="row">' + av(p) + '<div class="g click" data-a="ag-open" data-id="' + esc(a.id) + '"><div class="t">' + esc(p.name || a.name) + ' <span>· ' + esc(a.ref) + '</span></div><div class="s">' + t('Final since {0} — no signed copy yet', dShort(a.finalAt)) + '</div></div>' +
@@ -1903,14 +1941,16 @@ function homePage() {
       var d = x.d, p = S.P[d.pid] || {};
       return '<div class="row">' + av(p) + '<div class="g click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><div class="t">' + esc(p.name || '') + ' <span>· ' + esc(d.title) + '</span></div><div class="s">' + t('No report or photo yet for {0}', mLabel(x.m)) + ' · ' + airtimeTxt(d.ad) + '</div></div>' +
         '<div class="acts"><button class="btn sm pri" data-a="proof-new" data-did="' + esc(d.id) + '" data-m="' + x.m + '">' + t('Add proof') + '</button></div></div>';
-    }) +
+    }, t('Ad contracts where you asked for a monthly report or photo.')) +
     sec(t('Content expected'), 'var(--warn)', cts, function (x) {
       var d = x.d, c = x.c, p = S.P[d.pid] || {}, cur = c.cur || { got: 0, exp: c.perM };
-      var s = cur.got < cur.exp ? t('{0} of {1} received for {2}', N(cur.got), N(cur.exp), MON[LANG][+curM().slice(5) - 1]) : '';
-      if (c.short) s += (s ? ' · ' : '') + '<span class="neg">' + t('{0} missed from earlier months', N(c.short)) + '</span>';
+      var s = cur.got < cur.exp ? t('{0}: {1} of {2} received', MON[LANG][+curM().slice(5) - 1], N(cur.got), N(cur.exp)) : '';
+      var miss = c.months.filter(function (r) { return r.st === 'short'; }).map(function (r) { return mShort(r.m); });
+      if (miss.length) s += (s ? ' · ' : '') + '<span class="neg">' + t('Not received: {0}', miss.join(', ')) + '</span>';
+      s += ' · ' + t('{0} a month', N(c.perM));
       return '<div class="row">' + av(p) + '<div class="g click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><div class="t">' + esc(p.name || '') + ' <span>· ' + esc(d.title) + '</span></div><div class="s">' + s + '</div></div>' +
         '<div class="acts"><button class="btn sm pri" data-a="content-new" data-did="' + esc(d.id) + '">' + t('Add content') + '</button></div></div>';
-    });
+    }, t('Monthly contracts ("every month") where a month\'s content has not arrived. Months before you added the contract here are not counted.'));
   html += '<div class="two"><div class="card" id="todoCard"><div class="ch"><h3>' + t('To do today') + '</h3></div>' +
     (tasks.length ? todo + (tasks.length > 8 ? '<button class="more" data-a="more" data-k="todo">' + (S.open.todo ? t('Show less') : t('Show all {0}', N(tasks.length))) + '</button>' : '<div style="height:8px"></div>')
       : '<div class="clear">' + icon('check') + '<span>' + t('All clear — nothing to do today.') + '</span></div>') + upcomingHtml() + '</div>' +
@@ -2138,7 +2178,7 @@ function dealBlock(d, inPast) {
   if (!c.ad && !c.cs.length) got = '<div class="muted s13">' + (c.got ? t('{0} received before (no links)', N(c.got)) : t('Nothing received yet.')) + '</div>';
   var leftH = c.ad ? t('Ad airtime') : t('Content'), leftS = c.ad ? '' : (c.exp ? t('{0} of {1} received', N(c.got), N(c.exp)) : t('{0} received', N(c.got)));
   var left = '<div><h4>' + leftH + '<span>' + leftS + '</span></h4>' + (del ? '<div class="dc-del">' + del + '</div>' : '') +
-    (c.ad ? '<h4 style="margin-top:16px">' + t('Proof each month') + '<span>' + t('{0} of {1}', N(c.pm.filter(function (r) { return r.w; }).length), N(c.pm.filter(function (r) { return r.st !== 'future'; }).length)) + '</span></h4>' : (del ? '<h5>' + t('Received') + '</h5>' : '')) + got +
+    (c.ad ? '<h4 style="margin-top:16px">' + (c.proofOn ? t('Proof each month') : t('Proof (optional)')) + '<span>' + t('{0} of {1}', N(c.pm.filter(function (r) { return r.w; }).length), N(c.pm.filter(function (r) { return r.st !== 'future'; }).length)) + '</span></h4>' : (del ? '<h5>' + t('Received') + '</h5>' : '')) + got +
     (c.mTotal && !c.ad && d.plan !== 'month' ? '<div class="sc" style="margin-top:14px"><span class="muted">' + t('Term') + '</span><b>' + t('{0}/{1} months', N(c.mGone), N(c.mTotal)) + '</b><div class="bar time"><i style="width:' + Math.round(c.mGone / c.mTotal * 100) + '%"></i></div></div>' : '') + '</div>';
   // টাকা
   var money = c.ks.length ? c.ks.map(function (k) {
@@ -2310,7 +2350,7 @@ function contentForm(o) {
   openSheet(c ? t('Edit content') : t('Add content'),
     '<div class="row" style="padding:12px 0 4px;border:0">' + av(p) + '<div class="g"><div class="t">' + esc(p.name || '') + '</div><div class="s">' + esc(d.title) + ' · ' + t((MODELS[d.model] || { s: 'Type not set' }).s) + '</div></div>' +
     (c ? '' : '<button class="btn xs ghost" data-a="cf-change">' + t('Change') + '</button>') + '</div>' +
-    '<div class="g2"><div><label class="fl">' + (d.plan === 'month' ? t('For which month') : t('Month')) + '</label>' + sel(mOpts, defM, 'id="cf_m"') + '</div>' +
+    '<div class="g2">' + (d.plan === 'month' ? '<div><label class="fl">' + t('For which month') + '</label>' + sel(mOpts, defM, 'id="cf_m"') + '</div>' : '') +
     '<div><label class="fl">' + t('Received on') + '</label><input class="in" type="date" id="cf_date" value="' + esc(c ? c.date : today()) + '"></div></div>' +
     ((d.items || []).length > 1 ? '<label class="fl">' + t('Which deliverable') + '</label>' + sel(d.items.map(function (it) { return [it.k, it.name + (it.where ? ' — ' + it.where : '')]; }), c ? c.item : d.items[0].k, 'id="cf_item"') : '') +
     '<label class="fl">' + t('Title') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="cf_title" value="' + esc(c ? c.title : '') + '" placeholder="' + t('e.g. Admission prep video') + '">' +
@@ -2790,7 +2830,8 @@ function drawDealForm() {
         '<div><label class="fl">' + t('Every') + '</label>' + sel([['hour', t('hour')], ['day', t('day')], ['week', t('week')], ['month', t('month')]], ad.per, 'id="a_per" data-df') + '</div></div>' +
         (W && W.air ? wasH(W.air) : '') +
         '<div class="g2"><div><label class="fl">' + t('Where it runs') + '</label><input class="in" id="a_where" data-df value="' + esc(ad.where || '') + '" placeholder="' + t('e.g. Metro Rail station screens') + '"></div>' +
-        '<div><label class="fl">' + t('Time slot') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="a_slot" data-df value="' + esc(ad.slot || '') + '" placeholder="' + t('e.g. 7 am – 10 pm') + '"></div></div>';
+        '<div><label class="fl">' + t('Time slot') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="a_slot" data-df value="' + esc(ad.slot || '') + '" placeholder="' + t('e.g. 7 am – 10 pm') + '"></div></div>' +
+        ckl('a_proof', !!ad.proof, t('Ask them for proof every month (report or photo) — remind me if a month is missing'));
       if (DF.renew && W.ad) h += '<div style="margin-top:10px">' + ckl('c_keep', DF.keepAd, t('Keep the same ad running: {0}', '<b>' + esc(W.ad.title || t('Ad video')) + '</b>')) + '</div>';
       if (!d.id && !(DF.renew && W.ad && DF.keepAd)) h += '<div class="g2"><div><label class="fl">' + t('Ad that will run') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="c_title" data-df value="' + esc(DF.creative.title) + '" placeholder="' + t('e.g. Admission ad 2027') + '"></div>' +
         '<div><label class="fl">' + t('Video link') + '</label><input class="in" id="c_link" data-df value="' + esc(DF.creative.link) + '" placeholder="' + t('Drive / YouTube link') + '"></div></div>';
@@ -2874,7 +2915,7 @@ function readDealForm() {
   ['adv', 'advDate', 'n', 'every', 'first'].forEach(function (k) { set(P, k, v('p_' + k)); });
   if ($('p_advPaid')) P.advPaid = $('p_advPaid').checked;
   if ($('p_mode')) P.mode = segVal('p_mode');
-  if ($('a_qty')) d.ad = { qty: v('a_qty'), unit: v('a_unit'), per: v('a_per'), where: v('a_where'), slot: v('a_slot') };
+  if ($('a_qty')) d.ad = { qty: v('a_qty'), unit: v('a_unit'), per: v('a_per'), where: v('a_where'), slot: v('a_slot'), proof: !!($('a_proof') && $('a_proof').checked) };
   if ($('c_title')) DF.creative = { title: v('c_title'), link: v('c_link').trim() };
   if ($('c_keep')) DF.keepAd = $('c_keep').checked;
 }
@@ -2972,10 +3013,11 @@ function adProofs(d, c) {
   var cells = c.pm.map(function (r) {
     var slot = r.w ? '<button class="slot got" data-a="w-edit" data-id="' + esc(r.w.id) + '" title="' + esc(wLink(r.w)) + '">✓</button>'
       : r.st === 'future' || d.status !== 'active' ? '<span class="slot"></span>' : '<button class="slot" data-a="proof-new" data-did="' + esc(d.id) + '" data-m="' + r.m + '" title="' + t('Add proof') + '">+</button>';
-    return '<div class="mo ' + (r.st === 'miss' ? 'short' : r.st) + '"><div class="mh">' + mShort(r.m) + '<span>' + (r.st === 'ok' ? '✓' : r.st === 'miss' ? '!' : '') + '</span></div><div class="slots">' + slot + '</div></div>';
+    return '<div class="mo ' + (r.st === 'miss' ? 'short' : r.st === 'run' ? '' : r.st) + '" title="' + (r.st === 'pre' ? esc(t('Before this contract was added to PR Desk')) : '') + '"><div class="mh">' + mShort(r.m) + '<span>' + (r.st === 'ok' ? '✓' : r.st === 'miss' ? '!' : '') + '</span></div><div class="slots">' + slot + '</div></div>';
   }).join('');
   return (c.pm.length ? '<div class="mgrid">' + cells + '</div>' : '<div class="muted" style="font-size:13px">' + t('No term set') + '</div>') +
     (c.missProof ? '<div class="note warn" style="margin-top:10px">' + t('{0} month(s) without proof', N(c.missProof)) + '</div>' : '') +
+    (!c.proofOn ? '<div class="muted" style="font-size:12px;margin-top:8px">' + t('Proof is optional for this contract — add it when you have it. To get reminders, turn it on in Edit contract.') + '</div>' : '') +
     (d.status === 'active' ? '<button class="btn sm pri w" style="margin-top:10px" data-a="proof-new" data-did="' + esc(d.id) + '" data-m="' + ((c.pm.filter(function (r) { return r.st === 'miss'; }).pop() || {}).m || (c.pm.some(function (r) { return r.m === cm; }) ? cm : '')) + '">' + icon('plus', 's') + t('Add proof') + '</button>' : '');
 }
 
@@ -3032,7 +3074,7 @@ document.addEventListener('click', function (ev) {
   }
 });
 document.addEventListener('input', function (ev) { var e = ev.target; if (DF && $('ov') && e.closest && e.closest('#ov') && (e.hasAttribute('data-df') || e.hasAttribute('data-it') || (DF.manual && e.hasAttribute('data-k')))) { if (e.tagName !== 'SELECT' && e.type !== 'date' && e.type !== 'checkbox') dfChanged(e); } });
-document.addEventListener('change', function (ev) { var e = ev.target; if (DF && $('ov') && e.closest && e.closest('#ov') && (e.hasAttribute('data-df') || e.id === 'p_advPaid' || e.id === 'c_keep' || (DF.manual && e.hasAttribute('data-k')))) { if (e.id === 'c_keep') { readDealForm(); drawDealForm(); return; } dfChanged(e); } });
+document.addEventListener('change', function (ev) { var e = ev.target; if (DF && $('ov') && e.closest && e.closest('#ov') && (e.hasAttribute('data-df') || e.id === 'p_advPaid' || e.id === 'c_keep' || e.id === 'a_proof' || (DF.manual && e.hasAttribute('data-k')))) { if (e.id === 'c_keep') { readDealForm(); drawDealForm(); return; } dfChanged(e); } });
 
 /* ═════════════════════════ PR Desk — Discover, Reports, Tidy, Settings ═════════════════════════ */
 
@@ -3359,27 +3401,63 @@ function workTable() {
   }));
 }
 /* মাসিক কনটেন্ট — কে কোন মাসে দিল/দিল না */
+/* মাসিক কনটেন্ট — কে কোন মাসে কী দিলেন। সব চলতি চুক্তি (মাসিক, মোট-হিসাবের, বিজ্ঞাপন); ঘরে সংখ্যা নয়, কথায় */
+function mrCell(cls, txt, tip) { return '<td class="mr"><span class="mrc ' + cls + '"' + (tip ? ' title="' + esc(tip) + '"' : '') + '>' + txt + '</span></td>'; }
+function mrNeed(d, c) {   // চুক্তিতে কী আসার কথা — এক লাইনে
+  if (c.ad) return airtimeTxt(d.ad) + (c.proofOn ? ' · ' + t('proof every month') : '');
+  if (d.plan === 'month') return t('{0} a month', N(c.perM));
+  return c.exp ? t('{0} in total · {1} received', N(c.exp), N(c.got)) : t('no fixed number');
+}
 function monthlyReport() {
   var cm = curM(); if (!RF.m) RF.m = cm;
   var months = []; for (var i = 5; i >= 0; i--) months.push(mAdd(RF.m, -i));
-  var ds = S.deals.filter(function (d) { return (d.plan === 'month' || isAdDeal(d)) && d.status !== 'cancel' && dealMonths(d).some(function (m) { return months.indexOf(m) !== -1; }); })
-    .sort(function (a, b) { return ((S.P[a.pid] || {}).name || '').localeCompare((S.P[b.pid] || {}).name || ''); });
+  var inWin = function (d) { var ms = dealMonths(d); return ms.some(function (m) { return months.indexOf(m) !== -1; }); };
+  var ds = S.deals.filter(function (d) {
+    if (d.status === 'cancel') return false;
+    var has = (S.CB[d.id] || []).some(function (w) { return months.indexOf(w.month) !== -1; }) || (S.PB[d.id] || []).some(function (w) { return months.indexOf(w.month) !== -1; });
+    return has || (d.status === 'active' && (inWin(d) || !d.start));
+  }).sort(function (a, b) { return ((S.P[a.pid] || {}).name || '').localeCompare((S.P[b.pid] || {}).name || ''); });
   var list = S.works.filter(function (w) { return w.month === RF.m && isWork(w); }).sort(function (a, b) { return a.date < b.date ? 1 : -1; });
-  var grid = ds.length ? '<div style="overflow-x:auto"><table class="tb"><tr><th>' + t('Creator') + '</th>' + months.map(function (m) { return '<th style="text-align:center">' + mShort(m) + '</th>'; }).join('') + '</tr>' +
-    ds.map(function (d) {
-      var c = calc(d), p = S.P[d.pid] || {};
-      return '<tr><td><div class="who click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name || '') + '</b><small>' + esc(d.title) + '</small></div></div></td>' + months.map(function (m) {
-        if (c.ad) { var q = c.pm.filter(function (x) { return x.m === m; })[0]; if (!q) return '<td style="text-align:center" class="muted">·</td>';
-          return '<td style="text-align:center"><span class="pill ' + (q.st === 'ok' ? 'ok' : q.st === 'miss' ? 'bad' : q.st === 'cur' ? 'warn' : '') + '">' + (q.st === 'ok' ? '✓ ' + t('proof') : q.st === 'future' ? '—' : t('no proof')) + '</span></td>'; }
-        var r = c.months.filter(function (x) { return x.m === m; })[0];
-        if (!r) return '<td style="text-align:center" class="muted">·</td>';
-        var cls = r.st === 'ok' ? 'ok' : r.st === 'short' ? 'bad' : r.st === 'cur' ? 'warn' : '';
-        return '<td style="text-align:center"><span class="pill ' + cls + '">' + (r.st === 'future' ? '—' : N(r.got) + '/' + N(r.exp)) + '</span></td>';
-      }).join('') + '</tr>';
-    }).join('') + '</table></div>' : empty('cal', t('No monthly contracts in these months.'));
+  var rows = ds.map(function (d) {
+    var c = calc(d), p = S.P[d.pid] || {}, ms = dealMonths(d), crM = String(d.created || '').slice(0, 7);
+    var cells = months.map(function (m) {
+      var inTerm = !ms.length || ms.indexOf(m) !== -1, got = (S.CB[d.id] || []).filter(function (w) { return w.month === m; }).length;
+      if (c.ad) {
+        var q = c.pm.filter(function (x) { return x.m === m; })[0];
+        if (!q) return mrCell('out', '');
+        if (q.st === 'ok') return mrCell('ok', '✓ ' + t('proof'), wLink(q.w));
+        if (q.st === 'future') return mrCell('out', '');
+        if (q.st === 'run') return mrCell('run', t('running'));
+        if (q.st === 'pre') return mrCell('pre', '—', t('Before this contract was added to PR Desk'));
+        if (q.st === 'cur') return mrCell('wait', t('waiting'));
+        return mrCell('bad', '✗ ' + t('no proof'));
+      }
+      if (!inTerm) return got ? mrCell('ok', '✓ ' + N(got)) : mrCell('out', '');
+      if (m > cm) return mrCell('out', '');
+      if (d.plan === 'month') {
+        var r = c.months.filter(function (x) { return x.m === m; })[0] || { st: 'out', got: got, exp: c.perM };
+        if (r.st === 'ok') return mrCell('ok', '✓ ' + (r.got > 1 ? t('{0} received', N(r.got)) : t('received')));
+        if (r.st === 'cur') return mrCell('wait', r.got ? t('{0} of {1}', N(r.got), N(r.exp)) : t('waiting'));
+        if (r.st === 'pre') return r.got ? mrCell('ok', '✓ ' + N(r.got)) : mrCell('pre', '—', t('Before this contract was added to PR Desk'));
+        return mrCell('bad', r.got ? t('{0} of {1}', N(r.got), N(r.exp)) : '✗ ' + t('not received'));
+      }
+      return got ? mrCell('ok', '✓ ' + (got > 1 ? t('{0} received', N(got)) : t('received'))) : mrCell('none', '·');
+    }).join('');
+    return '<tr><td><div class="who click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name || '') + '</b><small>' + esc(d.title) + ' · ' + mrNeed(d, c) + '</small></div></div></td>' + cells + '</tr>';
+  }).join('');
+  var legend = '<div class="mr-leg">' +
+    '<span><i class="mrc ok">✓</i>' + t('received (or proof given)') + '</span>' +
+    '<span><i class="mrc bad">✗</i>' + t('monthly content not received') + '</span>' +
+    '<span><i class="mrc wait">…</i>' + t('this month — still waiting') + '</span>' +
+    '<span><i class="mrc pre">—</i>' + t('before the contract was added here — not counted') + '</span>' +
+    '<span><i class="mrc none">·</i>' + t('nothing that month (no monthly target)') + '</span>' +
+    '<span><i class="mrc run">' + t('running') + '</i>' + t('ad running, proof not required') + '</span>' +
+    '<span><i class="mrc out"></i>' + t('blank = outside the contract term') + '</span></div>';
   return '<div class="tools"><button class="btn sm" data-a="rm-m" data-k="-1">' + icon('left', 's') + '</button><b style="min-width:150px;text-align:center">' + mLabel(RF.m) + '</b><button class="btn sm" data-a="rm-m" data-k="1"' + (RF.m >= cm ? ' disabled' : '') + '>' + icon('right', 's') + '</button>' +
     (RF.m !== cm ? '<button class="btn sm ghost" data-a="rm-m" data-k="0">' + t('This month') + '</button>' : '') + '</div>' +
-    '<div class="card"><div class="ch"><h3>' + t('Who delivered each month') + '</h3><span class="muted" style="font-size:12.5px">' + t('received / expected · ads: proof') + '</span></div>' + grid + '</div>' +
+    '<div class="card"><div class="ch"><h3>' + t('Who delivered each month') + '</h3><span class="muted" style="font-size:12.5px">' + t('every active contract, last 6 months') + '</span></div>' +
+    (ds.length ? '<div style="overflow-x:auto"><table class="tb mrt"><tr><th>' + t('Creator · contract · what is expected') + '</th>' + months.map(function (m) { return '<th style="text-align:center"' + (m === cm ? ' class="cur"' : '') + '>' + mShort(m) + '</th>'; }).join('') + '</tr>' + rows + '</table></div>' + legend
+      : empty('cal', t('No contracts in these months.'))) + '</div>' +
     '<div class="card"><div class="ch"><h3>' + t('Content received in {0}', mLabel(RF.m)) + '</h3><span class="c">' + N(list.length) + '</span></div>' +
     (list.length ? '<div class="rows">' + list.map(function (c) { return contentRow(c); }).join('') + '</div>' : empty('inbox', t('Nothing received this month.'))) + '</div>';
 }
@@ -4556,7 +4634,7 @@ document.addEventListener('click', function (ev) {
     case 'cf-change': var keepM = $('cf_m') ? $('cf_m').value : ''; closeOv(); pickDeal(t('Whose content?'), function (did) { contentForm({ did: did, m: keepM }); }); break;
     case 'cf-save':
       var links = {}; PLAT.forEach(function (x) { var lv = $('cf_' + x[0]).value.trim(); if (lv) links[x[0]] = lv; });
-      var cx = { id: CF.id, did: CF.did, month: $('cf_m').value, date: $('cf_date').value, item: $('cf_item') ? $('cf_item').value : '', title: $('cf_title').value,
+      var cx = { id: CF.id, did: CF.did, month: $('cf_m') ? $('cf_m').value : ($('cf_date').value || today()).slice(0, 7), date: $('cf_date').value, item: $('cf_item') ? $('cf_item').value : '', title: $('cf_title').value,
                  drive: $('cf_drive').value.trim(), links: links, note: $('cf_note').value, paid: segVal('cf_paid') === '1' };
       if (!Object.keys(links).length && !cx.drive && !cx.title && !confirm(t('No link, file or title — save anyway?'))) return;
       api('apiSaveContent', [cx], a).then(function (r) {
