@@ -2957,10 +2957,7 @@ function dealSave(a) {
     if (outW.length) {
       var ms = outW.map(function (w) { return mLabel(w.month); }).filter(function (m, i, A) { return A.indexOf(m) === i; }).join(', ');
       var due = outW.filter(function (w) { var k = w.payId && S.K[w.payId]; return k && k.st !== 'paid'; }).length;
-      if (confirm(t('{0} content(s) ({1}) now fall outside the contract term.', N(outW.length), ms) + (due ? '
-' + t('{0} of them still have money due.', N(due)) : '') + '
-
-' + t('OK = delete them (with any unpaid amount) · Cancel = keep them'))) P0.drop = outW.map(function (w) { return w.id; });
+      if (confirm(t('{0} content(s) ({1}) now fall outside the contract term.', N(outW.length), ms) + (due ? '\n' + t('{0} of them still have money due.', N(due)) : '') + '\n\n' + t('OK = delete them (with any unpaid amount) · Cancel = keep them'))) P0.drop = outW.map(function (w) { return w.id; });
     }
   }
   var renew = DF.renew, keep = DF.keepAd && DF.was && DF.was.ad, cr = DF.creative;
