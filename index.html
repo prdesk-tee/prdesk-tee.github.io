@@ -1066,7 +1066,7 @@ var BN = {
 
   /* বার্তা */
   'follow up {0}': 'খোঁজ {0}', 'Log out?': 'লগআউট করবেন?', 'No link, file or title — save anyway?': 'লিংক, ফাইল বা শিরোনাম কিছুই নেই — তবু সেভ করবেন?', 'Content updated': 'কনটেন্ট বদলানো হলো',
-  'Content saved': 'কনটেন্ট লেখা হলো', '{0} to pay': '{0} দিতে হবে', 'Delete this content?': 'এই কনটেন্ট মুছবেন?', '(If its payment is still due, that is removed too.)': '(এর টাকা বাকি থাকলে সেই হিসাবও মুছে যাবে।)',
+  'Content saved': 'কনটেন্ট লেখা হলো', '{0} to pay': '{0} দিতে হবে', 'Delete this content?': 'এই কনটেন্ট মুছবেন?', '{0} content(s) ({1}) now fall outside the contract term.': '{0}টা কনটেন্ট ({1}) এখন চুক্তির মেয়াদের বাইরে পড়ছে।', '{0} of them still have money due.': 'এর মধ্যে {0}টার টাকা এখনো বাকি দেখাচ্ছে।', 'OK = delete them (with any unpaid amount) · Cancel = keep them': 'OK = মুছে দিন (না-দেওয়া টাকাসহ) · Cancel = রেখে দিন', '(If its payment is still due, that is removed too.)': '(এর টাকা বাকি থাকলে সেই হিসাবও মুছে যাবে।)',
   'Enter a name.': 'নাম লিখুন।', '{0} has {1} contract(s). Delete those first — or set the status to "Dropped".': '{0}-এর {1}টা চুক্তি আছে। আগে সেগুলো মুছুন — অথবা অবস্থা "বাদ" করে রাখুন।',
   'Delete "{0}" and their contact history? This cannot be undone.': '"{0}" আর তাঁর যোগাযোগের খাতা মুছবেন? আর ফেরানো যাবে না।', 'Add the YouTube link first.': 'আগে YouTube লিংক দিন।',
   'Added: {0}': 'যোগ হলো: {0}', 'Nothing new found on the channel.': 'চ্যানেলে নতুন কিছু পাওয়া যায়নি।', 'Nothing to add.': 'যোগ করার কিছু নেই।', '{0} added': '{0} জন যোগ হলেন',
@@ -2951,6 +2951,18 @@ function dealSave(a) {
   d.items = DF.what === 'ad' ? [] : d.items.filter(function (it) { return String(it.name || '').trim(); });
   var P0 = dealPayload(), ts = P0.pays.reduce(function (s, k) { return s + num(k.amount); }, 0);
   if (d.model !== 'per' && num(P0.total) && P0.pays.length && Math.abs(ts - num(P0.total)) > 1 && !confirm(t('The installments add up to {0}, but the total is {1}. Save anyway?', tk(ts), tk(P0.total)))) return;
+  if (d.id && d.start) {   // মেয়াদ বদলে যে কনটেন্ট বাইরে পড়ল
+    var inM = {}; dealMonths(d).forEach(function (m) { inM[m] = 1; });
+    var outW = (S.CB[d.id] || []).filter(function (w) { return w.item !== '_ad' && w.item !== '_proof' && w.month && !inM[w.month]; });
+    if (outW.length) {
+      var ms = outW.map(function (w) { return mLabel(w.month); }).filter(function (m, i, A) { return A.indexOf(m) === i; }).join(', ');
+      var due = outW.filter(function (w) { var k = w.payId && S.K[w.payId]; return k && k.st !== 'paid'; }).length;
+      if (confirm(t('{0} content(s) ({1}) now fall outside the contract term.', N(outW.length), ms) + (due ? '
+' + t('{0} of them still have money due.', N(due)) : '') + '
+
+' + t('OK = delete them (with any unpaid amount) · Cancel = keep them'))) P0.drop = outW.map(function (w) { return w.id; });
+    }
+  }
   var renew = DF.renew, keep = DF.keepAd && DF.was && DF.was.ad, cr = DF.creative;
   api('apiSaveDeal', [P0], a).then(function (r) {
     afterDeal(r);
@@ -4515,6 +4527,9 @@ function setLang(v) {
 }
 function setTheme(v) { THEME = v; try { localStorage.setItem('prd_theme2', THEME); } catch (e) {} applyTheme(); }
 function afterDeal(r) {
+  var dr = r.dropped || {};
+  (dr.works || []).forEach(function (id) { removeId(S.works, id); });
+  (dr.pays || []).forEach(function (id) { removeId(S.pays, id); });
   var keep = {}; S.works.forEach(function (w) { if (w.did === r.deal.id && w.payId) keep[w.payId] = 1; });
   upsert(S.deals, r.deal); if (r.prevDeal) upsert(S.deals, r.prevDeal);
   S.pays = S.pays.filter(function (k) { return k.did !== r.deal.id || keep[k.id]; }).concat(r.pays);
