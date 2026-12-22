@@ -701,6 +701,96 @@ a.chip:hover{border-color:color-mix(in srgb,var(--acc) 40%,var(--line));color:va
   .dc-h .acts{width:100%}.dc-h .acts>.btn{flex:1}
   .pv-s .st{padding:12px 16px}.pv-s .st b{font-size:16px}
 }
+
+/* ═════════ এ মাস — বোর্ড, এখনই দরকার, হিসাব বিভাগ, কনটেন্ট ফর্ম (২০২৬-১২-২২) ═════════ */
+.mnav{flex-wrap:wrap}
+.msum{display:flex;gap:28px;padding:18px 22px;margin-bottom:20px;align-items:center}
+.msum>div b{display:block;font:800 21px 'Plus Jakarta Sans','Noto Sans Bengali',sans-serif;letter-spacing:-.01em;white-space:nowrap}
+.msum>div span{font-size:12.5px;color:var(--ink3)}
+.msum .mbar{flex:1;height:8px;background:var(--card2);border-radius:5px;overflow:hidden;min-width:60px}
+.msum .mbar i{display:block;height:100%;background:var(--grad)}
+.msum b.warn{color:var(--warn)}
+.lbl2{font-size:12px;font-weight:700;color:var(--ink3);letter-spacing:.04em;text-transform:uppercase;margin:0 0 10px 2px;display:flex;gap:8px;align-items:center}
+.lbl2 span{background:var(--neg);color:#fff;border-radius:99px;font-size:11px;padding:0 7px;letter-spacing:0}
+.now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.nc{padding:15px 17px;display:flex;flex-direction:column;gap:7px;border-left:3px solid var(--neg);margin:0}
+.nc.w{border-left-color:var(--warn)}.nc.i{border-left-color:var(--info)}
+.nc>.pill{align-self:flex-start}
+.nc .t{font-weight:700;font-size:15px;line-height:1.4}
+.nc .t.click:hover{color:var(--acc)}
+.nc .s{color:var(--ink2);font-size:13px;flex:1;line-height:1.5}
+.nc .nbt{display:flex;gap:8px;flex-wrap:wrap}
+.board{overflow:hidden}
+.bh,.br{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.2fr) minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:center;padding:12px 22px}
+.bh{font-size:12px;font-weight:700;color:var(--ink3);letter-spacing:.03em;text-transform:uppercase}
+.br{border-top:1px solid var(--line)}
+.br:hover{background:var(--hover)}
+.bsec{padding:9px 22px;background:var(--card2);font-size:12px;font-weight:700;color:var(--ink3);letter-spacing:.03em;text-transform:uppercase;border-top:1px solid var(--line);display:flex;gap:8px}
+.bsec span{font-weight:600;opacity:.8}
+.br .who{display:flex;gap:12px;align-items:center;min-width:0}
+.br .who b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.br .who small{display:block;color:var(--ink3);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bc{min-width:0}
+.bc small{display:block;color:var(--ink3);font-size:12px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bc small.warn{color:var(--warn);font-weight:600}
+.prog{height:5px;background:var(--card2);border-radius:4px;margin-top:6px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--ink3);opacity:.55}
+.prog.w i{background:var(--warn);opacity:1}
+@media(max-width:1180px){.now{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  .msum{flex-wrap:wrap;gap:14px 22px;padding:15px 16px}.msum .mbar{order:9;flex-basis:100%}
+  .now{grid-template-columns:1fr}
+  .bh{display:none}
+  .br{grid-template-columns:1fr 1fr;gap:10px 14px;padding:14px 16px}
+  .br .who{grid-column:1/-1}
+  .bc::before{content:attr(data-l);display:block;font-size:11px;color:var(--ink3);font-weight:600;margin-bottom:3px}
+  .bc:last-child{grid-column:1/-1}
+  .bsec{padding:9px 16px}
+  .mnav .btn{padding:7px 10px}
+}
+.nav-sep{height:1px;background:var(--line);margin:10px 8px}
+.side .nav.sub{font-size:13.5px;padding:8px 12px}
+.side .nav.sub .ic{width:16px;height:16px}
+.nc2{margin-left:auto;font-size:11px;color:var(--ink3);background:var(--card2);border-radius:99px;padding:0 7px}
+/* হিসাব বিভাগ */
+.in.mono{font-size:13px;line-height:1.55;min-height:150px}
+.ptrow{margin-top:10px}.ptrow .g{display:flex;gap:8px;align-items:flex-start}.ptrow textarea{flex:1;min-height:0}
+.acc-card .big{font:800 26px 'Plus Jakarta Sans','Noto Sans Bengali',sans-serif;margin-top:8px}
+.acc-card .kv{margin-top:6px}
+.hr{border:0;border-top:1px solid var(--line);margin:16px 0 12px}
+/* কনটেন্ট ফর্ম */
+.cap{font-size:11.5px;color:var(--ink3);font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin:18px 0 8px}
+.whoch{display:flex;gap:8px;flex-wrap:wrap}
+.wch{display:flex;gap:9px;align-items:center;border:1px solid var(--line);background:var(--card2);border-radius:14px;padding:6px 12px 6px 6px;text-align:left;max-width:100%}
+.wch .av{width:30px;height:30px;font-size:11px}
+.wch b{display:block;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:190px}
+.wch small{display:block;font-size:11.5px;color:var(--ink3);line-height:1.25}
+.wch.owe small{color:var(--info);font-weight:600}
+.wch.on{border-color:var(--acc);background:var(--acc-s)}
+.wch.oth{padding:10px 14px;color:var(--ink2);font-weight:600;font-size:13px}
+.in.paste{border-style:dashed;border-width:1.5px;min-height:76px;font-size:13.5px}
+.found{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.found .lk{display:flex;gap:10px;align-items:center;background:var(--card2);border-radius:11px;padding:7px 12px;font-size:13px;min-width:0}
+.found .lk b{width:76px;flex:none;font-size:12.5px;font-weight:600}
+.found .lk span:not(.pl){display:block;flex:1;min-width:0;color:var(--ink3);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.found .lk em{font-style:normal;color:var(--pos);font-size:12px;font-weight:700;white-space:nowrap}
+.found .lk.bad em{color:var(--neg)}
+.in.ro{background:var(--card2);color:var(--ink2);display:flex;align-items:center}
+.cfpay{display:flex;gap:12px;align-items:center;background:var(--pos-s);border-radius:14px;padding:12px 14px}
+.cfpay.none{background:var(--card2)}
+.cfpay .g{flex:1;min-width:0}.cfpay b{display:block}.cfpay small{display:block;color:var(--ink2);font-size:12.5px}
+.cfmore{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+.cfmore summary{cursor:pointer;font-weight:600;font-size:13.5px;color:var(--ink2);display:flex;gap:6px;align-items:center;list-style:none}
+.cfmore summary::-webkit-details-marker{display:none}
+.cfmore summary small{color:var(--ink3);font-weight:500}
+.cfmore[open] summary .ic{transform:rotate(90deg)}
+@media(max-width:760px){.cfpay{flex-wrap:wrap}.wch b{max-width:140px}}
+/* চুক্তির তালিকা — কম চওড়া */
+.tb-d td small .mdl{margin-right:4px}
+/* ফোনে ＋ বোতাম লেখার ওপর না পড়ে */
+@media(max-width:999px){#view{padding-bottom:110px}}
+.bc small.only{margin-top:0}
+@media(max-width:760px){.bc small{white-space:normal}}
 </style>
 </head>
 <body>
@@ -1416,7 +1506,154 @@ var BN = {
   "{0} received": "{0}টা এসেছে",
   "{0} paid · {1} due": "{0} দেওয়া · {1} বাকি",
   "Contracts, content and payments stay linked — only the name changes.": "চুক্তি, কনটেন্ট আর টাকার হিসাব আগের মতোই জোড়া থাকবে — শুধু নাম বদলাবে।",
-  "Name changed": "নাম বদলানো হয়েছে"
+  "Name changed": "নাম বদলানো হয়েছে",
+  /* এ মাস, হিসাব বিভাগ, কনটেন্ট ফর্ম (২০২৬-১২-২২) */
+  "Find new creators": "নতুন ক্রিয়েটর খুঁজুন",
+  "optional — leave blank and it is named from the type and amount": "ঐচ্ছিক — ফাঁকা রাখলে ধরন আর টাকা দেখে নাম নিজে হবে",
+  "{0} more months": "আরও {0} মাস",
+  "Accounts WhatsApp number": "হিসাব বিভাগের WhatsApp নম্বর",
+  "the payment message opens their chat directly": "টাকার মেসেজ সরাসরি তাঁদের চ্যাটে খুলবে",
+  "This is not a full link: {0}": "এটা পুরো লিংক নয়: {0}",
+  "Copied — paste it to accounts": "কপি হয়েছে — হিসাব বিভাগে পেস্ট করুন",
+  "Payment details": "টাকা পাঠানোর তথ্য",
+  "bank / bKash / Nagad — goes into the message to accounts": "ব্যাংক / বিকাশ / নগদ — হিসাব বিভাগের মেসেজে যাবে",
+  "e.g. Dutch-Bangla Bank, A/C 123…, branch / or bKash 017…": "যেমন ডাচ-বাংলা ব্যাংক, হিসাব ১২৩…, শাখা / অথবা বিকাশ ০১৭…",
+  "Ad · {0}": "বিজ্ঞাপন · {0}",
+  "{0} a video": "ভিডিও-প্রতি {0}",
+  "when needed": "দরকারমতো",
+  "Yearly": "বার্ষিক",
+  "Paid upfront": "অগ্রিম পুরো টাকা",
+  "Website": "ওয়েবসাইট",
+  "{0} days late": "{0} দিন দেরি",
+  "Due today": "আজ দিতে হবে",
+  "Due {0}": "{0} দিতে হবে",
+  "Sent to accounts {0} — not paid yet.": "হিসাব বিভাগে পাঠানো হয়েছে {0} — এখনো দেওয়া হয়নি।",
+  "Reminded {0}×, last {1}.": "{0} বার মনে করানো হয়েছে, শেষবার {1}।",
+  "Not sent to accounts yet.": "এখনো হিসাব বিভাগে পাঠানো হয়নি।",
+  "You pay this one yourself.": "এটা আপনি নিজে দেবেন।",
+  "Remind accounts": "হিসাব বিভাগকে মনে করান",
+  "Send to accounts": "হিসাব বিভাগে পাঠান",
+  "Missed: {0}": "আসেনি: {0}",
+  "{0} days left": "{0} দিন বাকি",
+  "{0} video": "{0}-এর ভিডিও",
+  "Missed video": "না আসা ভিডিও",
+  "Not received yet.": "এখনো আসেনি।",
+  "{0} came in on time.": "{0} সময়মতো এসেছে।",
+  "This month is done — earlier months are still missing.": "এ মাসেরটা এসেছে — আগের মাসের বাকি আছে।",
+  "Ends today": "আজ শেষ",
+  "Ends in {0} days": "{0} দিন পর শেষ",
+  "Renew?": "নবায়ন করবেন?",
+  "Decide now — renew, or let it end.": "এখনই ঠিক করুন — নবায়ন, নাকি শেষ।",
+  "Let it end": "শেষ হতে দিন",
+  "Follow up today": "আজ খোঁজ নিন",
+  "Follow-up date has come.": "খোঁজ নেওয়ার দিন এসেছে।",
+  "Signed copy missing": "সই করা কপি আসেনি",
+  "{0} days left this month": "এ মাসের আর {0} দিন বাকি",
+  "A past month — what came in and what was paid": "আগের মাস — কী এসেছিল আর কী দেওয়া হয়েছিল",
+  "A coming month — what is due": "সামনের মাস — কী দিতে হবে",
+  "Previous month": "আগের মাস",
+  "Next month": "পরের মাস",
+  "monthly videos in": "মাসিক ভিডিও এসেছে",
+  "paid in {0}": "{0}-এ দেওয়া",
+  "still to pay this month": "এ মাসে আরও দিতে হবে",
+  "left unpaid from {0}": "{0}-এর বাকি রয়ে গেছে",
+  "due in {0}": "{0}-এ দিতে হবে",
+  "Needs you now": "এখনই দরকার",
+  "All clear — nothing needs you right now.": "সব ঠিক আছে — এখন কিছু করার নেই।",
+  "{0} content": "{0}-এর কনটেন্ট",
+  "{0} payment": "{0}-এর টাকা",
+  "Paid per video": "ভিডিও-প্রতি টাকা",
+  "Installments & others": "কিস্তি ও অন্যান্য",
+  "No contracts running in {0}.": "{0}-এ কোনো চুক্তি চলছিল না।",
+  "Ad booked": "বিজ্ঞাপন ঠিক করা",
+  "Ad running": "বিজ্ঞাপন চলছে",
+  "Proof added": "প্রমাণ দেওয়া হয়েছে",
+  "Proof missing": "প্রমাণ আসেনি",
+  "Proof optional": "প্রমাণ ঐচ্ছিক",
+  "Not yet": "এখনো নয়",
+  "Waiting": "অপেক্ষায়",
+  "Not received": "আসেনি",
+  "before PR Desk": "PR Desk-এর আগের",
+  "None asked": "চাওয়া হয়নি",
+  "Last: {0}": "শেষ: {0}",
+  "{0} of {1} items": "{1}টার মধ্যে {0}টা",
+  "Behind": "পিছিয়ে",
+  "Nothing logged yet": "এখনো কিছু লেখা নেই",
+  "with accounts": "হিসাব বিভাগে",
+  "reminded {0}×": "{0} বার মনে করানো",
+  "not sent to accounts": "হিসাবে পাঠানো হয়নি",
+  "you pay": "আপনি দেবেন",
+  "Unpaid": "দেওয়া হয়নি",
+  "Check": "যাচাই করুন",
+  "status unknown": "অবস্থা জানা নেই",
+  "Comes after the video": "ভিডিও এলে",
+  "Next {0} · {1}": "পরের {0} · {1}",
+  "No payments set": "কিস্তি দেওয়া নেই",
+  "Month {0} of {1}": "{1} মাসের {0}তম",
+  "Ends {0} — renew?": "শেষ {0} — নবায়ন?",
+  "first sent {0}": "প্রথম পাঠানো {0}",
+  "Pay to": "পাঠানোর তথ্য",
+  "(details to follow)": "(তথ্য পরে দিচ্ছি)",
+  "Reminder — these PR payments are still pending:": "মনে করিয়ে দিচ্ছি — এই PR-এর টাকাগুলো এখনো বাকি:",
+  "Please arrange these PR payments:": "এই PR-এর টাকাগুলো দেওয়ার ব্যবস্থা করুন:",
+  "Please arrange this PR payment:": "এই PR-এর টাকাটা দেওয়ার ব্যবস্থা করুন:",
+  "No payment details saved for {0} — add them once and they go into every message.": "{0}-এর টাকা পাঠানোর তথ্য নেই — একবার লিখলে প্রতিটা মেসেজে যাবে।",
+  "bank / bKash / Nagad": "ব্যাংক / বিকাশ / নগদ",
+  "you can change it before sending": "পাঠানোর আগে বদলাতে পারেন",
+  "Sending it again saves today as a reminder date.": "আবার পাঠালে আজকের তারিখ মনে করানো হিসেবে জমা থাকবে।",
+  "After you copy or send it, these are marked \"sent to accounts\".": "কপি বা পাঠানোর পর এগুলো \"হিসাবে পাঠানো\" হয়ে যাবে।",
+  "Tip: save the accounts WhatsApp number in Settings to open their chat directly.": "সেটিংসে হিসাব বিভাগের WhatsApp নম্বর দিলে সরাসরি তাঁদের চ্যাট খুলবে।",
+  "Reminder saved — {0}": "মনে করানো জমা হলো — {0}টা",
+  "Marked as sent to accounts — {0}": "হিসাবে পাঠানো হলো — {0}টা",
+  "Bank account, bKash or Nagad — it goes into every message to accounts.": "ব্যাংক হিসাব, বিকাশ বা নগদ — হিসাব বিভাগের প্রতিটা মেসেজে যাবে।",
+  "{0} video due": "{0}-এর ভিডিও বাকি",
+  "{0} done": "{0} হয়ে গেছে",
+  "Whose — due this month first": "কার — এ মাসে যাদের বাকি তারা আগে",
+  "Other…": "অন্য…",
+  "Pick whose content it is.": "কার কনটেন্ট, বেছে নিন।",
+  "Paste what they sent — all links at once": "যা পাঠিয়েছেন পেস্ট করুন — সব লিংক একসাথে",
+  "Paste the WhatsApp message here — every link goes to its own place.": "WhatsApp মেসেজটা এখানে পেস্ট করুন — প্রতিটা লিংক নিজের ঘরে যাবে।",
+  "What it is": "কী এসেছে",
+  "Deliverable": "কাজ",
+  "Counts for": "কোন মাসের",
+  "{0} for this video": "এই ভিডিওর {0}",
+  "If not paid yet it goes to Payments{0} — ready to send to accounts.": "এখনো না দিলে টাকার তালিকায় যাবে{0} — হিসাব বিভাগে পাঠানোর জন্য তৈরি।",
+  "due in {0} days": "{0} দিনের মধ্যে",
+  "Pay later": "পরে দেব",
+  "Paid now": "দেওয়া হয়েছে",
+  "Nothing to pay for this one": "এটার জন্য আলাদা টাকা নেই",
+  "No amount set for this contract.": "এই চুক্তিতে টাকার অঙ্ক দেওয়া নেই।",
+  "{0} — paid by its own schedule.": "{0} — নিজের কিস্তিতে দেওয়া হয়।",
+  "Next: {0} on {1}.": "পরেরটা: {1}-এ {0}।",
+  "More details": "আরও তথ্য",
+  "title, date, links one by one, note": "শিরোনাম, তারিখ, আলাদা লিংক, নোট",
+  "not a full link": "পুরো লিংক নয়",
+  "Left out — not a full link: {0}": "বাদ দেওয়া হলো — পুরো লিংক নয়: {0}",
+  "No Drive link for the main file — add it now or later.": "মূল ফাইলের Drive লিংক নেই — এখন বা পরে দিন।",
+  "Remind": "মনে করান",
+  "Names brought in from the old sheet as \"in talks\", with no contact, follow-up or note since. They are kept out of every count and the home page. Press \"Move to talks\" when you contact someone again.": "পুরোনো শিট থেকে \"আলোচনায়\" হিসেবে আসা নাম, যাদের সাথে এরপর কোনো যোগাযোগ, খোঁজ বা নোট নেই। কোনো গোনায় বা প্রথম পাতায় আসে না। কারো সাথে আবার কথা হলে \"কথা শুরু\" চাপুন।",
+  "Bank / bKash / Nagad — added once, it goes into every message to accounts.": "ব্যাংক / বিকাশ / নগদ — একবার লিখলেই হিসাব বিভাগের প্রতিটা মেসেজে যাবে।",
+  "ends in {0} days — renew?": "{0} দিন পর শেষ — নবায়ন?",
+  "Show the list ({0})": "তালিকা দেখান ({0})",
+  "Show all {0} payments": "সব {0}টা কিস্তি দেখান",
+  "overdue since {0}": "{0} থেকে বাকি",
+  "PR payments for the next {0} months ({1}):": "সামনের {0} মাসের PR-এর টাকা ({1}):",
+  "Nothing to pay.": "দেওয়ার কিছু নেই।",
+  "Later": "পরে",
+  "{0} more · {1} · next {2} on {3}": "আরও {0}টা · {1} · পরেরটা {3}-এ {2}",
+  "Show earlier months": "আগের মাসগুলো দেখান",
+  "Tell accounts": "হিসাব বিভাগকে জানান",
+  "to pay by the end of {0}": "{0}-এর মধ্যে দিতে হবে",
+  "Not sent to accounts yet": "এখনো হিসাবে পাঠানো হয়নি",
+  "With accounts, not paid": "হিসাবে আছে, দেওয়া হয়নি",
+  "Send {0} to accounts": "{0}টা হিসাবে পাঠান",
+  "Remind about {0}": "{0}টার কথা মনে করান",
+  "Nothing to pay this month.": "এ মাসে দেওয়ার কিছু নেই।",
+  "Tell them in advance — the next 3 months, with names and dates.": "আগেভাগে জানিয়ে রাখুন — সামনের ৩ মাস, নাম আর তারিখসহ।",
+  "Copy the 3-month plan": "৩ মাসের হিসাব কপি",
+  "Old list": "পুরোনো তালিকা",
+  "This month": "এ মাস",
+  "Ask about renewal (days before the end)": "নবায়নের কথা বলবে (শেষের কত দিন আগে)"
 };
 
 /* কিস্তির নাম — পুরনো শিটে বাংলায় লেখা ("১ম কিস্তি", "পুরো টাকা (অগ্রিম)"), নতুনগুলো ইংরেজিতে; যে ভাষা চালু সেই ভাষায় দেখানো */
@@ -1497,7 +1734,7 @@ var ICONS = {
 function icon(n, cls) { return '<svg class="ic ' + (cls || '') + '" viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[n] || '').split('|').map(function (d) { return '<path d="' + d + '"/>'; }).join('') + '</svg>'; }
 
 /* ---------- স্থির তালিকা ---------- */
-var STAGE_UI = { active: ['Active', 'acc'], talks: ['In talks', 'info'], prospect: ['Prospect', ''], worked: ['Worked before', 'ok'], dropped: ['Dropped', 'bad'] };
+var STAGE_UI = { active: ['Active', 'acc'], talks: ['In talks', 'info'], prospect: ['Prospect', ''], worked: ['Worked before', 'ok'], dropped: ['Dropped', 'bad'], old: ['Old list', ''] };
 var KINDS = { creator: 'Creator', media: 'TV & press', agency: 'Agency', ads: 'Ad space', other: 'Other' };
 var MODELS = {
   upfront: { l: 'Upfront — paid in full', s: 'Upfront', d: 'The full amount is paid at the start; after that only content comes in', i: 'check', c: '#34d399' },
@@ -1680,6 +1917,8 @@ function stageOf(p) {
   if (ds.some(function (d) { return d.status === 'active'; })) return 'active';
   if (ds.some(function (d) { return d.status === 'done'; }) || ['deal', 'shoot', 'published'].indexOf(p.stage) !== -1) return 'worked';
   if (p.stage === 'prospect') return 'prospect';
+  // পুরনো শিট থেকে আসা "আলোচনায়" নাম — কোনো যোগাযোগ, খোঁজ বা নোট নেই → পুরনো তালিকা (গোনায় আসে না)
+  if (!p.next && !p.lastContact && !(S.LB[p.id] || []).length) return 'old';
   return 'talks';
 }
 function stagePill(p) { var s = STAGE_UI[stageOf(p)]; return '<span class="pill ' + s[1] + '">' + t(s[0]) + '</span>'; }
@@ -1788,12 +2027,12 @@ function api(fn, args, btn) {
 }
 
 /* ---------- পাতা বদল ---------- */
-var PAGES = [['home', 'home', 'Today'], ['creators', 'users', 'Creators'], ['contracts', 'deal', 'Contracts'], ['payments', 'wallet', 'Payments'], ['discover', 'search', 'Discover'], ['reports', 'chart', 'Reports']];
+var PAGES = [['home', 'home', 'This month'], ['creators', 'users', 'Creators'], ['contracts', 'deal', 'Contracts'], ['payments', 'wallet', 'Payments'], ['reports', 'chart', 'Reports']];
 function go(hash) { if (location.hash === hash) route(); else location.hash = hash; }
 window.addEventListener('hashchange', route);
 function route() {
   var h = location.hash.replace(/^#/, '').split('/');
-  var pg = h[0] === 'p' && h[1] ? 'profile' : ['settings', 'tidy'].indexOf(h[0]) !== -1 ? h[0] : (PAGES.some(function (p) { return p[0] === h[0]; }) ? h[0] : 'home');
+  var pg = h[0] === 'p' && h[1] ? 'profile' : ['settings', 'tidy', 'discover'].indexOf(h[0]) !== -1 ? h[0] : (PAGES.some(function (p) { return p[0] === h[0]; }) ? h[0] : 'home');
   S.page = pg; S.pid = pg === 'profile' ? decodeURIComponent(h[1]) : ''; S.did = pg === 'profile' && h[2] ? decodeURIComponent(h[2]) : '';
   render();
   if (S.did && $('deal-' + S.did)) setTimeout(function () { var e = $('deal-' + S.did); if (e) e.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 60);
@@ -1802,11 +2041,14 @@ function route() {
 function renderShell() {
   document.querySelectorAll('.orgTxt').forEach(function (x) { x.textContent = S.set.org || ORG; });
   var bc = S.booted ? homeTasks().length : 0;
-  var cur = S.page === 'profile' ? 'creators' : S.page;
+  var cur = S.page === 'profile' || S.page === 'discover' ? 'creators' : S.page;
   var navBtn = function (p) { return '<button class="nav' + (cur === p[0] ? ' on' : '') + '" data-go="#' + p[0] + '">' + icon(p[1]) + '<span>' + t(p[2]) + '</span>' + (p[0] === 'home' && bc ? '<span class="nb">' + N(bc) + '</span>' : '') + '</button>'; };
-  $('sideNav').innerHTML = PAGES.map(navBtn).join('');
+  var td0 = S.booted ? tidyData().n : 0;
+  $('sideNav').innerHTML = PAGES.map(navBtn).join('') + '<div class="nav-sep"></div>' +
+    '<button class="nav sub' + (S.page === 'discover' ? ' on' : '') + '" data-go="#discover">' + icon('search') + '<span>' + t('Find new creators') + '</span></button>' +
+    '<button class="nav sub' + (S.page === 'tidy' ? ' on' : '') + '" data-go="#tidy">' + icon('broom') + '<span>' + t('Tidy up old data') + '</span>' + (td0 ? '<span class="nc2">' + N(td0) + '</span>' : '') + '</button>';
   $('botNav').innerHTML = PAGES.slice(0, 4).map(function (p) { return '<button class="' + (cur === p[0] ? 'on' : '') + '" data-go="#' + p[0] + '">' + icon(p[1]) + '<span>' + t(p[2]) + '</span>' + (p[0] === 'home' && bc ? '<span class="nb">' + N(bc) + '</span>' : '') + '</button>'; }).join('') +
-    '<button class="' + (['discover', 'reports', 'settings', 'tidy'].indexOf(cur) !== -1 ? 'on' : '') + '" data-a="menu-open">' + icon('dots') + '<span>' + t('More') + '</span></button>';
+    '<button class="' + (['reports', 'settings', 'tidy'].indexOf(cur) !== -1 ? 'on' : '') + '" data-a="menu-open">' + icon('dots') + '<span>' + t('More') + '</span></button>';
   $('sideCta').innerHTML = icon('plus') + '<span>' + t('Add content') + '</span>';
   $('fab').innerHTML = icon('plus');
   $('menuBtn').innerHTML = icon('menu');
@@ -1815,7 +2057,7 @@ function renderShell() {
   $('sideTools').innerHTML = '<button data-go="#settings" class="' + (cur === 'settings' ? 'on' : '') + '" title="' + t('Settings') + '">' + icon('set', 's') + '</button>' +
     '<button data-a="theme" title="' + t('Light / dark') + '">' + icon('moon', 's') + '</button><button data-a="lock" title="' + t('Lock') + '">' + icon('lock', 's') + '</button>' +
     '<button data-a="logout" title="' + t('Log out') + '">' + icon('out', 's') + '</button>';
-  $('menu').innerHTML = '<button data-go="#discover">' + icon('search', 's') + t('Discover') + '</button><button data-go="#reports">' + icon('chart', 's') + t('Reports') + '</button>' +
+  $('menu').innerHTML = '<button data-go="#discover">' + icon('search', 's') + t('Find new creators') + '</button><button data-go="#reports">' + icon('chart', 's') + t('Reports') + '</button>' +
     '<button data-go="#tidy">' + icon('broom', 's') + t('Tidy up old data') + '</button><button data-go="#settings">' + icon('set', 's') + t('Settings') + '</button><hr>' +
     '<button data-a="lang-toggle">' + (LANG === 'bn' ? 'English' : 'বাংলা') + '</button><button data-a="theme">' + icon('moon', 's') + t('Light / dark') + '</button>' +
     '<button data-a="lock">' + icon('lock', 's') + t('Lock') + '</button><button data-a="logout">' + icon('out', 's') + t('Log out') + '</button>';
@@ -1853,13 +2095,14 @@ function workLinks(c) {   // কনটেন্টের লিংক বোত�
 }
 function payStatus(k) {
   if (k.st === 'paid') return '<span class="pos nw">' + t('Paid') + (k.paidAt ? ' ' + dShort(k.paidAt) : '') + '</span>';
-  if (k.st === 'req') return '<span class="nw" style="color:var(--info)">' + t('Sent to accounts') + (k.reqAt ? ' · ' + rel(k.reqAt) : '') + '</span>';
+  if (k.st === 'req') { var nn = nudgesOf(k); return '<span class="nw" style="color:var(--info)">' + t('Sent to accounts') + (k.reqAt ? ' · ' + rel(k.reqAt) : '') + (nn.length ? ' · ' + t('reminded {0}×', N(nn.length)) : '') + '</span>'; }
   if (k.st === 'unk') return '<span class="warn nw">' + t('Status unknown') + '</span>';
   return '<span class="nw">' + (k.mode === 'acc' ? t('Accounts will pay') : t('I pay')) + '</span>';
 }
 function payActs(k, small) {
   var c = small ? 'xs' : 'sm', a = '';
-  if (k.st === 'due' && k.mode === 'acc') a += '<button class="btn ' + c + '" data-a="pay-req" data-id="' + esc(k.id) + '">' + t('Sent to accounts') + '</button>';
+  if (k.st === 'due' && k.mode === 'acc') a += '<button class="btn ' + c + '" data-a="acc-msg" data-ids="' + esc(k.id) + '">' + t('Send to accounts') + '</button>';
+  if (k.st === 'req' && (payOver(k) || k.due <= today())) a += '<button class="btn ' + c + '" data-a="acc-msg" data-ids="' + esc(k.id) + '">' + t('Remind') + '</button>';
   if (k.st === 'due' || k.st === 'req') a += '<button class="btn ' + c + ' ok" data-a="pay-paid" data-id="' + esc(k.id) + '">' + t('Mark paid') + '</button>';
   if (k.st === 'unk') a += '<button class="btn ' + c + ' ok" data-a="pay-paid" data-id="' + esc(k.id) + '">' + t('Was paid') + '</button><button class="btn ' + c + '" data-a="pay-due" data-id="' + esc(k.id) + '">' + t('Still due') + '</button>';
   return a;
@@ -1870,7 +2113,7 @@ function payRow(k, opt) {
   var when = k.due && k.st !== 'paid' ? ' · ' + (over ? '<span class="neg nw">' + t('{0} days overdue', N(dd(k.due, today()))) + '</span>' : now ? '<span class="warn nw">' + t('today') + '</span>' : '<span class="nw">' + rel(k.due) + '</span>') : '';
   var acts = payActs(k) + (k.st === 'paid' && opt.undo ? '<button class="btn xs ghost" data-a="pay-due" data-id="' + esc(k.id) + '" title="' + t('Undo') + '">' + icon('undo', 's') + '</button>' : '');
   return '<div class="row">' + dateBox(k.due, k.st === 'paid' ? '' : over ? 'bad' : now ? 'warn' : '') +
-    '<div class="g' + (opt.noLink ? '' : ' click') + '"' + (opt.noLink ? '' : ' data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"') + '><div class="t">' + esc(p.name || d.title || '') + ' <span>· ' + esc(lbl(k.label)) + (p.name && d.title ? ' · ' + esc(d.title) : '') + '</span></div>' +
+    '<div class="g' + (opt.noLink ? '' : ' click') + '"' + (opt.noLink ? '' : ' data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"') + '><div class="t">' + esc(p.name || dTitle(d)) + ' <span>· ' + esc(lbl(k.label)) + (p.name ? ' · ' + esc(dTitle(d)) : '') + '</span></div>' +
     '<div class="s"><b style="color:var(--ink)" class="nw">' + tk(payAmt(k)) + '</b> · ' + payStatus(k) + when + '</div></div>' +
     (acts ? '<div class="acts">' + acts + '</div>' : '') + '</div>';
 }
@@ -1885,118 +2128,28 @@ function contentRow(c, opt) {
     '<div class="acts">' + workLinks(c) + pay + '</div></div>';
 }
 
-/* ═════════ Today ═════════ */
-/* আজকের কাজ — শুধু আসল কাজ: টাকা (বকেয়া + ৭ দিনের মধ্যে), আজকের খোঁজ, আসার কথা এমন কনটেন্ট */
-function homeTasks() {
-  var td = today(), wk = addDays(td, Math.max(7, num(S.set.remindDays))), out = [];
-  S.pays.filter(function (k) { return payLive(k) && payOpen(k) && k.due && k.due <= wk; })
-    .sort(function (a, b) { return a.due < b.due ? -1 : 1; }).forEach(function (k) { out.push({ g: 'pay', k: k }); });
-  S.partners.filter(function (p) { return p.next && p.next <= td && stageOf(p) !== 'dropped'; })
-    .sort(function (a, b) { return a.next < b.next ? -1 : 1; }).forEach(function (p) { out.push({ g: 'fu', p: p }); });
-  (S.agrees || []).forEach(function (a) { if (a.status === 'final' && a.finalAt && dd(a.finalAt, td) >= (num(S.set.signDays) || 7)) out.push({ g: 'sg', a: a }); });
-  activeDeals().forEach(function (d) {
-    if (isAdDeal(d)) { var ca = calc(d); ca.pm.filter(function (r) { return r.st === 'miss'; }).slice(-2).forEach(function (r) { out.push({ g: 'pf', d: d, m: r.m }); }); return; }
-    if (d.plan !== 'month') return;
-    var c = calc(d), cur = c.cur;
-    if ((cur && cur.got < cur.exp) || c.short) out.push({ g: 'ct', d: d, c: c });
-  });
-  return out;
-}
-function homePage() {
-  var td = today(), tasks = homeTasks(), h = new Date().getHours();
-  var hi = h < 12 ? t('Good morning') : h < 17 ? t('Good afternoon') : t('Good evening');
-  var pays = tasks.filter(function (x) { return x.g === 'pay'; }), fus = tasks.filter(function (x) { return x.g === 'fu'; }), cts = tasks.filter(function (x) { return x.g === 'ct'; }), pfs = tasks.filter(function (x) { return x.g === 'pf'; }), sgs = tasks.filter(function (x) { return x.g === 'sg'; });
-  var cm = curM(), monthDue = S.pays.filter(function (k) { return payLive(k) && payOpen(k) && k.due && k.due.slice(0, 7) <= cm; });
-  var mdAmt = monthDue.reduce(function (s, k) { return s + num(k.amount); }, 0), overN = monthDue.filter(payOver).length;
-  var gotM = S.works.filter(function (w) { return w.month === cm && isWork(w); }).length;
-  var expLeft = activeDeals().filter(function (d) { return d.plan === 'month'; }).reduce(function (s, d) { var c = calc(d); return s + (c.cur ? Math.max(0, c.cur.exp - c.cur.got) : 0); }, 0);
-  var tidy = tidyData(), recent = S.works.filter(isWork).sort(function (a, b) { return (b.date + b.id) < (a.date + a.id) ? -1 : 1; }).slice(0, 5);
-  var w = new Date(), dname = WDAY[LANG][w.getDay()];
-  var html = '<div class="top"><div class="grow"><h1>' + hi + (S.set.me ? ', ' + esc(String(S.set.me).replace(/^Md\.?\s*/i, '').split(' ')[0]) : '') + '</h1><p>' + dname + ', ' + dLong(td) + ' · ' + (tasks.length ? t('{0} tasks today', N(tasks.length)) : t('Nothing urgent today')) + '</p></div>' +
-    '<div class="acts"><button class="btn" data-a="search-open">' + icon('search', 's') + t('Search') + '</button></div></div>';
-  var actN = activeDeals().length;
-  html += '<div class="card pv-s home-s">' +
-    '<button class="st" data-a="jump" data-k="todo"><small>' + t("Today's tasks") + '</small><b>' + N(tasks.length) + '</b><span>' + (tasks.length ? t('{0} payments · {1} follow-ups · {2} content', N(pays.length), N(fus.length), N(cts.length + pfs.length)) : t('Nothing urgent today')) + '</span></button>' +
-    '<button class="st" data-go="#payments"><small>' + t('Due this month') + '</small><b' + (overN ? ' class="neg"' : '') + '>' + tkS(mdAmt) + '</b><span>' + (overN ? t('{0} overdue', N(overN)) : t('{0} payments', N(monthDue.length))) + '</span></button>' +
-    '<button class="st" data-go="#reports" data-tab="monthly"><small>' + t('Content received in {0}', MON[LANG][+cm.slice(5) - 1]) + '</small><b>' + N(gotM) + '</b><span>' + (expLeft ? t('{0} more expected from monthly contracts', N(expLeft)) : t('from all contracts')) + '</span></button>' +
-    '<button class="st" data-go="#contracts"><small>' + t('Active contracts') + '</small><b>' + N(actN) + '</b><span>' + t('{0} creators', N(S.partners.filter(function (p) { return stageOf(p) === 'active'; }).length)) + '</span></button></div>';
-  var lim = S.open.todo ? 999 : 8, shown = 0;
-  var sec = function (title, color, list, fn, why) {
-    if (!list.length) return '';
-    var rows = list.filter(function () { return shown++ < lim; }).map(fn).join('');
-    return '<div class="grp"><span class="dot" style="background:' + color + '"></span>' + title + '<span class="c">' + N(list.length) + '</span></div>' + (why ? '<div class="grp-n">' + why + '</div>' : '') + '<div class="rows">' + rows + '</div>';
-  };
-  var todo = sec(t('Payments due'), 'var(--neg)', pays, function (x) { return payRow(x.k); }, t('Installments from your contracts that are late or due within {0} days.', N(Math.max(7, num(S.set.remindDays))))) +
-    sec(t('Follow-ups'), 'var(--info)', fus, function (x) {
-      var p = x.p, over = p.next < td;
-      return '<div class="row">' + av(p) + '<div class="g click" data-go="#p/' + esc(p.id) + '"><div class="t">' + esc(p.name) + '</div><div class="s">' + (p.nextNote ? esc(p.nextNote) + ' · ' : '') + (over ? '<span class="neg">' + t('since {0}', rel(p.next)) + '</span>' : t('today')) + '</div></div>' +
-        '<div class="acts">' + (p.phone ? '<a class="btn sm" href="tel:' + esc(telOf(p)) + '">' + t('Call') + '</a>' : '') + '<button class="btn sm" data-a="log" data-id="' + esc(p.id) + '">' + t('Log') + '</button><button class="btn sm ghost" data-a="snooze" data-id="' + esc(p.id) + '">' + t('Tomorrow') + '</button></div></div>';
-    }, t('Creators whose follow-up date has come (you set it when logging a contact).')) +
-    sec(t('Signed agreement not received'), 'var(--warn)', sgs, function (x) {
-      var a = x.a, p = S.P[a.pid] || { name: a.name };
-      return '<div class="row">' + av(p) + '<div class="g click" data-a="ag-open" data-id="' + esc(a.id) + '"><div class="t">' + esc(p.name || a.name) + ' <span>· ' + esc(a.ref) + '</span></div><div class="s">' + t('Final since {0} — no signed copy yet', dShort(a.finalAt)) + '</div></div>' +
-        '<div class="acts"><button class="btn sm pri" data-a="ag-open" data-id="' + esc(a.id) + '" data-view="signed">' + t('Add signed copy') + '</button></div></div>';
-    }) +
-    sec(t('Ad proof missing'), 'var(--acc)', pfs, function (x) {
-      var d = x.d, p = S.P[d.pid] || {};
-      return '<div class="row">' + av(p) + '<div class="g click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><div class="t">' + esc(p.name || '') + ' <span>· ' + esc(d.title) + '</span></div><div class="s">' + t('No report or photo yet for {0}', mLabel(x.m)) + ' · ' + airtimeTxt(d.ad) + '</div></div>' +
-        '<div class="acts"><button class="btn sm pri" data-a="proof-new" data-did="' + esc(d.id) + '" data-m="' + x.m + '">' + t('Add proof') + '</button></div></div>';
-    }, t('Ad contracts where you asked for a monthly report or photo.')) +
-    sec(t('Content expected'), 'var(--warn)', cts, function (x) {
-      var d = x.d, c = x.c, p = S.P[d.pid] || {}, cur = c.cur || { got: 0, exp: c.perM };
-      var s = cur.got < cur.exp ? t('{0}: {1} of {2} received', MON[LANG][+curM().slice(5) - 1], N(cur.got), N(cur.exp)) : '';
-      var miss = c.months.filter(function (r) { return r.st === 'short'; }).map(function (r) { return mShort(r.m); });
-      if (miss.length) s += (s ? ' · ' : '') + '<span class="neg">' + t('Not received: {0}', miss.join(', ')) + '</span>';
-      s += ' · ' + t('{0} a month', N(c.perM));
-      return '<div class="row">' + av(p) + '<div class="g click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><div class="t">' + esc(p.name || '') + ' <span>· ' + esc(d.title) + '</span></div><div class="s">' + s + '</div></div>' +
-        '<div class="acts"><button class="btn sm pri" data-a="content-new" data-did="' + esc(d.id) + '">' + t('Add content') + '</button></div></div>';
-    }, t('Monthly contracts ("every month") where a month\'s content has not arrived. Months before you added the contract here are not counted.'));
-  html += '<div class="two"><div class="card" id="todoCard"><div class="ch"><h3>' + t('To do today') + '</h3></div>' +
-    (tasks.length ? todo + (tasks.length > 8 ? '<button class="more" data-a="more" data-k="todo">' + (S.open.todo ? t('Show less') : t('Show all {0}', N(tasks.length))) + '</button>' : '<div style="height:8px"></div>')
-      : '<div class="clear">' + icon('check') + '<span>' + t('All clear — nothing to do today.') + '</span></div>') + upcomingHtml() + '</div>' +
-    '<div>' + (tidy.n ? '<div class="card tidy"><div class="g"><b>' + t('Tidy up old data') + '</b><small>' + t('{0} items from the old sheet still need a look — kept apart from today\'s tasks', N(tidy.n)) + '</small></div><button class="btn sm" data-go="#tidy">' + t('Open') + '</button></div>' : '') +
-    '<div class="card"><div class="ch"><h3>' + t('Recent content') + '</h3><span class="grow"></span><a href="#reports" data-tab="monthly" data-go="#reports">' + t('All') + ' →</a></div>' +
-    (recent.length ? '<div class="rows">' + recent.map(function (c) { return contentRow(c); }).join('') + '</div>' : '<div class="clear" style="padding-top:0">' + icon('inbox') + '<span>' + t('No content logged yet.') + '</span></div>') + '</div></div></div>';
-  return html;
-}
-
-/* সামনের ৩০ দিন — টাকা, খোঁজ, চুক্তি শেষ (আজকের তালিকায় যা নেই) */
-function upcomingHtml() {
-  var td = today(), wk = addDays(td, Math.max(7, num(S.set.remindDays))), end = addDays(td, 30), L = [];
-  S.pays.filter(function (k) { return payLive(k) && payOpen(k) && k.due && k.due > wk && k.due <= end; }).forEach(function (k) {
-    var d = S.D[k.did] || {}, p = S.P[d.pid] || {};
-    L.push({ d: k.due, h: '<div class="row click" data-a="pay-open" data-id="' + esc(k.id) + '">' + dateBox(k.due) + '<div class="g"><div class="t">' + esc(p.name || d.title || '') + '</div><div class="s">' + esc(lbl(k.label)) + ' · ' + rel(k.due) + '</div></div><b class="nw">' + tk(k.amount) + '</b></div>' });
-  });
-  S.partners.filter(function (p) { return p.next && p.next > td && p.next <= addDays(td, 14) && stageOf(p) !== 'dropped'; }).forEach(function (p) {
-    L.push({ d: p.next, h: '<div class="row click" data-go="#p/' + esc(p.id) + '">' + dateBox(p.next) + '<div class="g"><div class="t">' + esc(p.name) + '</div><div class="s">' + t('Follow-up') + (p.nextNote ? ' · ' + esc(p.nextNote) : '') + ' · ' + rel(p.next) + '</div></div></div>' });
-  });
-  activeDeals().filter(function (d) { return d.end && d.end >= td && d.end <= addDays(td, Math.max(30, num(S.set.endWarn) || 30)); }).forEach(function (d) {
-    var p = S.P[d.pid] || {};
-    L.push({ d: d.end, h: '<div class="row click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '">' + dateBox(d.end, 'warn') + '<div class="g"><div class="t">' + esc(p.name || '') + '</div><div class="s">' + t('Contract ends') + ' · ' + esc(d.title) + ' · ' + rel(d.end) + '</div></div></div>' });
-  });
-  if (!L.length) return '';
-  L.sort(function (a, b) { return a.d < b.d ? -1 : 1; });
-  return '<div class="grp" style="margin-top:4px"><span class="dot" style="background:var(--ink3)"></span>' + t('Coming up') + '<span class="c">' + N(L.length) + '</span></div><div class="rows">' + L.slice(0, 8).map(function (x) { return x.h; }).join('') + '</div><div style="height:8px"></div>';
-}
+/* প্রথম পাতা (এ মাস) — month.js */
 
 /* ═════════ Creators ═════════ */
-var CTABS = [['active', 'Active'], ['talks', 'In talks'], ['prospect', 'Prospects'], ['worked', 'Worked before'], ['dropped', 'Dropped'], ['all', 'All']];
+var CTABS = [['active', 'Active'], ['talks', 'In talks'], ['prospect', 'Prospects'], ['worked', 'Worked before'], ['dropped', 'Dropped'], ['old', 'Old list'], ['all', 'All']];
 function creatorsPage() {
-  var f = S.cf, cnt = { all: S.partners.length };
-  S.partners.forEach(function (p) { var s = stageOf(p); cnt[s] = (cnt[s] || 0) + 1; });
+  var f = S.cf, cnt = { all: 0 };
+  S.partners.forEach(function (p) { var s = stageOf(p); cnt[s] = (cnt[s] || 0) + 1; if (s !== 'old') cnt.all++; });
   var cats = {}; S.partners.forEach(function (p) { if (p.cat) cats[p.cat] = 1; });
   return '<div class="top"><div class="grow"><h1>' + t('Creators') + '</h1><p>' + t('Everyone in one list — click a name for the full profile') + '</p></div>' +
-    '<div class="acts"><button class="btn" data-go="#discover">' + icon('search', 's') + t('Find on YouTube') + '</button><button class="btn pri" data-a="creator-new">' + icon('plus', 's') + t('New creator') + '</button></div></div>' +
+    '<div class="acts"><button class="btn" data-go="#discover">' + icon('search', 's') + t('Find new creators') + '</button><button class="btn pri" data-a="creator-new">' + icon('plus', 's') + t('New creator') + '</button></div></div>' +
     '<div class="tabs" id="cfTab">' + CTABS.map(function (x) { return '<button data-v="' + x[0] + '" class="' + (f.tab === x[0] ? 'on' : '') + '">' + t(x[1]) + '<em>' + N(cnt[x[0]] || 0) + '</em></button>'; }).join('') + '</div>' +
     '<div class="tools"><div class="srch">' + icon('search', 's') + '<input class="in" id="cfQ" placeholder="' + t('Name, phone or email') + '" value="' + esc(f.q) + '"></div>' +
     sel([['', t('All categories')]].concat(Object.keys(cats).sort().map(function (c) { return [c, c]; })), f.cat, 'id="cfCat"') +
     (f.tab === 'prospect' ? '<button class="btn" data-a="bulk-add">' + icon('copy', 's') + t('Paste many') + '</button>' : '') + '</div>' +
+    (f.tab === 'old' ? '<div class="note" style="margin-bottom:14px">' + t('Names brought in from the old sheet as "in talks", with no contact, follow-up or note since. They are kept out of every count and the home page. Press "Move to talks" when you contact someone again.') + '</div>' : '') +
     '<div class="card" id="cfList">' + creatorList() + '</div>';
 }
 function creatorList() {
   var f = S.cf, q = nameKey(f.q), ql = f.q.trim().toLowerCase(), td = today();
   var L = S.partners.filter(function (p) {
-    if (f.tab !== 'all' && stageOf(p) !== f.tab) return false;
+    var st0 = stageOf(p);
+    if (f.tab === 'all' ? st0 === 'old' : st0 !== f.tab) return false;
     if (f.cat && p.cat !== f.cat) return false;
     if (ql && nameKey(p.name).indexOf(q) === -1 && String(p.email || '').indexOf(ql) === -1 && String(p.phone || '').replace(/\D/g, '').indexOf(ql.replace(/\D/g, '') || '§') === -1 && String(p.person || '').toLowerCase().indexOf(ql) === -1) return false;
     return true;
@@ -2013,7 +2166,7 @@ function creatorList() {
     var plats = ls.filter(function (x) { return ['yt', 'fb', 'ig', 'tt'].indexOf(x.k) !== -1; }).slice(0, 4).map(function (x) { return plIcon(x.k); }).join('') + (p.phone ? plIcon('wa') : '') + (p.email ? plIcon('mail') : '');
     var sub = [esc(p.cat || t(KINDS[p.kind] || 'Creator')), fo ? N(fFmt(fo)) : ''].filter(Boolean).join(' · ');
     var col;
-    if (f.tab === 'prospect') col = '<div class="pls"><button class="btn xs" data-a="stage" data-id="' + esc(p.id) + '" data-v="contacted">' + t('Move to talks') + '</button><button class="btn xs ghost" data-a="stage" data-id="' + esc(p.id) + '" data-v="cancel" title="' + t('Drop') + '">' + icon('x', 's') + '</button></div>';
+    if (f.tab === 'prospect' || f.tab === 'old') col = '<div class="pls"><button class="btn xs" data-a="stage" data-id="' + esc(p.id) + '" data-v="contacted">' + t('Move to talks') + '</button><button class="btn xs ghost" data-a="stage" data-id="' + esc(p.id) + '" data-v="cancel" title="' + t('Drop') + '">' + icon('x', 's') + '</button></div>';
     else if (ds.length) {
       var d = ds[0], c = calc(d), bits = [];
       if (d.plan === 'month' && c.cur) bits.push(t('{0}: {1}/{2}', MON3[LANG][+curM().slice(5) - 1], N(c.cur.got), N(c.cur.exp)));
@@ -2092,15 +2245,17 @@ function profilePage(id) {
     '<div class="kv"><span>' + t('Email') + '</span><b class="ell">' + (p.email ? esc(p.email) : '<span class="muted">—</span>') + '</b></div>' +
     (p.person ? '<div class="kv"><span>' + t('Manager') + '</span><b>' + esc(p.person) + '</b></div>' : '') +
     (p.budget ? '<div class="kv"><span>' + t('Rate / budget') + '</span><b>' + esc(p.budget) + '</b></div>' : '') + '</div>' +
+    (st === 'active' || st === 'worked' || p.payTo ? '<div class="card side-card"><h4>' + t('Payment details') + '<button class="lk" data-a="payto-edit" data-id="' + esc(p.id) + '">' + (p.payTo ? t('Edit') : t('Add')) + '</button></h4>' +
+      (p.payTo ? '<div class="note-t">' + esc(p.payTo) + '</div>' : '<div class="muted" style="font-size:13px">' + t('Bank / bKash / Nagad — added once, it goes into every message to accounts.') + '</div>') + '</div>' : '') +
     (st === 'dropped' || ((st === 'active' || st === 'worked') && !p.next) ? '' : '<div class="card side-card"><h4>' + t('Next follow-up') + (p.next ? '<button class="lk" data-a="next-clear" data-id="' + esc(p.id) + '">' + t('Clear') + '</button>' : '') + '</h4>' +
       '<div class="fu' + (p.next && p.next < td ? ' neg' : '') + '">' + (p.next ? dLong(p.next) + ' <span class="muted">· ' + rel(p.next) + '</span>' : '<span class="muted">' + t('Not set') + '</span>') + '</div>' + (p.nextNote ? '<div class="muted" style="font-size:13px">' + esc(p.nextNote) + '</div>' : '') +
       '<div class="pls" style="margin-top:10px">' + [num(S.set.fuDays) || 3, 7, 14, 30].map(function (x) { return '<button class="btn xs" data-a="next-set" data-id="' + esc(p.id) + '" data-d="' + x + '">+' + N(x) + ' ' + t('days') + '</button>'; }).join('') +
       '<button class="btn xs" data-a="next-pick" data-id="' + esc(p.id) + '" title="' + t('Pick a date') + '">' + icon('cal', 's') + '</button></div></div>') +
-    '<div class="card side-card"><h4>' + t('Status') + '</h4>' + (st === 'active' || st === 'worked' ? '<div class="muted" style="font-size:12.5px;margin:-2px 0 8px">' + t('Set automatically from contracts.') + '</div>' : '') +
+    (st === 'active' || st === 'worked' ? '' : '<div class="card side-card"><h4>' + t('Status') + '</h4>' +
     '<div class="seg full" id="stSeg">' + [['prospect', 'Prospect'], ['contacted', 'In talks'], ['cancel', 'Dropped']].map(function (x) {
       var on = (x[0] === 'prospect' && p.stage === 'prospect') || (x[0] === 'cancel' && p.stage === 'cancel') || (x[0] === 'contacted' && ['todo', 'contacted', 'talking', 'hold'].indexOf(p.stage) !== -1);
       return '<button data-v="' + x[0] + '" data-id="' + esc(p.id) + '" class="' + (on ? 'on' : '') + '">' + t(x[1]) + '</button>';
-    }).join('') + '</div></div>' +
+    }).join('') + '</div></div>') +
     (p.note || p.src ? '<div class="card side-card"><h4>' + t('Notes') + '<button class="lk" data-a="creator-edit" data-id="' + esc(p.id) + '">' + t('Edit') + '</button></h4><div class="note-t">' + esc(p.note || '') + '</div>' + (p.src ? '<div class="muted" style="font-size:12px;margin-top:6px">' + t('Source') + ': ' + esc(p.src) + '</div>' : '') + '</div>' : '');
   return '<div class="crumb"><a href="#creators" data-go="#creators">' + t('Creators') + '</a>' + icon('right', 's') + '<b>' + esc(p.name) + '</b></div>' + hero + tabs +
     '<div class="prof"><div>' + body + '</div><div>' + side + '</div></div>';
@@ -2123,7 +2278,7 @@ function profileStats(p, act, deals) {
     : d.model === 'per' ? cell(t('Payments'), t('{0} each', tkS(d.rate)), t('{0} paid so far', tkS(c.paid)))
     : cell(t('Payments'), c.total ? '<span class="pos">' + t('All paid') + '</span>' : '—', c.total ? tk(c.paid) : '');
   var term = c.mTotal ? cell(t('Term'), t('{0}/{1} months', N(c.mGone), N(c.mTotal)), d.end ? t('ends {0}', dShort(d.end)) : '', c.mGone / c.mTotal * 100) : cell(t('Term'), '—', t('No term set'));
-  return '<div class="pv-s">' + cell(act.length > 1 ? t('{0} active contracts', N(act.length)) : t('Current contract'), esc(d.title), mdlText(d.model)) + cnt + money + term + '</div>';
+  return '<div class="pv-s">' + cell(act.length > 1 ? t('{0} active contracts', N(act.length)) : t('Current contract'), esc(dTitle(d)), mdlText(d.model)) + cnt + money + term + '</div>';
 }
 function mdlText(m) { return MODELS[m] ? t(MODELS[m].s) : t('Type not set'); }
 function logCardHtml(p, logs) {
@@ -2143,10 +2298,12 @@ function dealBlock(d, inPast) {
   var c = calc(d);
   var term = d.start ? dLong(d.start) + ' – ' + (d.end ? dLong(d.end) : t('open-ended')) : t('No term set');
   var bits = [term];
-  if (d.model === 'per' && d.rate) bits.push(t('{0} each', tk(d.rate)));
-  else if (c.total) bits.push(tk(c.total));
+  if (customTitle(d)) bits.push(esc(autoTitle(d)));
+  else if (d.model !== 'per' && !isAdDeal(d) && !/৳/.test(dTitle(d)) && c.total) bits.push(tk(c.total));
+  var endIn0 = d.end ? dd(today(), d.end) : null;
+  if (d.status === 'active' && endIn0 !== null && endIn0 >= 0 && endIn0 <= renewDays() && !renewed(d)) bits.push('<span class="warn">' + t('ends in {0} days — renew?', N(endIn0)) + '</span>');
   var actv = d.status === 'active';
-  var head = '<div class="dc-h" id="deal-' + esc(d.id) + '"><div class="g"><h3>' + esc(d.title) + ' ' + mdl(d.model) +
+  var head = '<div class="dc-h" id="deal-' + esc(d.id) + '"><div class="g"><h3>' + esc(dTitle(d)) + ' ' + mdl(d.model) +
     (!actv ? ' <span class="pill">' + t(DST[d.status]) + '</span>' : c.ended ? ' <span class="pill bad">' + t('Term ended') + '</span>' : '') + '</h3><div class="sub">' + bits.join(' · ') + '</div></div>' +
     '<div class="acts"><button class="btn sm" data-a="ag-new" data-did="' + esc(d.id) + '">' + icon('pen', 's') + t('Agreement paper') + '</button>' +
     (actv && !c.ad ? '<button class="btn sm pri" data-a="content-new" data-did="' + esc(d.id) + '">' + icon('plus', 's') + t('Add content') + '</button>' : actv && c.ad ? '<button class="btn sm pri" data-a="proof-new" data-did="' + esc(d.id) + '">' + icon('plus', 's') + t('Add proof') + '</button>' : '') +
@@ -2171,24 +2328,26 @@ function dealBlock(d, inPast) {
         ((i.qty > 0 ? '' : t('as needed')) || i.where ? '<small>' + [(i.qty > 0 ? '' : t('as needed')), i.where ? linkText(i.where) : ''].filter(Boolean).join(' · ') + '</small>' : '') + '</div>';
     }).join('');
   }
-  var got = c.ad ? adProofs(d, c) : c.cs.slice(0, S.open['cs' + d.id] ? 200 : 4).map(function (x) {
+  var got = c.ad ? adProofs(d, c) : c.cs.slice(0, S.open['cs' + d.id] ? 200 : d.plan === 'month' ? 0 : 4).map(function (x) {
     var it = (d.items || []).filter(function (i) { return i.k === x.item; })[0], fk = Object.keys(x.links || {})[0];
     return '<div class="ki">' + (fk ? plIcon(fk) : plIcon('drv')) + '<div class="g click" data-a="content-edit" data-id="' + esc(x.id) + '">' + esc(x.title || (it ? it.name : t('Content'))) + '<small>' + dShort(x.date) + (d.plan === 'month' ? ' · ' + mShort(x.month) : '') + '</small></div>' + workLinks(x) + '</div>';
-  }).join('') + (c.cs.length > 4 ? '<button class="btn xs ghost" data-a="more" data-k="cs' + esc(d.id) + '">' + (S.open['cs' + d.id] ? t('Show less') : t('Show all {0}', N(c.cs.length))) + '</button>' : '');
+  }).join('') + (c.cs.length > (d.plan === 'month' ? 0 : 4) ? '<button class="btn xs ghost" data-a="more" data-k="cs' + esc(d.id) + '">' + (S.open['cs' + d.id] ? t('Show less') : d.plan === 'month' ? t('Show the list ({0})', N(c.cs.length)) : t('Show all {0}', N(c.cs.length))) + '</button>' : '');
   if (!c.ad && !c.cs.length) got = '<div class="muted s13">' + (c.got ? t('{0} received before (no links)', N(c.got)) : t('Nothing received yet.')) + '</div>';
   var leftH = c.ad ? t('Ad airtime') : t('Content'), leftS = c.ad ? '' : (c.exp ? t('{0} of {1} received', N(c.got), N(c.exp)) : t('{0} received', N(c.got)));
   var left = '<div><h4>' + leftH + '<span>' + leftS + '</span></h4>' + (del ? '<div class="dc-del">' + del + '</div>' : '') +
-    (c.ad ? '<h4 style="margin-top:16px">' + (c.proofOn ? t('Proof each month') : t('Proof (optional)')) + '<span>' + t('{0} of {1}', N(c.pm.filter(function (r) { return r.w; }).length), N(c.pm.filter(function (r) { return r.st !== 'future'; }).length)) + '</span></h4>' : (del ? '<h5>' + t('Received') + '</h5>' : '')) + got +
+    (c.ad ? '<h4 style="margin-top:16px">' + (c.proofOn ? t('Proof each month') : t('Proof (optional)')) + '<span>' + t('{0} of {1}', N(c.pm.filter(function (r) { return r.w; }).length), N(c.pm.filter(function (r) { return r.st !== 'future'; }).length)) + '</span></h4>' : (del && d.plan !== 'month' ? '<h5>' + t('Received') + '</h5>' : '')) + got +
     (c.mTotal && !c.ad && d.plan !== 'month' ? '<div class="sc" style="margin-top:14px"><span class="muted">' + t('Term') + '</span><b>' + t('{0}/{1} months', N(c.mGone), N(c.mTotal)) + '</b><div class="bar time"><i style="width:' + Math.round(c.mGone / c.mTotal * 100) + '%"></i></div></div>' : '') + '</div>';
   // টাকা
-  var money = c.ks.length ? c.ks.map(function (k) {
+  var kAll = S.open['ks' + d.id], kShow = c.ks;
+  if (!kAll && c.ks.length > 6) { var kO = c.ks.filter(function (k) { return k.st !== 'paid'; }), kP = c.ks.filter(function (k) { return k.st === 'paid'; }); kShow = kP.slice(-2).concat(kO.slice(0, 3)); }
+  var money = c.ks.length ? kShow.map(function (k) {
     var ck = k.st === 'paid' ? '<span class="ck ok">✓</span>' : k.st === 'unk' ? '<span class="ck unk"></span>' : k.st === 'req' ? '<span class="ck req">↗</span>' : payOver(k) ? '<span class="ck bad"></span>' : '<span class="ck no"></span>';
     var tag = k.st === 'unk' ? ' <span class="pill warn">' + t('Verify') + '</span>' : payOver(k) ? ' <span class="pill bad">' + t('Overdue') + '</span>' : k.st === 'req' ? ' <span class="pill info">' + t('With accounts') + '</span>' : '';
     return '<div class="ki click" data-a="pay-open" data-id="' + esc(k.id) + '">' + ck + '<div class="g">' + esc(lbl(k.label)) + tag + '<small>' + (k.st === 'paid' ? t('Paid {0}', k.paidAt ? dShort(k.paidAt) : '') : k.due ? dShort(k.due) : t('no date')) + '</small></div><b>' + tk(payAmt(k)) + '</b></div>';
-  }).join('') : '<div class="muted s13">' + (d.model === 'per' ? t('Each content adds {0} here.', tk(d.rate)) : t('No payments set.')) + '</div>';
+  }).join('') + (c.ks.length > 6 ? '<button class="btn xs ghost" data-a="more" data-k="ks' + esc(d.id) + '">' + (kAll ? t('Show less') : t('Show all {0} payments', N(c.ks.length))) + '</button>' : '') : '<div class="muted s13">' + (d.model === 'per' ? t('Each content adds {0} here.', tk(d.rate)) : t('No payments set.')) + '</div>';
   var right = '<div><h4>' + t('Payments') + '<span>' + t('{0} paid · {1} due', tkS(c.paid), tkS(c.open + c.unk)) + '</span></h4>' + money + '</div>';
   var prevD = d.prev ? S.D[d.prev] : null, nextD = S.deals.filter(function (x) { return x.prev === d.id; })[0];
-  var foot = (prevD || nextD ? '<div class="dc-f">' + icon('renew', 's') + '<span>' + (prevD ? t('Renewal of {0}', '<a class="lnk-a" href="#p/' + esc(d.pid) + '/' + esc(prevD.id) + '">' + esc(prevD.title) + '</a>') : '') + (nextD ? (prevD ? ' · ' : '') + t('Renewed as {0}', '<a class="lnk-a" href="#p/' + esc(d.pid) + '/' + esc(nextD.id) + '">' + esc(nextD.title) + '</a>') : '') + '</span></div>' : '') +
+  var foot = (prevD || nextD ? '<div class="dc-f">' + icon('renew', 's') + '<span>' + (prevD ? t('Renewal of {0}', '<a class="lnk-a" href="#p/' + esc(d.pid) + '/' + esc(prevD.id) + '">' + esc(dTitle(prevD)) + '</a>') : '') + (nextD ? (prevD ? ' · ' : '') + t('Renewed as {0}', '<a class="lnk-a" href="#p/' + esc(d.pid) + '/' + esc(nextD.id) + '">' + esc(dTitle(nextD)) + '</a>') : '') + '</span></div>' : '') +
     (d.note ? '<div class="dc-f note-t">' + esc(d.note).replace(/\n/g, '<br>') + '</div>' : '');
   return '<div class="' + (inPast ? 'dc past-dl' : 'card dc') + '">' + head + '<div class="dc-b">' + left + right + '</div>' + foot + '</div>';
 }
@@ -2196,7 +2355,7 @@ function dealBlock(d, inPast) {
 /* ═════════ Contracts ═════════ */
 function contractsPage() {
   var f = S.df, act = activeDeals(), td = today();
-  var ending = act.filter(function (d) { return d.end && dd(td, d.end) <= (num(S.set.endWarn) || 30); });
+  var ending = act.filter(function (d) { return d.end && dd(td, d.end) <= renewDays(); });
   var inc = act.filter(function (d) { return calc(d).missing.length; });
   var G = { active: act, ending: ending, inc: inc, done: S.deals.filter(function (d) { return d.status === 'done'; }), all: S.deals.filter(function (d) { return d.status !== 'cancel'; }), papers: S.agrees || [] };
   var L = (G[f.tab] || act).slice().sort(function (a, b) { var ca = calc(a), cb = calc(b); return (cb.over - ca.over) || ((S.P[a.pid] || {}).name || '').localeCompare((S.P[b.pid] || {}).name || ''); });
@@ -2205,7 +2364,7 @@ function contractsPage() {
     '<div class="tabs" id="dfTab">' + [['active', 'Active'], ['ending', 'Ending soon'], ['inc', 'Needs info'], ['done', 'Ended'], ['all', 'All'], ['papers', 'Agreement papers']].map(function (x) {
       return '<button data-v="' + x[0] + '" class="' + (f.tab === x[0] ? 'on' : '') + '">' + t(x[1]) + '<em>' + N(G[x[0]].length) + '</em></button>';
     }).join('') + '</div>' + (f.tab === 'papers' ? agListPage() :
-    '<div class="card">' + (L.length ? '<table class="tb"><tr><th>' + t('Creator') + '</th><th>' + t('Type') + '</th><th class="hm">' + t('Term') + '</th><th>' + t('Content') + '</th><th class="hm">' + t('Payment') + '</th><th class="hm">' + t('Next payment') + '</th></tr>' +
+    '<div class="card">' + (L.length ? '<table class="tb tb-d"><tr><th>' + t('Creator') + '</th><th class="hm">' + t('Term') + '</th><th>' + t('Content') + '</th><th class="hm">' + t('Payment') + '</th><th class="hm">' + t('Next payment') + '</th></tr>' +
       L.map(function (d) {
         var c = calc(d), p = S.P[d.pid] || {};
         var term = d.start ? '<div class="mini"><span>' + mShort(d.start.slice(0, 7)) + ' – ' + (d.end ? mShort(d.end.slice(0, 7)) : '…') + '</span><b>' + t('{0}/{1} mo', N(c.mGone), N(c.mTotal)) + '</b></div><div class="bar time"><i style="width:' + (c.mTotal ? Math.round(c.mGone / c.mTotal * 100) : 0) + '%"></i></div>' : '<span class="muted">' + t('No term set') + '</span>';
@@ -2215,43 +2374,401 @@ function contractsPage() {
         var money = d.model === 'upfront' && c.ks.length && c.ks.every(function (k) { return k.st === 'paid'; }) ? '<span class="pill ok">' + t('{0} paid in full', tkS(c.paid)) + '</span>'
           : d.model === 'per' ? '<div class="mini"><span>' + t('{0} each', tkS(d.rate)) + '</span></div>' : c.total ? '<div class="mini"><span>' + tkS(c.paid) + ' / ' + tkS(c.total) + '</span></div><div class="bar ok"><i style="width:' + Math.min(100, Math.round(c.paid / c.total * 100)) + '%"></i></div>' : '<span class="muted">—</span>';
         var nxt = c.over ? '<span class="neg" style="font-weight:600">' + t('{0} overdue', N(c.over)) + '</span>' : c.next ? '<span>' + tkS(c.next.amount) + (c.next.due ? ' · ' + dShort(c.next.due) : '') + '</span>' : c.unk ? '<span class="warn">' + t('{0} to verify', N(c.ks.filter(function (k) { return k.st === 'unk'; }).length)) + '</span>' : d.model === 'per' ? '<span class="muted">' + t('On delivery') + '</span>' : '<span class="muted">—</span>';
-        return '<tr class="click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><td><div class="who">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name || '—') + '</b><small>' + esc(d.title) + (c.missing.length ? ' · <span class="soft">' + t('needs info') + '</span>' : '') + '</small></div></div></td>' +
-          '<td>' + mdl(d.model) + '</td><td class="hm" style="min-width:170px">' + term + '</td><td style="min-width:120px">' + cont + '</td><td class="hm" style="min-width:150px">' + money + '</td><td class="hm">' + nxt + '</td></tr>';
+        return '<tr class="click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><td><div class="who">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name || '—') + '</b><small>' + mdl(d.model) + ' ' + esc(dTitle(d)) + (c.missing.length ? ' · <span class="soft">' + t('needs info') + '</span>' : '') + '</small></div></div></td>' +
+          '<td class="hm" style="min-width:150px">' + term + '</td><td style="min-width:110px">' + cont + '</td><td class="hm" style="min-width:130px">' + money + '</td><td class="hm">' + nxt + '</td></tr>';
       }).join('') + '</table>' : empty('deal', t('No contracts here.'))) + '</div>');
 }
 
-/* ═════════ Payments ═════════ */
+/* ═════════ Payments ═════════
+ * "দিতে হবে": দেরি · এ মাস · পরের মাস খোলা; তার পরের কিস্তি চুক্তি ধরে এক লাইনে। ডানে: হিসাব বিভাগকে এক চাপে জানানো। */
+function planText(n) {   // সামনের n মাসের টাকার হিসাব — হিসাব বিভাগকে আগাম জানাতে
+  var cm = curM(), open = S.pays.filter(function (k) { return payLive(k) && payOpen(k) && k.due; }), out = [];
+  for (var i = 0; i < n; i++) {
+    var m = mAdd(cm, i), ks = open.filter(function (k) { return i === 0 ? k.due.slice(0, 7) <= m : k.due.slice(0, 7) === m; }).sort(function (a, b) { return a.due < b.due ? -1 : 1; });
+    if (!ks.length) continue;
+    out.push(mLabel(m) + ' — ' + tk(ks.reduce(function (s, k) { return s + num(k.amount); }, 0)));
+    ks.forEach(function (k) { var d = S.D[k.did] || {}, p = S.P[d.pid] || {}; out.push('  • ' + (p.name || dTitle(d)) + ' — ' + tk(k.amount) + ' (' + lbl(k.label) + ', ' + (k.due < today() ? t('overdue since {0}', dShort(k.due)) : dShort(k.due)) + ')'); });
+  }
+  return t('PR payments for the next {0} months ({1}):', N(n), S.set.org || '') + '\n\n' + (out.join('\n') || t('Nothing to pay.')) + '\n\n— ' + (S.set.me || '');
+}
 function paymentsPage() {
-  var f = S.mf, td = today(), y = td.slice(0, 4), live = S.pays.filter(payLive);
+  var f = S.mf, td = today(), y = td.slice(0, 4), cm = curM(), nm = mAdd(cm, 1), live = S.pays.filter(payLive);
   var open = live.filter(payOpen), unk = live.filter(function (k) { return k.st === 'unk'; }), paid = live.filter(function (k) { return k.st === 'paid'; });
   var over = open.filter(payOver), overAmt = over.reduce(function (s, k) { return s + num(k.amount); }, 0);
   var m30 = open.filter(function (k) { return k.due && k.due >= td && k.due <= addDays(td, 30); }).reduce(function (s, k) { return s + num(k.amount); }, 0);
   var paidY = paid.filter(function (k) { return String(k.paidAt || k.due || '').slice(0, 4) === y; });
   var G = { due: open, unk: unk, paid: paid };
-  var L = (G[f.tab] || open).slice().sort(function (a, b) { var x = f.tab === 'paid' ? (b.paidAt || b.due || '') : (a.due || '9999'), z = f.tab === 'paid' ? (a.paidAt || a.due || '') : (b.due || '9999'); return x < z ? -1 : x > z ? 1 : 0; });
-  var byG = {}, order = [];
-  L.forEach(function (k) { var g = f.tab === 'paid' ? String(k.paidAt || k.due || '').slice(0, 7) || 'none' : !k.due ? 'none' : payOver(k) ? 'over' : k.due.slice(0, 7); if (!byG[g]) { byG[g] = []; order.push(g); } byG[g].push(k); });
-  var list = L.length ? order.map(function (g) {
-    var sum = byG[g].reduce(function (s, k) { return s + payAmt(k); }, 0);
-    return '<div class="grp2"><span>' + (g === 'over' ? t('Overdue') : g === 'none' ? t('No date') : mLabel(g)) + '</span><span>' + tk(sum) + '</span></div><div class="rows">' + byG[g].map(function (k) { return payRow(k, { undo: f.tab === 'paid' }); }).join('') + '</div>';
-  }).join('') : empty('check', f.tab === 'due' ? t('Nothing to pay right now.') : t('Nothing here.'));
-  var months = [], cm = curM();
-  for (var i = 0; i < 6; i++) months.push(mAdd(cm, i));
-  var mAmt = months.map(function (m, i) { return open.filter(function (k) { return k.due && (i === 0 ? k.due.slice(0, 7) <= m : k.due.slice(0, 7) === m); }).reduce(function (s, k) { return s + num(k.amount); }, 0); });
-  var mx = Math.max.apply(null, [1].concat(mAmt));
-  var byP = {}; open.concat(unk).forEach(function (k) { var d = S.D[k.did]; if (d) byP[d.pid] = (byP[d.pid] || 0) + num(k.amount); });
-  var pk = Object.keys(byP).sort(function (a, b) { return byP[b] - byP[a]; }).slice(0, 8);
+  var sumOf = function (ks) { return ks.reduce(function (s, k) { return s + payAmt(k); }, 0); };
+  var grp = function (title, ks, opt) { return ks.length ? '<div class="grp2"><span>' + title + '</span><span>' + tk(sumOf(ks)) + '</span></div><div class="rows">' + ks.map(function (k) { return payRow(k, opt); }).join('') + '</div>' : ''; };
+  var byDue = function (a, b) { return (a.due || '9999') < (b.due || '9999') ? -1 : 1; };
+  var list;
+  if (f.tab === 'due') {
+    var L = open.slice().sort(byDue);
+    var gO = L.filter(payOver), gC = L.filter(function (k) { return !payOver(k) && k.due && k.due.slice(0, 7) <= cm; }), gN = L.filter(function (k) { return k.due && k.due.slice(0, 7) === nm; });
+    var gX = L.filter(function (k) { return !k.due; }), gL = L.filter(function (k) { return k.due && k.due.slice(0, 7) > nm; });
+    var byD = {}, ord = []; gL.forEach(function (k) { if (!byD[k.did]) { byD[k.did] = []; ord.push(k.did); } byD[k.did].push(k); });
+    var later = ord.length ? '<div class="grp2"><span>' + t('Later') + '</span><span>' + tk(sumOf(gL)) + '</span></div><div class="rows">' + ord.map(function (did) {
+      var ks = byD[did], d = S.D[did] || {}, p = S.P[d.pid] || {}, f0 = ks[0];
+      return '<div class="row click" data-go="#p/' + esc(d.pid) + '/' + esc(did) + '">' + av(p) + '<div class="g"><div class="t">' + esc(p.name || dTitle(d)) + ' <span>· ' + esc(dTitle(d)) + '</span></div>' +
+        '<div class="s">' + t('{0} more · {1} · next {2} on {3}', N(ks.length), tkS(sumOf(ks)), tkS(f0.amount), dShort(f0.due)) + '</div></div>' + icon('right', 's') + '</div>';
+    }).join('') + '</div>' : '';
+    list = grp(t('Overdue'), gO) + grp(mLabel(cm), gC) + grp(mLabel(nm), gN) + grp(t('No date'), gX) + later;
+    if (!L.length) list = empty('check', t('Nothing to pay right now.'));
+  } else {
+    var L2 = (G[f.tab] || []).slice().sort(f.tab === 'paid' ? function (a, b) { return (b.paidAt || b.due || '') < (a.paidAt || a.due || '') ? -1 : 1; } : byDue);
+    var byG = {}, order = [];
+    L2.forEach(function (k) { var g = f.tab === 'paid' ? String(k.paidAt || k.due || '').slice(0, 7) || 'none' : (k.due || '').slice(0, 7) || 'none'; if (!byG[g]) { byG[g] = []; order.push(g); } byG[g].push(k); });
+    var lim = S.open.paidAll ? 99 : 4;
+    list = L2.length ? order.slice(0, f.tab === 'paid' ? lim : 99).map(function (g) { return grp(g === 'none' ? t('No date') : mLabel(g), byG[g], { undo: f.tab === 'paid' }); }).join('') +
+      (f.tab === 'paid' && order.length > 4 ? '<button class="more" data-a="more" data-k="paidAll">' + (S.open.paidAll ? t('Show less') : t('Show earlier months')) + '</button>' : '') : empty('check', t('Nothing here.'));
+  }
+  /* ডানে: হিসাব বিভাগ */
+  var now = open.filter(function (k) { return k.due && k.due.slice(0, 7) <= cm; }), notSent = now.filter(function (k) { return k.st === 'due' && k.mode === 'acc'; }), withAcc = now.filter(function (k) { return k.st === 'req'; });
+  var accCard = '<div class="card cpad acc-card"><h3>' + t('Tell accounts') + '</h3>' +
+    (now.length ? '<div class="big">' + tk(sumOf(now)) + '</div><div class="muted s13">' + t('to pay by the end of {0}', mLabel(cm)) + '</div>' +
+      '<div class="kv"><span>' + t('Not sent to accounts yet') + '</span><b>' + N(notSent.length) + '</b></div><div class="kv"><span>' + t('With accounts, not paid') + '</span><b>' + N(withAcc.length) + '</b></div>' +
+      '<div class="pls" style="margin-top:12px;flex-wrap:wrap">' + (notSent.length ? '<button class="btn sm pri" data-a="acc-msg" data-ids="' + notSent.map(function (k) { return k.id; }).join(',') + '">' + icon('send', 's') + t('Send {0} to accounts', N(notSent.length)) + '</button>' : '') +
+      (withAcc.length ? '<button class="btn sm" data-a="acc-msg" data-ids="' + withAcc.map(function (k) { return k.id; }).join(',') + '">' + t('Remind about {0}', N(withAcc.length)) + '</button>' : '') + '</div>'
+      : '<div class="muted s13" style="margin-top:6px">' + t('Nothing to pay this month.') + '</div>') +
+    '<hr class="hr"><div class="muted s13">' + t('Tell them in advance — the next 3 months, with names and dates.') + '</div><button class="btn sm" style="margin-top:8px" data-a="copy-plan">' + icon('copy', 's') + t('Copy the 3-month plan') + '</button></div>';
   return '<div class="top"><div class="grow"><h1>' + t('Payments') + '</h1><p>' + t('Who to pay, when and how much — and what has been paid') + '</p></div></div>' +
     '<div class="grid3"><div class="card kpi' + (over.length ? ' bad' : '') + '"><small>' + t('Overdue') + '</small><b>' + tkS(overAmt) + '</b><div class="sub">' + t('{0} payments', N(over.length)) + '</div></div>' +
     '<div class="card kpi"><small>' + t('Next 30 days') + '</small><b>' + tkS(m30) + '</b><div class="sub">' + t('to pay') + '</div></div>' +
-    '<div class="card kpi"><small>' + t('Paid in {0}', N(y)) + '</small><b>' + tkS(paidY.reduce(function (s, k) { return s + payAmt(k); }, 0)) + '</b><div class="sub">' + t('{0} payments', N(paidY.length)) + '</div></div></div>' +
+    '<div class="card kpi"><small>' + t('Paid in {0}', N(y)) + '</small><b>' + tkS(sumOf(paidY)) + '</b><div class="sub">' + t('{0} payments', N(paidY.length)) + '</div></div></div>' +
     '<div class="tabs" id="mfTab">' + [['due', 'To pay'], ['unk', 'To verify'], ['paid', 'Paid']].map(function (x) { return '<button data-v="' + x[0] + '" class="' + (f.tab === x[0] ? 'on' : '') + '">' + t(x[1]) + '<em>' + N(G[x[0]].length) + '</em></button>'; }).join('') + '</div>' +
     (f.tab === 'unk' && unk.length ? '<div class="note warn" style="margin-bottom:14px">' + t('These were blank in the old sheet. If paid, press "Was paid"; otherwise "Still due".') + '</div>' : '') +
-    '<div class="two"><div class="card">' + list + '</div><div>' +
-    '<div class="card"><div class="ch"><h3>' + t('Next 6 months') + '</h3><span class="grow"></span><button class="btn xs ghost" data-a="copy-plan">' + icon('copy', 's') + t('Copy') + '</button></div>' +
-    months.map(function (m, i) { return '<div class="mon"><span>' + mLabel(m) + '</span><div class="bar time"><i style="width:' + Math.round(mAmt[i] / mx * 100) + '%"></i></div><b>' + tk(mAmt[i]) + '</b></div>'; }).join('') +
-    '<div class="muted" style="font-size:12.5px;padding:6px 20px 16px">' + t('The first month includes overdue amounts — copy it to tell accounts in advance.') + '</div></div>' +
-    (pk.length ? '<div class="card"><div class="ch"><h3>' + t('Who is owed most') + '</h3></div><div class="rows">' + pk.map(function (id) { var p = S.P[id] || { name: id }; return '<div class="row click" data-go="#p/' + esc(id) + '">' + av(p) + '<div class="g"><div class="t">' + esc(p.name) + '</div></div><b>' + tk(byP[id]) + '</b></div>'; }).join('') + '</div></div>' : '') + '</div></div>';
+    '<div class="two"><div class="card">' + list + '</div><div>' + accCard + '</div></div>';
+}
+
+/* ═════════════════════════ PR Desk — এ মাস (প্রথম পাতা), হিসাব বিভাগের মেসেজ, কনটেন্ট ফর্ম (নতুন নকশা ২০২৬-১২-২২) ═════════════════════════
+ * প্রথম পাতা = মাসের বোর্ড: উপরে মাসের সারসংক্ষেপ, "এখনই দরকার" কার্ড, তারপর প্রতিটা চুক্তির এ মাসের কনটেন্ট ও টাকা এক সারিতে।
+ * হিসাব বিভাগ: নাম + টাকা + ক্রিয়েটরের ব্যাংক/বিকাশ — এক চাপে কপি বা WhatsApp; "মনে করান" দিলে তারিখ জমা থাকে। */
+
+/* ---------- চুক্তির নাম — ধরন থেকে নিজে; হাতে দেওয়া আলাদা নাম থাকলে সেটা ---------- */
+var GENERIC_TITLE = /^\s*(চুক্তি|বার্ষিক চুক্তি|contract|annual contract|one-off video|১টা ভিডিও|১টা কাজ|মেট্রো রেলে বিজ্ঞাপন)(\s|$|[(\d০-৯—-])|^[A-Z]{2,5}\/[A-Z]{3}\//i;
+function customTitle(d) { var s = String(d && d.title || '').replace(/\s*—\s*(নবায়ন|Renewal)\s*$/i, '').trim(); return s && !GENERIC_TITLE.test(s) ? s : ''; }
+function dealAmt(d) { return num(d.total) || (S.KB[d.id] || []).reduce(function (s, k) { return s + num(k.amount); }, 0); }
+function autoTitle(d) {
+  var amt = dealAmt(d), n = dealMonths(d).length, q = (d.items || []).reduce(function (s, it) { return s + num(it.qty); }, 0);
+  if (isAdDeal(d)) return t('Ad · {0}', airtimeTxt(d.ad));
+  if (d.model === 'per') return t('{0} a video', tk(d.rate)) + (d.plan === 'month' ? (q > 1 ? ' · ' + t('{0} a month', N(q)) : '') : ' · ' + t('when needed'));
+  if (d.model === 'install') return (n >= 11 && n <= 13 ? t('Yearly') : t('Installments')) + (amt ? ' · ' + tkS(amt) : '');
+  if (d.model === 'upfront') return t('Paid upfront') + (amt ? ' · ' + tkS(amt) : '');
+  if (d.model === 'one') return t('One-off') + (amt ? ' · ' + tkS(amt) : '');
+  return t('Contract') + (d.start ? ' · ' + N(d.start.slice(0, 4)) : '');
+}
+function dTitle(d) { return d ? customTitle(d) || autoTitle(d) : ''; }
+
+/* ---------- ছোট সাহায্য ---------- */
+function pillH(cls, txt) { return '<span class="pill ' + (cls || '') + '">' + txt + '</span>'; }
+function nudgesOf(k) { var n = k && k.nudges; if (Array.isArray(n)) return n; try { n = JSON.parse(n || '[]'); } catch (e) { n = []; } return Array.isArray(n) ? n : []; }
+function monthOfDeal(d, m) {   // এই মাসে চুক্তিটা চলছিল?
+  if (!d.start) return d.status === 'active';
+  return d.start.slice(0, 7) <= m && (!d.end || d.end.slice(0, 7) >= m);
+}
+function daysLeftInMonth() { var x = new Date(), last = new Date(x.getFullYear(), x.getMonth() + 1, 0).getDate(); return last - x.getDate(); }
+function renewDays() { return num(S.set.renewDays) || 60; }
+function renewed(d) { return S.deals.some(function (x) { return x.prev === d.id && x.status !== 'cancel'; }); }
+function platNames(w) { var L = w.links || {}, n = { yt: 'YouTube', fb: 'Facebook', ig: 'Instagram', tt: 'TikTok', web: t('Website') }; return Object.keys(L).filter(function (k) { return L[k]; }).map(function (k) { return n[k] || k; }).join(', ') || (w.drive ? t('Main file') : ''); }
+
+/* ═════════ এখনই দরকার ═════════ */
+function needsNow() {
+  var td = today(), soon = addDays(td, Math.max(7, num(S.set.remindDays))), out = [], day = +td.slice(8);
+  S.pays.filter(function (k) { return payLive(k) && payOpen(k) && k.due && k.due <= soon; }).forEach(function (k) { out.push({ g: 'pay', k: k, r: payOver(k) ? 0 : 1, d: k.due }); });
+  activeDeals().forEach(function (d) {
+    if (isAdDeal(d)) { calc(d).pm.filter(function (r) { return r.st === 'miss'; }).slice(-1).forEach(function (r) { out.push({ g: 'pf', d: d, m: r.m, r: 3, d2: r.m }); }); return; }
+    if (d.plan !== 'month') return;
+    var c = calc(d), wait = c.cur && c.cur.got < c.cur.exp && day >= Math.max(1, (num(S.set.contentDay) || 25) - 10);
+    if (wait || c.short) out.push({ g: 'ct', d: d, c: c, r: c.short ? 1 : 2 });
+  });
+  activeDeals().forEach(function (d) { if (d.end && d.end >= td && dd(td, d.end) <= renewDays() && !renewed(d)) out.push({ g: 'rn', d: d, r: 2 }); });
+  S.partners.forEach(function (p) { if (p.next && p.next <= td && ['dropped', 'old'].indexOf(stageOf(p)) === -1) out.push({ g: 'fu', p: p, r: 3 }); });
+  (S.agrees || []).forEach(function (a) { if (a.status === 'final' && a.finalAt && dd(a.finalAt, td) >= (num(S.set.signDays) || 7)) out.push({ g: 'sg', a: a, r: 3 }); });
+  return out.sort(function (a, b) { return a.r - b.r || ((a.d || '') < (b.d || '') ? -1 : 1); });
+}
+function homeTasks() { return needsNow(); }   // মেনুর লাল সংখ্যা
+
+function needCard(x) {
+  var td = today(), cls = '', pill = '', tt = '', s = '', b = '', go = '';
+  var btn = function (c, a, txt, attrs) { return '<button class="btn sm ' + c + '" data-a="' + a + '" ' + (attrs || '') + '>' + txt + '</button>'; };
+  if (x.g === 'pay') {
+    var k = x.k, d = S.D[k.did] || {}, p = S.P[d.pid] || {}, over = payOver(k), nd = nudgesOf(k);
+    cls = over ? '' : 'w'; go = '#p/' + d.pid + '/' + d.id;
+    pill = over ? pillH('bad', t('{0} days late', N(dd(k.due, td)))) : pillH('warn', k.due === td ? t('Due today') : t('Due {0}', dShort(k.due)));
+    tt = esc(p.name || dTitle(d)) + ' · ' + tk(k.amount);
+    s = esc(lbl(k.label)) + '. ' + (k.st === 'req' ? t('Sent to accounts {0} — not paid yet.', rel(k.reqAt)) + (nd.length ? ' ' + t('Reminded {0}×, last {1}.', N(nd.length), rel(nd[nd.length - 1])) : '')
+      : k.mode === 'acc' ? t('Not sent to accounts yet.') : t('You pay this one yourself.'));
+    if (k.st === 'req') b += btn('pri', 'acc-msg', icon('send', 's') + t('Remind accounts'), 'data-ids="' + esc(k.id) + '"');
+    else if (k.mode === 'acc') b += btn('pri', 'acc-msg', icon('send', 's') + t('Send to accounts'), 'data-ids="' + esc(k.id) + '"');
+    b += btn('ok', 'pay-paid', t('Mark paid'), 'data-id="' + esc(k.id) + '"');
+  } else if (x.g === 'ct') {
+    var d2 = x.d, c = x.c, p2 = S.P[d2.pid] || {}, miss = c.months.filter(function (r) { return r.st === 'short'; }).map(function (r) { return MON3[LANG][+r.m.slice(5) - 1]; });
+    var waitNow = c.cur && c.cur.got < c.cur.exp, okBefore = c.months.filter(function (r) { return r.st === 'ok' && r.m < curM(); }).slice(-3).map(function (r) { return MON3[LANG][+r.m.slice(5) - 1]; });
+    cls = miss.length ? '' : 'i'; go = '#p/' + d2.pid + '/' + d2.id;
+    pill = miss.length ? pillH('bad', t('Missed: {0}', miss.join(', '))) : pillH('info', t('{0} days left', N(daysLeftInMonth())));
+    tt = esc(p2.name || '') + ' · ' + (waitNow ? t('{0} video', MON[LANG][+curM().slice(5) - 1]) : t('Missed video'));
+    s = waitNow ? t('Not received yet.') + (okBefore.length && !miss.length ? ' ' + t('{0} came in on time.', okBefore.join(', ')) : '') : t('This month is done — earlier months are still missing.');
+    b = btn('pri', 'content-new', icon('plus', 's') + t('Content received'), 'data-did="' + esc(d2.id) + '"') + (waHref(p2) ? '<a class="btn sm" href="' + esc(waHref(p2)) + '" target="_blank" rel="noopener">WhatsApp</a>' : '');
+  } else if (x.g === 'rn') {
+    var d3 = x.d, p3 = S.P[d3.pid] || {}, left = dd(td, d3.end);
+    cls = 'w'; go = '#p/' + d3.pid + '/' + d3.id;
+    pill = pillH('warn', left === 0 ? t('Ends today') : t('Ends in {0} days', N(left)));
+    tt = esc(p3.name || '') + ' · ' + t('Renew?');
+    s = esc(dTitle(d3)) + ' · ' + t('ends {0}', dLong(d3.end)) + '. ' + t('Decide now — renew, or let it end.');
+    b = btn('pri', 'renew', icon('renew', 's') + t('Renew'), 'data-id="' + esc(d3.id) + '"') + btn('', 'deal-st', t('Let it end'), 'data-id="' + esc(d3.id) + '" data-v="done"');
+  } else if (x.g === 'fu') {
+    var pp = x.p; cls = 'i'; go = '#p/' + pp.id;
+    pill = pillH('info', pp.next < td ? t('since {0}', rel(pp.next)) : t('Follow up today'));
+    tt = esc(pp.name); s = pp.nextNote ? esc(pp.nextNote) : t('Follow-up date has come.');
+    b = (pp.phone ? '<a class="btn sm" href="tel:' + esc(telOf(pp)) + '">' + t('Call') + '</a>' : '') + btn('', 'log', t('Log'), 'data-id="' + esc(pp.id) + '"') + btn('ghost', 'snooze', t('Tomorrow'), 'data-id="' + esc(pp.id) + '"');
+  } else if (x.g === 'sg') {
+    var a = x.a, pa = S.P[a.pid] || { name: a.name }; cls = 'w';
+    pill = pillH('warn', t('Signed copy missing'));
+    tt = esc(pa.name || a.name) + ' · ' + esc(a.ref); s = t('Final since {0} — no signed copy yet', dShort(a.finalAt));
+    b = btn('pri', 'ag-open', t('Add signed copy'), 'data-id="' + esc(a.id) + '" data-view="signed"');
+  } else if (x.g === 'pf') {
+    var d4 = x.d, p4 = S.P[d4.pid] || {}; cls = 'i'; go = '#p/' + d4.pid + '/' + d4.id;
+    pill = pillH('info', t('Ad proof missing')); tt = esc(p4.name || '') + ' · ' + mLabel(x.m);
+    s = t('No report or photo yet for {0}', mLabel(x.m)); b = btn('pri', 'proof-new', t('Add proof'), 'data-did="' + esc(d4.id) + '" data-m="' + x.m + '"');
+  }
+  return '<div class="card nc ' + cls + '">' + pill + '<div class="t' + (go ? ' click" data-go="' + esc(go) : '') + '">' + tt + '</div><div class="s">' + s + '</div><div class="nbt">' + b + '</div></div>';
+}
+
+/* ═════════ এ মাস — বোর্ড ═════════ */
+function homePage() {
+  var cm = curM(), m = S.hm || cm, td = today(), isCur = m === cm, mon = MON[LANG][+m.slice(5) - 1];
+  var deals = S.deals.filter(function (d) { return d.status !== 'cancel' && (d.status === 'active' || (m < cm && d.status === 'done' && d.start)) && monthOfDeal(d, m); });
+  var per = deals.filter(function (d) { return d.model === 'per' && !isAdDeal(d); }), rest = deals.filter(function (d) { return per.indexOf(d) === -1; });
+  var nm = function (d) { return ((S.P[d.pid] || {}).name || '').toLowerCase(); };
+  per.sort(function (a, b) { return num(b.rate) - num(a.rate) || (nm(a) < nm(b) ? -1 : 1); });
+  rest.sort(function (a, b) { return dealAmt(b) - dealAmt(a); });
+  /* সারসংক্ষেপ */
+  var exp = 0, got = 0;
+  deals.forEach(function (d) { if (d.plan !== 'month' || isAdDeal(d)) return; var q = (d.items || []).reduce(function (s, it) { return s + num(it.qty); }, 0); exp += q; got += Math.min(q, (S.CB[d.id] || []).filter(function (w) { return w.month === m; }).length); });
+  var live = S.pays.filter(payLive);
+  var paidM = live.filter(function (k) { return k.st === 'paid' && String(k.paidAt || k.due || '').slice(0, 7) === m; }).reduce(function (s, k) { return s + payAmt(k); }, 0);
+  var left = live.filter(function (k) { return payOpen(k) && k.due && (isCur ? k.due.slice(0, 7) <= m : k.due.slice(0, 7) === m); });
+  var leftAmt = left.reduce(function (s, k) { return s + num(k.amount); }, 0);
+  var head = '<div class="top"><div class="grow"><h1>' + mLabel(m) + '</h1><p>' + (isCur ? WDAY[LANG][new Date().getDay()] + ', ' + dLong(td) + ' · ' + t('{0} days left this month', N(daysLeftInMonth())) : m < cm ? t('A past month — what came in and what was paid') : t('A coming month — what is due')) + '</p></div>' +
+    '<div class="acts mnav"><button class="btn" data-a="hm" data-k="-1" title="' + t('Previous month') + '">‹ ' + MON3[LANG][+mAdd(m, -1).slice(5) - 1] + '</button>' + (isCur ? '' : '<button class="btn" data-a="hm" data-k="0">' + t('This month') + '</button>') +
+    '<button class="btn" data-a="hm" data-k="1" title="' + t('Next month') + '">' + MON3[LANG][+mAdd(m, 1).slice(5) - 1] + ' ›</button><button class="btn" data-a="search-open">' + icon('search', 's') + t('Search') + '</button></div></div>';
+  var sum = '<div class="card msum">' + (exp ? '<div><b>' + N(got) + ' / ' + N(exp) + '</b><span>' + t('monthly videos in') + '</span></div><div class="mbar"><i style="width:' + Math.round(got / exp * 100) + '%"></i></div>' : '<div class="grow"></div>') +
+    '<div class="click" data-go="#payments"><b>' + tk(paidM) + '</b><span>' + t('paid in {0}', mon) + '</span></div>' +
+    '<div class="click" data-go="#payments"><b' + (leftAmt ? ' class="warn"' : '') + '>' + tk(leftAmt) + '</b><span>' + (isCur ? t('still to pay this month') : m < cm ? t('left unpaid from {0}', mon) : t('due in {0}', mon)) + '</span></div></div>';
+  /* এখনই দরকার */
+  var nowH = '';
+  if (isCur) {
+    var L = needsNow(), lim = S.open.now ? 99 : 6;
+    nowH = L.length ? '<div class="lbl2">' + t('Needs you now') + '<span>' + N(L.length) + '</span></div><div class="now">' + L.slice(0, lim).map(needCard).join('') + '</div>' +
+      (L.length > 6 ? '<button class="more" style="margin:-8px 0 18px" data-a="more" data-k="now">' + (S.open.now ? t('Show less') : t('Show all {0}', N(L.length))) + '</button>' : '')
+      : '<div class="card clear" style="margin-bottom:18px">' + icon('check') + '<span>' + t('All clear — nothing needs you right now.') + '</span></div>';
+  }
+  /* বোর্ড */
+  var board = '';
+  if (deals.length) {
+    var hd = '<div class="bh"><span>' + t('Contract') + '</span><span>' + t('{0} content', mon) + '</span><span>' + t('{0} payment', mon) + '</span><span>' + t('Term') + '</span></div>';
+    board = '<div class="card board">' + hd +
+      (per.length ? '<div class="bsec">' + t('Paid per video') + '<span>' + N(per.length) + '</span></div>' + per.map(function (d) { return boardRow(d, m); }).join('') : '') +
+      (rest.length ? '<div class="bsec">' + t('Installments & others') + '<span>' + N(rest.length) + '</span></div>' + rest.map(function (d) { return boardRow(d, m); }).join('') : '') + '</div>';
+  } else board = '<div class="card">' + empty('deal', t('No contracts running in {0}.', mLabel(m))) + '</div>';
+  return head + sum + nowH + board;
+}
+function cellH(l, pillCls, pillTxt, sub) { return '<div class="bc" data-l="' + esc(l) + '">' + (pillTxt && pillTxt !== '—' ? pillH(pillCls, pillTxt) : '') + (sub ? '<small' + (pillTxt && pillTxt !== '—' ? '' : ' class="only"') + '>' + sub + '</small>' : '') + '</div>'; }
+function boardRow(d, m) {
+  var p = S.P[d.pid] || {}, c = calc(d), cm = curM(), td = today(), mon = MON[LANG][+m.slice(5) - 1];
+  var cs = (S.CB[d.id] || []).filter(function (w) { return w.month === m; }), last = (S.CB[d.id] || [])[0];
+  /* কনটেন্ট */
+  var con;
+  if (isAdDeal(d)) {
+    var pr = c.pm.filter(function (r) { return r.m === m; })[0];
+    con = cellH(t('{0} content', mon), '', m > cm ? t('Ad booked') : t('Ad running'), !pr ? '' : pr.w ? t('Proof added') : c.proofOn && m <= cm ? '<span class="neg">' + t('Proof missing') + '</span>' : t('Proof optional'));
+  } else if (d.plan === 'month') {
+    var q = (d.items || []).reduce(function (s, it) { return s + num(it.qty); }, 0) || 1, w = cs[0];
+    if (cs.length >= q) con = cellH('', 'ok', q > 1 ? t('{0} of {1} received', N(cs.length), N(q)) : t('Received'), dShort(w.date) + (platNames(w) ? ' · ' + esc(platNames(w)) : ''));
+    else if (m > cm) con = cellH('', '', t('Not yet'), '');
+    else if (m === cm) con = cellH('', 'info', cs.length ? t('{0} of {1} received', N(cs.length), N(q)) : t('Waiting'), t('{0} days left', N(daysLeftInMonth())));
+    else con = cellH('', 'bad', cs.length ? t('{0} of {1} received', N(cs.length), N(q)) : t('Not received'), d.created && String(d.created).slice(0, 7) > m ? t('before PR Desk') : '');
+  } else if (d.model === 'per' && !cs.length) con = cellH('', '', t('None asked'), last ? t('Last: {0}', dShort(last.date)) : '');
+  else if (cs.length) con = cellH('', 'ok', cs.length > 1 ? t('{0} received', N(cs.length)) : t('Received'), dShort(cs[0].date) + (platNames(cs[0]) ? ' · ' + esc(platNames(cs[0])) : ''));
+  else if (c.exp) {
+    var behind = c.mTotal && c.got < c.exp * c.mGone / c.mTotal - 0.5;
+    con = cellH('', behind ? 'warn' : '', t('{0} of {1} items', N(c.got), N(c.exp)), (behind ? t('Behind') + ' · ' : '') + (last ? t('Last: {0}', dShort(last.date)) : t('Nothing logged yet')));
+  } else if (d.model === 'per') con = cellH('', '', t('None asked'), last ? t('Last: {0}', dShort(last.date)) : '');
+  else con = cellH('', '', '', last ? t('Last: {0}', dShort(last.date)) : '<span class="muted">—</span>');
+  /* টাকা */
+  var ks = c.ks.filter(function (k) { return k.st !== 'unk' ? true : true; }), pay;
+  var over = ks.filter(function (k) { return payOver(k) && (m >= cm || k.due.slice(0, 7) <= m); })[0];
+  var inM = ks.filter(function (k) { return payOpen(k) && k.due && k.due.slice(0, 7) === m; })[0];
+  var unkM = ks.filter(function (k) { return k.st === 'unk' && (!k.due || k.due.slice(0, 7) <= m); })[0];
+  var paidM = ks.filter(function (k) { return k.st === 'paid' && String(k.paidAt || k.due || '').slice(0, 7) === m; });
+  var stTxt = function (k) { var n = nudgesOf(k).length; return k.st === 'req' ? t('with accounts') + (n ? ' · ' + t('reminded {0}×', N(n)) : '') : k.mode === 'acc' ? t('not sent to accounts') : t('you pay'); };
+  if (over && m >= cm) pay = cellH('', 'bad', t('{0} days late', N(dd(over.due, td))), tk(over.amount) + ' · ' + stTxt(over));
+  else if (inM && m >= cm) pay = cellH('', 'warn', t('Due {0}', dShort(inM.due)), tk(inM.amount) + ' · ' + stTxt(inM));
+  else if (paidM.length) pay = cellH('', 'ok', t('Paid'), paidM.length > 1 ? tk(paidM.reduce(function (s, k) { return s + payAmt(k); }, 0)) + ' · ' + t('{0} payments', N(paidM.length)) : (d.model === 'per' ? '' : esc(lbl(paidM[0].label)).split(' — ')[0] + ' · ') + tk(payAmt(paidM[0])) + (paidM[0].paidAt ? ' · ' + dShort(paidM[0].paidAt) : ''));
+  else if (inM) pay = cellH('', 'bad', t('Unpaid'), tk(inM.amount) + ' · ' + stTxt(inM));
+  else if (unkM) pay = cellH('', 'warn', t('Check'), esc(lbl(unkM.label)) + ' · ' + tk(unkM.amount) + ' · ' + t('status unknown'));
+  else if (d.model === 'per') pay = cellH('', '', '—', d.plan === 'month' && !cs.length ? t('Comes after the video') : t('{0} each', tk(d.rate)));
+  else if (c.next) pay = cellH('', '', '—', t('Next {0} · {1}', tkS(c.next.amount), c.next.due ? dShort(c.next.due) : t('no date')));
+  else if (c.total && c.paid >= c.total) pay = cellH('', 'ok', t('All paid'), tkS(c.paid));
+  else pay = cellH('', '', '—', c.ks.length ? '' : t('No payments set'));
+  /* মেয়াদ */
+  var endIn = d.end ? dd(td, d.end) : null, ren = d.status === 'active' && endIn !== null && endIn >= 0 && endIn <= renewDays() && !renewed(d);
+  var mi = c.mTotal ? Math.max(1, Math.min(c.mTotal, dealMonths(d).indexOf(m) + 1 || c.mGone)) : 0;
+  var term = '<div class="bc" data-l="' + esc(t('Term')) + '"><small' + (ren ? ' class="warn"' : '') + '>' + (c.mTotal && !ren ? t('Month {0} of {1}', N(mi), N(c.mTotal)) + ' · ' : '') +
+    (ren ? t('Ends {0} — renew?', dShort(d.end)) : d.end ? t('ends {0}', mShort(d.end.slice(0, 7))) : t('open-ended')) + '</small>' +
+    (c.mTotal ? '<div class="prog' + (ren ? ' w' : '') + '"><i style="width:' + Math.round(mi / c.mTotal * 100) + '%"></i></div>' : '') + '</div>';
+  return '<div class="br click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><div class="who">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name || '—') + '</b><small>' + esc(dTitle(d)) + (c.missing.length ? ' · <span class="soft">' + t('needs info') + '</span>' : '') + '</small></div></div>' +
+    con.replace('data-l=""', 'data-l="' + esc(t('{0} content', mon)) + '"') + pay.replace('data-l=""', 'data-l="' + esc(t('{0} payment', mon)) + '"') + term + '</div>';
+}
+
+/* ═════════ হিসাব বিভাগের মেসেজ ═════════ */
+var AM = null;
+function accText(ks, remind) {
+  ks = [].concat(ks);
+  var tot = ks.reduce(function (s, k) { return s + num(k.amount); }, 0);
+  var lines = ks.map(function (k) {
+    var d = S.D[k.did] || {}, p = S.P[d.pid] || {}, first = k.reqAt && remind ? ' · ' + t('first sent {0}', dShort(k.reqAt)) : '';
+    return '• ' + (p.name || dTitle(d)) + ' — ' + tk(k.amount) + ' (' + lbl(k.label) + (k.due ? ', ' + t('due {0}', dLong(k.due)) : '') + first + ')' +
+      '\n   ' + t('Pay to') + ': ' + (p.payTo ? String(p.payTo).trim().replace(/\n+/g, '\n   ') : t('(details to follow)')) + (p.phone ? '\n   ' + t('Contact') + ': ' + p.phone : '');
+  });
+  return (remind ? t('Reminder — these PR payments are still pending:') : ks.length > 1 ? t('Please arrange these PR payments:') : t('Please arrange this PR payment:')) + '\n\n' +
+    lines.join('\n\n') + (ks.length > 1 ? '\n\n' + t('Total: {0}', tk(tot)) : '') + '\n\n— ' + (S.set.me || '') + (S.set.org ? ', ' + S.set.org : '');
+}
+function accSheet(ids) {
+  var ks = ids.map(function (id) { return S.K[id]; }).filter(function (k) { return k && payOpen(k); });
+  if (!ks.length) return;
+  ks.sort(function (a, b) { return (a.due || '9') < (b.due || '9') ? -1 : 1; });
+  var remind = ks.every(function (k) { return k.st === 'req'; });
+  AM = { ids: ks.map(function (k) { return k.id; }) };
+  var seen = {}, miss = [];
+  ks.forEach(function (k) { var d = S.D[k.did] || {}, p = S.P[d.pid]; if (p && !p.payTo && !seen[p.id]) { seen[p.id] = 1; miss.push(p); } });
+  var acc = waNum(S.set.accWa || '');
+  openSheet(remind ? t('Remind accounts') : t('Send to accounts'),
+    (miss.length ? '<div class="note warn" style="margin-top:12px">' + icon('alert', 's') + ' ' + t('No payment details saved for {0} — add them once and they go into every message.', miss.map(function (p) { return '<b>' + esc(p.name) + '</b>'; }).join(', ')) + '</div>' +
+      miss.map(function (p) { return '<div class="ptrow"><label class="fl">' + esc(p.name) + ' — ' + t('bank / bKash / Nagad') + '</label><div class="g"><textarea class="in" rows="2" id="pt_' + esc(p.id) + '" placeholder="' + t('e.g. Dutch-Bangla Bank, A/C 123…, branch / or bKash 017…') + '"></textarea><button class="btn sm" data-a="payto-save" data-id="' + esc(p.id) + '">' + t('Save') + '</button></div></div>'; }).join('') : '') +
+    '<label class="fl">' + t('Message') + ' <em>(' + t('you can change it before sending') + ')</em></label><textarea class="in mono" id="am_txt" rows="' + Math.min(16, 6 + ks.length * 3) + '">' + esc(accText(ks, remind)) + '</textarea>' +
+    '<div class="muted s13" style="margin-top:8px">' + (remind ? t('Sending it again saves today as a reminder date.') : t('After you copy or send it, these are marked "sent to accounts".')) +
+    (acc ? '' : ' ' + t('Tip: save the accounts WhatsApp number in Settings to open their chat directly.')) + '</div>' +
+    '<div class="sh-f"><span class="grow"></span><button class="btn" data-a="close">' + t('Cancel') + '</button><button class="btn" data-a="am-copy">' + icon('copy', 's') + t('Copy') + '</button><button class="btn pri" data-a="am-wa">' + plIcon('wa') + ' WhatsApp</button></div>', { cls: 'mid' });
+}
+function accDone(btn) {   // মেসেজ গেল — কিস্তিগুলো "হিসাবে পাঠানো" / মনে করানোর তারিখ
+  var ids = (AM && AM.ids || []).filter(function (id) { return S.K[id] && payOpen(S.K[id]); });
+  var req = ids.filter(function (id) { return S.K[id].st === 'due'; }), nud = ids.filter(function (id) { return S.K[id].st === 'req'; });
+  var jobs = [];
+  if (req.length) jobs.push(api('apiPayMany', [req, 'req'], btn));
+  if (nud.length) jobs.push(api('apiPayMany', [nud, 'nudge'], req.length ? null : btn));
+  return Promise.all(jobs).then(function (rs) {
+    rs.forEach(function (list) { list.forEach(function (k) { upsert(S.pays, k); }); });
+    index(); closeOv(); rerender();
+    toast(nud.length && !req.length ? t('Reminder saved — {0}', N(nud.length)) : t('Marked as sent to accounts — {0}', N(ids.length)), 5000);
+  });
+}
+function payToForm(id) {
+  var p = S.P[id]; if (!p) return;
+  openSheet(t('Payment details') + ' — ' + esc(p.name), '<div class="muted s13" style="margin-top:10px">' + t('Bank account, bKash or Nagad — it goes into every message to accounts.') + '</div>' +
+    '<textarea class="in" rows="4" id="pt_' + esc(id) + '" placeholder="' + t('e.g. Dutch-Bangla Bank, A/C 123…, branch / or bKash 017…') + '">' + esc(p.payTo || '') + '</textarea>' +
+    foot('', 'payto-save" data-id="' + esc(id)));
+}
+
+/* ═════════ কনটেন্ট ফর্ম — কার, একটা ঘরে সব লিংক, টাকা চুক্তি দেখে ═════════ */
+function urlsIn(s) {
+  var out = [], re = /(https?:\/\/[^\s<>"'`]+)|((?:www\.|m\.)?(?:[a-z0-9-]+\.)+(?:com|be|me|net|org|io|bd|gl|ly|watch)\/[^\s<>"'`]*)/gi, mm;
+  while ((mm = re.exec(String(s || '')))) { var u = (mm[1] || mm[2]).replace(/[),.;!।]+$/, ''); if (!/^https?:/i.test(u)) u = 'https://' + u; out.push(u); }
+  return out;
+}
+function okUrl(u) { u = String(u || '').trim(); if (!/^https?:\/\//i.test(u)) u = 'https://' + u; return !/\s/.test(u) && /^https?:\/\/[^\/?#]+\.[a-z0-9-]{2,}([\/?#:]|$)/i.test(u); }
+function cfDeals() {
+  return activeDeals().filter(function (d) { return !isAdDeal(d); }).map(function (d) {
+    var c = calc(d); return { d: d, c: c, owe: d.plan === 'month' && c.cur && c.cur.got < c.cur.exp ? 1 : 0 };
+  }).sort(function (a, b) { return (b.owe - a.owe) || (b.c.short - a.c.short) || String((S.P[a.d.pid] || {}).name || '').localeCompare(String((S.P[b.d.pid] || {}).name || '')); });
+}
+function cfSub(x) {
+  var mon = MON3[LANG][+curM().slice(5) - 1];
+  if (x.owe) return t('{0} video due', mon);
+  if (x.d.plan === 'month') return t('{0} done', mon);
+  if (x.c.exp) return t('{0} of {1} items', N(x.c.got), N(x.c.exp));
+  return x.d.model === 'per' ? t('when needed') : dTitle(x.d);
+}
+function contentForm(o) {
+  o = o || {};
+  var c = o.id ? S.works.filter(function (w) { return w.id === o.id; })[0] : null;
+  if (o.id && !c) return;
+  c = c ? JSON.parse(JSON.stringify(c)) : null;
+  var did = c ? c.did : o.did || '';
+  if (!did) { var L0 = cfDeals(); if (L0.length === 1) did = L0[0].d.id; }
+  CF = { id: c ? c.id : '', did: did, m: o.m || '', paste: o.paste || '', c: c };
+  openSheet(c ? t('Edit content') : t('Content received'), '<div id="cfBody"></div>', { cls: 'mid' });
+  cfDraw();
+}
+function cfDraw() {
+  var c = CF.c, d = S.D[CF.did], h = '';
+  if ($('cf_paste')) CF.paste = $('cf_paste').value;
+  if (!c) {
+    var L = cfDeals(), shown = L.slice(0, 7);
+    if (d && !shown.some(function (x) { return x.d.id === d.id; })) shown = [L.filter(function (x) { return x.d.id === d.id; })[0] || { d: d, c: calc(d), owe: 0 }].concat(shown.slice(0, 6));
+    h += '<div class="cap">' + t('Whose — due this month first') + '</div><div class="whoch">' + shown.map(function (x) {
+      var p = S.P[x.d.pid] || {};
+      return '<button class="wch' + (CF.did === x.d.id ? ' on' : '') + (x.owe ? ' owe' : '') + '" data-a="cf-who" data-id="' + esc(x.d.id) + '">' + av(p) + '<span><b>' + esc(p.name || dTitle(x.d)) + '</b><small>' + esc(cfSub(x)) + '</small></span></button>';
+    }).join('') + (L.length > shown.length ? '<button class="wch oth" data-a="cf-other">' + t('Other…') + '</button>' : '') + '</div>';
+    if (!d) { $('cfBody').innerHTML = h + '<div class="muted s13" style="margin:14px 0 4px">' + t('Pick whose content it is.') + '</div>' + foot('', ''); return; }
+  } else {
+    var pc = S.P[d.pid] || {};
+    h += '<div class="row" style="padding:12px 0 4px;border:0">' + av(pc) + '<div class="g"><div class="t">' + esc(pc.name || '') + '</div><div class="s">' + esc(dTitle(d)) + '</div></div></div>';
+  }
+  var cal = calc(d), cm = curM(), L2 = c ? c.links || {} : {}, k = c && c.payId ? S.K[c.payId] : null;
+  var defM = c ? c.month : CF.m || (d.plan === 'month' ? (cal.cur && cal.cur.got < cal.cur.exp ? cm : (cal.months.filter(function (x) { return x.st === 'short'; })[0] || { m: cm }).m) : cm);
+  var months = dealMonths(d), mList = d.plan === 'month' && months.length ? months.filter(function (x) { return x <= mAdd(cm, 1); }) : [mAdd(cm, -2), mAdd(cm, -1), cm, mAdd(cm, 1)];
+  if (mList.indexOf(defM) === -1) mList = mList.concat([defM]).sort();
+  var mOpts = mList.map(function (x) { var r = cal.months.filter(function (y) { return y.m === x; })[0]; return [x, mLabel(x) + (r ? ' — ' + N(r.got) + '/' + N(r.exp) : '')]; });
+  /* লিংক */
+  h += '<div class="cap">' + (c ? t('Links') : t('Paste what they sent — all links at once')) + '</div>' +
+    '<textarea class="in paste" id="cf_paste" rows="3" placeholder="' + t('Paste the WhatsApp message here — every link goes to its own place.') + '">' + esc(CF.paste) + '</textarea><div id="cfFound"></div>';
+  /* কী */
+  var its = d.items || [];
+  h += '<div class="cap">' + t('What it is') + '</div><div class="g2" style="margin-top:0">' +
+    (its.length > 1 ? '<div><label class="fl">' + t('Deliverable') + '</label>' + sel(its.map(function (it) { return [it.k, it.name]; }), c ? c.item : (its.filter(function (it) { return num(it.qty) && calc(d).items.filter(function (x) { return x.k === it.k && x.got < x.qty; }).length; })[0] || its[0]).k, 'id="cf_item"') + '</div>'
+      : '<div><label class="fl">' + t('Deliverable') + '</label><div class="in ro">' + esc(its[0] ? its[0].name : t('Content')) + '</div></div>') +
+    (d.plan === 'month' ? '<div><label class="fl">' + t('Counts for') + '</label>' + sel(mOpts, defM, 'id="cf_m"') + '</div>' : '<div><label class="fl">' + t('Received on') + '</label><input class="in" type="date" id="cf_date" value="' + esc(c ? c.date : today()) + '"></div>') + '</div>';
+  /* টাকা */
+  h += '<div class="cap">' + t('Payment') + '</div>';
+  if (!c && d.model === 'per' && num(d.rate)) h += '<div class="cfpay"><div class="g"><b>' + t('{0} for this video', tk(d.rate)) + '</b><small>' + t('If not paid yet it goes to Payments{0} — ready to send to accounts.', d.payDays ? ' (' + t('due in {0} days', N(d.payDays)) + ')' : '') + '</small></div>' + segH('cf_paid', [['0', t('Pay later')], ['1', t('Paid now')]], '0') + '</div>';
+  else if (k) h += '<div class="cfpay"><div class="g"><b>' + tk(k.amount) + ' — ' + t(PST[k.st]) + '</b><small>' + esc(lbl(k.label)) + '</small></div><button class="btn sm" data-a="pay-open" data-id="' + esc(k.id) + '">' + t('Open') + '</button></div>';
+  else h += '<div class="cfpay none"><div class="g"><b>' + t('Nothing to pay for this one') + '</b><small>' + (d.model === 'per' ? t('No amount set for this contract.') : t('{0} — paid by its own schedule.', esc(dTitle(d))) + (cal.next ? ' ' + t('Next: {0} on {1}.', tk(cal.next.amount), cal.next.due ? dShort(cal.next.due) : t('no date')) : '')) + '</small></div></div>';
+  /* আরও */
+  h += '<details class="cfmore"' + (c ? ' open' : '') + '><summary>' + icon('right', 's') + t('More details') + ' <small>' + t('title, date, links one by one, note') + '</small></summary>' +
+    '<label class="fl">' + t('Title') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="cf_title" value="' + esc(c ? c.title : '') + '" placeholder="' + t('e.g. Admission prep video') + '">' +
+    (d.plan === 'month' ? '<label class="fl">' + t('Received on') + '</label><input class="in" type="date" id="cf_date" value="' + esc(c ? c.date : today()) + '">' : '') +
+    '<div class="sh-sec">' + t('Where it was shared') + '</div>' +
+    PLAT.map(function (x) { return '<div class="linkin">' + plIcon(x[0]) + '<input class="in cf-l" id="cf_' + x[0] + '" data-pl="' + x[0] + '" value="' + esc(L2[x[0]] || '') + '" placeholder="' + t('{0} link', x[1]) + '"></div>'; }).join('') +
+    '<div class="sh-sec">' + t('Main file') + ' <small>' + t('Drive / WeTransfer') + '</small></div><div class="linkin">' + plIcon('drv') + '<input class="in cf-l" id="cf_drive" data-pl="drv" value="' + esc(c ? c.drive : '') + '" placeholder="' + t('Link to the original file') + '"></div>' +
+    '<label class="fl">' + t('Note') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="cf_note" value="' + esc(c ? c.note : '') + '"></details>';
+  $('cfBody').innerHTML = h + foot(c ? '<button class="btn red" data-a="cf-del">' + icon('trash', 's') + t('Delete') + '</button>' : '', 'cf-save');
+  if (CF.paste) cfParse(); else cfFound();
+  if (!c) setTimeout(function () { if ($('cf_paste') && !CF.paste) $('cf_paste').focus(); }, 60);
+}
+var CF_BAD = [];
+function cfParse() {
+  var us = urlsIn($('cf_paste').value), seen = {};
+  CF_BAD = [];
+  us.forEach(function (u) {
+    if (!okUrl(u)) { CF_BAD.push(u); return; }
+    var k = platOf(u), box = k === 'drv' ? 'drive' : ['yt', 'fb', 'ig', 'tt'].indexOf(k) !== -1 ? k : 'web';
+    if (seen[box]) return; seen[box] = 1;
+    if ($('cf_' + box)) $('cf_' + box).value = u;
+  });
+  cfFound();
+}
+function cfFound() {
+  var el = $('cfFound'); if (!el) return;
+  var rows = PLAT.map(function (x) { return [x[0], x[1]]; }).concat([['drive', t('Main file')]]).map(function (x) {
+    var v = ($('cf_' + x[0]) || {}).value || ''; v = v.trim(); if (!v) return '';
+    var ok = okUrl(v);
+    return '<div class="lk' + (ok ? '' : ' bad') + '">' + plIcon(x[0] === 'drive' ? 'drv' : x[0]) + '<b>' + esc(x[1]) + '</b><span>' + esc(v.replace(/^https?:\/\/(www\.)?/i, '')) + '</span><em>' + (ok ? '✓' : t('not a full link')) + '</em></div>';
+  }).join('');
+  var hasDrive = (($('cf_drive') || {}).value || '').trim();
+  el.innerHTML = (rows ? '<div class="found">' + rows + '</div>' : '') +
+    (CF_BAD.length ? '<div class="note warn" style="margin-top:8px">' + t('Left out — not a full link: {0}', CF_BAD.map(esc).join(', ')) + '</div>' : '') +
+    (rows && !hasDrive ? '<div class="muted s13" style="margin-top:6px">' + icon('folder', 's') + ' ' + t('No Drive link for the main file — add it now or later.') + '</div>' : '');
 }
 
 /* ═════════════════════════ PR Desk — forms (sheets) ═════════════════════════ */
@@ -2263,7 +2780,7 @@ function openSheet(title, html, o) {
   $('ovHost').innerHTML = '<div class="ov" id="ov"><div class="sheet' + (o.cls ? ' ' + o.cls : '') + '"><div class="sh-h"><h3>' + title + '</h3><button class="btn sm ghost" data-a="close" aria-label="' + t('Close') + '">' + icon('x') + '</button></div>' + html + '</div></div>';
   $('ov').addEventListener('mousedown', function (e) { if (e.target.id === 'ov') closeOv(); });
 }
-function closeOv() { $('ovHost').innerHTML = ''; CF = null; DF = null; PF = null; PR = null; AG = null; }
+function closeOv() { $('ovHost').innerHTML = ''; AM = null; CF = null; DF = null; PF = null; PR = null; AG = null; }
 function segVal(id) { var b = document.querySelector('#' + id + ' button.on'); return b ? b.getAttribute('data-v') : ''; }
 function segH(id, opts, cur, cls) { return '<div class="seg' + (cls ? ' ' + cls : '') + '" id="' + id + '">' + opts.map(function (o) { return '<button type="button" data-v="' + esc(o[0]) + '" class="' + (String(cur) === String(o[0]) ? 'on' : '') + '">' + esc(o[1]) + '</button>'; }).join('') + '</div>'; }
 function foot(left, saveA, saveTxt, extra) {
@@ -2304,7 +2821,7 @@ function pickDeal(title, cb) {
   var act = activeDeals();
   if (!act.length) { toast(t('Add a contract first.')); return; }
   if (act.length === 1) return cb(act[0].id);
-  pickList(title, act.map(function (d) { var p = S.P[d.pid] || {}; return { id: d.id, name: p.name || d.title, sub: d.title + ' · ' + t((MODELS[d.model] || { s: 'Type not set' }).s), p: p }; }), cb);
+  pickList(title, act.map(function (d) { var p = S.P[d.pid] || {}; return { id: d.id, name: p.name || dTitle(d), sub: dTitle(d) + ' · ' + t((MODELS[d.model] || { s: 'Type not set' }).s), p: p }; }), cb);
 }
 
 /* ---------- খোঁজা (Ctrl+K) ---------- */
@@ -2314,11 +2831,11 @@ function searchSheet() {
     var raw = $('gsQ').value.trim(), q = nameKey(raw), ql = raw.toLowerCase(), dg = raw.replace(/\D/g, '');
     if (!q && !dg) { $('gsList').innerHTML = '<div class="empty" style="padding:20px">' + t('Start typing…') + '</div>'; return; }
     var ps = S.partners.filter(function (p) { return (q && nameKey(p.name).indexOf(q) !== -1) || (ql.length > 2 && String(p.email || '').indexOf(ql) !== -1) || (dg.length > 3 && String(p.phone || '').replace(/\D/g, '').indexOf(dg) !== -1); }).slice(0, 25);
-    var ds = q ? S.deals.filter(function (d) { return nameKey(d.title).indexOf(q) !== -1; }).slice(0, 10) : [];
+    var ds = q ? S.deals.filter(function (d) { return nameKey(d.title + ' ' + dTitle(d)).indexOf(q) !== -1; }).slice(0, 10) : [];
     var rk = raw.toUpperCase().replace(/[^A-Z0-9]/g, ''), as = rk.length > 2 ? (S.agrees || []).filter(function (a) { return String(a.ref || '').replace(/[^A-Z0-9]/g, '').indexOf(rk) !== -1; }).slice(0, 10) : [];
     if (rk.length > 1) S.partners.forEach(function (p) { if (p.code && String(p.code).toUpperCase() === rk && ps.indexOf(p) === -1) ps.unshift(p); });
     $('gsList').innerHTML = ps.map(function (p) { return '<div class="row click" data-go="#p/' + esc(p.id) + '">' + av(p) + '<div class="g"><div class="t">' + esc(p.name) + '</div><div class="s">' + t(STAGE_UI[stageOf(p)][0]) + (p.phone ? ' · ' + esc(p.phone) : '') + '</div></div></div>'; }).join('') +
-      ds.map(function (d) { var p = S.P[d.pid] || {}; return '<div class="row click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><span class="pl p-web">' + icon('deal') + '</span><div class="g"><div class="t">' + esc(d.title) + '</div><div class="s">' + esc(p.name || '') + ' · ' + t(DST[d.status] || '') + '</div></div>' + mdl(d.model) + '</div>'; }).join('') ||
+      ds.map(function (d) { var p = S.P[d.pid] || {}; return '<div class="row click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><span class="pl p-web">' + icon('deal') + '</span><div class="g"><div class="t">' + esc(dTitle(d)) + '</div><div class="s">' + esc(p.name || '') + ' · ' + t(DST[d.status] || '') + '</div></div>' + mdl(d.model) + '</div>'; }).join('') ||
       as.map(function (a) { return '<div class="row click" data-a="ag-open" data-id="' + esc(a.id) + '"><span class="pl p-web">' + icon('pen') + '</span><div class="g"><div class="t">' + esc(a.ref) + '</div><div class="s">' + esc(a.name) + ' · ' + dShort(a.date) + '</div></div></div>'; }).join('') ||
       empty('search', t('Nothing found.'));
   };
@@ -2327,40 +2844,7 @@ function searchSheet() {
   setTimeout(function () { if ($('gsQ')) $('gsQ').focus(); }, 60);
 }
 
-/* ---------- কনটেন্ট ---------- */
-function contentForm(o) {
-  o = o || {};
-  var c = o.id ? JSON.parse(JSON.stringify(S.works.filter(function (w) { return w.id === o.id; })[0] || null)) : null;
-  if (o.id && !c) return;
-  var did = c ? c.did : o.did;
-  if (!did) return pickDeal(t('Whose content?'), function (id) { contentForm({ did: id, m: o.m }); });
-  var d = S.D[did]; if (!d) return;
-  var cal = calc(d), months = dealMonths(d), cm = curM();
-  CF = { id: c ? c.id : '', did: did };
-  var defM = c ? c.month : o.m || (d.plan === 'month' ? (cal.cur && cal.cur.got < cal.cur.exp ? cm : (cal.months.filter(function (x) { return x.st === 'short'; })[0] || { m: cm }).m) : cm);
-  var mList = d.plan === 'month' && months.length ? months.slice() : [mAdd(cm, -2), mAdd(cm, -1), cm, mAdd(cm, 1)];
-  if (mList.indexOf(defM) === -1) mList = mList.concat([defM]).sort();
-  var mOpts = mList.map(function (m) { var r = cal.months.filter(function (x) { return x.m === m; })[0]; return [m, mLabel(m) + (r ? ' — ' + N(r.got) + '/' + N(r.exp) : '')]; });
-  var p = S.P[d.pid] || {}, L = c ? c.links || {} : {}, k = c && c.payId ? S.K[c.payId] : null;
-  var payBox = '';
-  if (!c && d.model === 'per') payBox = '<div class="sh-sec">' + t('Payment') + ' <small>' + t('{0} for this content', tk(d.rate)) + '</small></div>' +
-    segH('cf_paid', [['0', t('Not paid yet')], ['1', t('Already paid')]], '0', 'full') +
-    '<div class="muted" style="font-size:12.5px;margin-top:6px">' + t('If not paid, it goes to Payments as due{0} — with a reminder.', d.payDays ? ' (' + t('within {0} days', N(d.payDays)) + ')' : '') + '</div>';
-  else if (k) payBox = '<div class="note" style="margin-top:16px">' + t('Payment for this content') + ': <b>' + tk(k.amount) + '</b> — ' + t(PST[k.st]) + '</div>';
-  openSheet(c ? t('Edit content') : t('Add content'),
-    '<div class="row" style="padding:12px 0 4px;border:0">' + av(p) + '<div class="g"><div class="t">' + esc(p.name || '') + '</div><div class="s">' + esc(d.title) + ' · ' + t((MODELS[d.model] || { s: 'Type not set' }).s) + '</div></div>' +
-    (c ? '' : '<button class="btn xs ghost" data-a="cf-change">' + t('Change') + '</button>') + '</div>' +
-    '<div class="g2">' + (d.plan === 'month' ? '<div><label class="fl">' + t('For which month') + '</label>' + sel(mOpts, defM, 'id="cf_m"') + '</div>' : '') +
-    '<div><label class="fl">' + t('Received on') + '</label><input class="in" type="date" id="cf_date" value="' + esc(c ? c.date : today()) + '"></div></div>' +
-    ((d.items || []).length > 1 ? '<label class="fl">' + t('Which deliverable') + '</label>' + sel(d.items.map(function (it) { return [it.k, it.name + (it.where ? ' — ' + it.where : '')]; }), c ? c.item : d.items[0].k, 'id="cf_item"') : '') +
-    '<label class="fl">' + t('Title') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="cf_title" value="' + esc(c ? c.title : '') + '" placeholder="' + t('e.g. Admission prep video') + '">' +
-    '<div class="sh-sec">' + t('Where it was shared') + ' <small>' + t('paste any link — it goes to the right box') + '</small></div>' +
-    PLAT.map(function (x) { return '<div class="linkin">' + plIcon(x[0]) + '<input class="in cf-l" id="cf_' + x[0] + '" data-pl="' + x[0] + '" value="' + esc(L[x[0]] || '') + '" placeholder="' + t('{0} link', x[1]) + '"></div>'; }).join('') +
-    '<div class="sh-sec">' + t('Main file') + ' <small>' + t('Drive / WeTransfer') + '</small></div><div class="linkin">' + plIcon('drv') + '<input class="in" id="cf_drive" value="' + esc(c ? c.drive : '') + '" placeholder="' + t('Link to the original file') + '"></div>' +
-    payBox +
-    '<label class="fl">' + t('Note') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="cf_note" value="' + esc(c ? c.note : '') + '">' +
-    foot(c ? '<button class="btn red" data-a="cf-del">' + icon('trash', 's') + t('Delete') + '</button>' : '', 'cf-save'));
-}
+/* কনটেন্ট ফর্ম — month.js */
 
 /* ---------- শুধু নাম বদলানো (প্রোফাইলে নামের পাশের পেন্সিল) ---------- */
 function renameForm(id) {
@@ -2395,6 +2879,7 @@ function creatorForm(id, pre) {
     '<div class="sh-sec">' + t('Contact') + '</div>' +
     '<div class="g2"><div><label class="fl">' + t('Phone / WhatsApp') + '</label><input class="in" id="f_phone" value="' + esc(p.phone || '') + '"></div><div><label class="fl">' + t('Email') + '</label><input class="in" id="f_email" type="email" value="' + esc(p.email || '') + '"></div></div>' +
     '<label class="fl">' + t('Manager / contact person') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="f_person" value="' + esc(p.person || '') + '">' +
+    '<label class="fl">' + t('Payment details') + ' <em>(' + t('bank / bKash / Nagad — goes into the message to accounts') + ')</em></label><textarea class="in" id="f_payTo" rows="2" placeholder="' + t('e.g. Dutch-Bangla Bank, A/C 123…, branch / or bKash 017…') + '">' + esc(p.payTo || '') + '</textarea>' +
     '<label class="fl">' + t('Code in agreement numbers') + ' <em>(' + t('e.g. AKA — given automatically with the first agreement paper') + ')</em></label><input class="in" id="f_code" value="' + esc(p.code || '') + '" maxlength="8" style="text-transform:uppercase;max-width:160px">' +
     '<div class="g2"><div><label class="fl">' + t('Rate / budget') + '</label><input class="in" id="f_budget" value="' + esc(p.budget || '') + '" placeholder="80K"></div><div><label class="fl">' + t('Source') + '</label><input class="in" id="f_src" value="' + esc(p.src || '') + '" placeholder="' + t('Where you found them') + '"></div></div>' +
     '<label class="fl">' + t('Notes') + '</label><textarea class="in" id="f_note">' + esc(p.note || '') + '</textarea>' +
@@ -2421,7 +2906,7 @@ function readCreatorForm() {
   readMore();
   var id = PF.id, o = id ? JSON.parse(JSON.stringify(S.P[id])) : {};
   o.id = id || '';
-  ['name', 'kind', 'stage', 'cat', 'email', 'phone', 'person', 'budget', 'src', 'note', 'code'].forEach(function (k) { o[k] = $('f_' + k).value; });
+  ['name', 'kind', 'stage', 'cat', 'email', 'phone', 'person', 'payTo', 'budget', 'src', 'note', 'code'].forEach(function (k) { o[k] = $('f_' + k).value; });
   PLAT.forEach(function (x) { o[x[0]] = $('f_' + x[0]).value; if (x[0] !== 'web') o[x[0] + 'F'] = $('f_' + x[0] + 'F').value; });
   o.more = PF.more.filter(function (m) { return String(m.u || '').trim(); }).map(function (m) { return { t: String(m.t || '').trim() || nameFromUrl(m.u) || t('Link'), u: m.u.trim() }; });
   return o;
@@ -2485,7 +2970,7 @@ function nextPick(pid) {
 function paySheet(id) {   // কিস্তিতে চাপলে — সব কাজ এক জায়গায়
   var k = S.K[id]; if (!k) return;
   var d = S.D[k.did] || {}, p = S.P[d.pid] || {};
-  var info = '<div class="kv"><span>' + t('Contract') + '</span><b>' + esc(d.title || '') + '</b></div><div class="kv"><span>' + t('Amount') + '</span><b>' + tk(payAmt(k)) + '</b></div>' +
+  var info = '<div class="kv"><span>' + t('Contract') + '</span><b>' + esc(dTitle(d)) + '</b></div><div class="kv"><span>' + t('Amount') + '</span><b>' + tk(payAmt(k)) + '</b></div>' +
     '<div class="kv"><span>' + t('Due on') + '</span><b>' + (k.due ? dLong(k.due) : '—') + '</b></div><div class="kv"><span>' + t('Who pays') + '</span><b>' + t(PMODE[k.mode] || '') + '</b></div>' +
     '<div class="kv"><span>' + t('Status') + '</span><b>' + payStatus(k) + '</b></div>' +
     (k.st === 'paid' ? '<div class="kv"><span>' + t('Method') + '</span><b>' + t(METHODS[k.method] || '—') + (k.ref ? ' · ' + esc(k.ref) : '') + '</b></div>' : '') +
@@ -2498,19 +2983,13 @@ function paidForm(id) {
   var k = S.K[id]; if (!k) return;
   var d = S.D[k.did] || {}, p = S.P[d.pid] || {};
   openSheet(t('Payment made') + ' — ' + esc(p.name || ''),
-    '<div class="note" style="margin-top:12px">' + esc(d.title || '') + ' · ' + esc(lbl(k.label)) + ' · ' + tk(k.amount) + (k.due ? ' · ' + dLong(k.due) : '') + '</div>' +
+    '<div class="note" style="margin-top:12px">' + esc(dTitle(d)) + ' · ' + esc(lbl(k.label)) + ' · ' + tk(k.amount) + (k.due ? ' · ' + dLong(k.due) : '') + '</div>' +
     '<div class="g2"><div><label class="fl">' + t('Paid on') + '</label><input class="in" type="date" id="pp_d" value="' + esc(k.st === 'unk' && k.due ? k.due : today()) + '"></div>' +
     '<div><label class="fl">' + t('Amount') + '</label><input class="in" type="number" min="0" id="pp_a" value="' + esc(k.amount) + '"></div></div>' +
     '<label class="fl">' + t('Method') + '</label>' + segH('pp_m', objOpts(METHODS), k.method || 'bank') +
     '<div class="g2"><div><label class="fl">' + t('Cheque / transaction no.') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="pp_r" value="' + esc(k.ref || '') + '"></div><div><label class="fl">' + t('Note') + '</label><input class="in" id="pp_n" value="' + esc(k.note || '') + '"></div></div>' +
     foot('', 'pp-save" data-id="' + esc(id)));
 }
-function accText(k) {
-  var d = S.D[k.did] || {}, p = S.P[d.pid] || {};
-  return t('Please arrange payment of {0} to {1} for "{2}" — {3}{4}.', tk(k.amount), p.name || '', d.title || '', lbl(k.label), k.due ? ' (' + t('due {0}', dLong(k.due)) + ')' : '') +
-    (p.phone ? '\n' + t('Contact') + ': ' + p.phone : '') + '\n— ' + (S.set.me || '');
-}
-
 /* ---------- একসাথে অনেকজন ---------- */
 function bulkParse(txt) {
   return String(txt || '').split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean).map(function (l) {
@@ -2789,7 +3268,7 @@ function renewForm(oldId) {
       return f(toN(y4) + add) + (sep ? sep + f(('0' + ((toN(y2) + add) % 100)).slice(-2)) : '');
     });
   };
-  d.title = yr(o.title) === o.title ? o.title + ' — ' + t('Renewal') : yr(o.title);
+  d.title = customTitle(o) ? yr(customTitle(o)) : '';   // নাম নিজে হয়; আলাদা নাম থাকলে সাল এক বাড়িয়ে
   var op = freePays(oldId), P = o.pplan ? JSON.parse(JSON.stringify(o.pplan)) : derivePlan(o, op);
   P.advPaid = false; P.advDate = ''; P.first = ''; delete P.manual;   // নতুন শুরু থেকে তারিখ নিজে
   var c = calc(o), ads = (S.AB[oldId] || [])[0];
@@ -2816,7 +3295,7 @@ function drawDealForm() {
     h += '<div class="muted" style="font-size:13px;margin-top:12px">' + t('Pick the type first.') + '</div>';
   } else {
     // শিরোনাম + মেয়াদ
-    h += '<label class="fl">' + t('Title') + ' *</label><input class="in" id="d_title" data-df value="' + esc(d.title) + '" placeholder="' + t('e.g. Annual contract 2026-27') + '">' +
+    h += '<label class="fl">' + t('Name') + ' <em>(' + t('optional — leave blank and it is named from the type and amount') + ')</em></label><input class="in" id="d_title" data-df value="' + esc(customTitle(d)) + '" placeholder="' + esc(autoTitle(d)) + '">' +
       '<div class="sh-sec">' + t('Term') + '</div>' +
       '<div class="g3"><div><label class="fl">' + t('Start') + '</label><input class="in" type="date" id="d_start" data-df value="' + esc(d.start || '') + '"></div>' +
       '<div><label class="fl">' + t('Length') + '</label>' + sel([['1', t('1 month')], ['3', t('3 months')], ['6', t('6 months')], ['12', t('1 year')], ['24', t('2 years')], ['', t('Custom')]], DF.len && [1, 3, 6, 12, 24].indexOf(DF.len) !== -1 ? String(DF.len) : '', 'id="d_len" data-df') + (W ? wasH(t('{0} months', N(W.term))) : '') + '</div>' +
@@ -2943,7 +3422,6 @@ function dealSave(a) {
   readDealForm();
   var d = DF.d;
   if (!d.model) { toast(t('Pick a contract type.')); return; }
-  if (!String(d.title || '').trim()) { toast(t('Enter a title.')); $('d_title').focus(); return; }
   if (d.start && d.end && d.end < d.start) { toast(t('The end date cannot be before the start.')); return; }
   if (d.model === 'per' && !num(d.rate)) { toast(t('Enter the amount per content.')); $('d_rate').focus(); return; }
   if (d.model !== 'per' && !num(d.total) && !confirm(t('No amount entered — save without payments?'))) return;
@@ -2992,7 +3470,7 @@ function adWForm(kind, o) {   // kind: _ad (চলতি বিজ্ঞাপ�
   if (months.indexOf(defM) === -1) months.push(defM);
   CF = { kind: kind, id: w ? w.id : '', did: did };
   openSheet((isAd ? (w ? t('Edit ad') : t('Change the running ad')) : (w ? t('Edit proof') : t('Add proof'))) + ' — ' + esc(p.name || ''),
-    '<div class="muted" style="font-size:13px;margin-top:12px">' + esc(d.title) + ' · ' + airtimeTxt(d.ad) + (d.ad && d.ad.where ? ' · ' + esc(d.ad.where) : '') + '</div>' +
+    '<div class="muted" style="font-size:13px;margin-top:12px">' + esc(dTitle(d)) + ' · ' + airtimeTxt(d.ad) + (d.ad && d.ad.where ? ' · ' + esc(d.ad.where) : '') + '</div>' +
     (isAd ? '<label class="fl">' + t('Ad name') + '</label><input class="in" id="w_title" value="' + esc(w ? w.title : '') + '" placeholder="' + t('e.g. Admission ad 2027') + '">' +
       '<div class="g2"><div><label class="fl">' + t('Video link') + '</label><input class="in" id="w_link" value="' + esc(w ? wLink(w) : '') + '" placeholder="' + t('Drive / YouTube link') + '"></div>' +
       '<div><label class="fl">' + t('Running since') + '</label><input class="in" type="date" id="w_date" value="' + esc(w ? w.date : today()) + '"></div></div>'
@@ -3019,12 +3497,13 @@ function adDeliverables(d, c) {
 }
 function adProofs(d, c) {
   var cm = curM();
-  var cells = c.pm.map(function (r) {
+  var allM = S.open['pm' + d.id], pm = allM ? c.pm : c.pm.filter(function (r) { return r.m <= mAdd(cm, 1); }), hid = c.pm.length - pm.length;
+  var cells = pm.map(function (r) {
     var slot = r.w ? '<button class="slot got" data-a="w-edit" data-id="' + esc(r.w.id) + '" title="' + esc(wLink(r.w)) + '">✓</button>'
       : r.st === 'future' || d.status !== 'active' ? '<span class="slot"></span>' : '<button class="slot" data-a="proof-new" data-did="' + esc(d.id) + '" data-m="' + r.m + '" title="' + t('Add proof') + '">+</button>';
     return '<div class="mo ' + (r.st === 'miss' ? 'short' : r.st === 'run' ? '' : r.st) + '" title="' + (r.st === 'pre' ? esc(t('Before this contract was added to PR Desk')) : '') + '"><div class="mh">' + mShort(r.m) + '<span>' + (r.st === 'ok' ? '✓' : r.st === 'miss' ? '!' : '') + '</span></div><div class="slots">' + slot + '</div></div>';
   }).join('');
-  return (c.pm.length ? '<div class="mgrid">' + cells + '</div>' : '<div class="muted" style="font-size:13px">' + t('No term set') + '</div>') +
+  return (c.pm.length ? '<div class="mgrid">' + cells + '</div>' + (hid || allM ? '<button class="btn xs ghost" style="margin-top:6px" data-a="more" data-k="pm' + esc(d.id) + '">' + (allM ? t('Show less') : t('{0} more months', N(hid))) + '</button>' : '') : '<div class="muted" style="font-size:13px">' + t('No term set') + '</div>') +
     (c.missProof ? '<div class="note warn" style="margin-top:10px">' + t('{0} month(s) without proof', N(c.missProof)) + '</div>' : '') +
     (!c.proofOn ? '<div class="muted" style="font-size:12px;margin-top:8px">' + t('Proof is optional for this contract — add it when you have it. To get reminders, turn it on in Edit contract.') + '</div>' : '') +
     (d.status === 'active' ? '<button class="btn sm pri w" style="margin-top:10px" data-a="proof-new" data-did="' + esc(d.id) + '" data-m="' + ((c.pm.filter(function (r) { return r.st === 'miss'; }).pop() || {}).m || (c.pm.some(function (r) { return r.m === cm; }) ? cm : '')) + '">' + icon('plus', 's') + t('Add proof') + '</button>' : '');
@@ -3051,7 +3530,6 @@ document.addEventListener('click', function (ev) {
     if (!d.items.length && DF.what === 'content') d.items.push({ name: 'Video', qty: d.model === 'per' ? 2 : 1, where: '', base: 0 });
     if (d.model === 'one') d.plan = 'total';
     if (d.model === 'install' && !num(DF.P.n)) DF.P.n = 4;
-    if (!d.title) { var y = (d.start || today()).slice(0, 4); d.title = d.model === 'one' ? t('One-off video {0}', y) : t('Contract {0}', y + '-' + String(+y.slice(2) + 1)); }
     if (!DF.manual) DF.pays = buildPays();
     drawDealForm();
   }
@@ -3452,7 +3930,7 @@ function monthlyReport() {
       }
       return got ? mrCell('ok', '✓ ' + (got > 1 ? t('{0} received', N(got)) : t('received'))) : mrCell('none', '·');
     }).join('');
-    return '<tr><td><div class="who click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name || '') + '</b><small>' + esc(d.title) + ' · ' + mrNeed(d, c) + '</small></div></div></td>' + cells + '</tr>';
+    return '<tr><td><div class="who click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '">' + av(p) + '<div style="min-width:0"><b>' + esc(p.name || '') + '</b><small>' + esc(dTitle(d)) + ' · ' + mrNeed(d, c) + '</small></div></div></td>' + cells + '</tr>';
   }).join('');
   var legend = '<div class="mr-leg">' +
     '<span><i class="mrc ok">✓</i>' + t('received (or proof given)') + '</span>' +
@@ -3481,7 +3959,7 @@ function tidyPage() {
     sec(t('Payments with unknown status'), t('Blank in the old sheet. If it was paid, press "Was paid"; otherwise "Still due".'), T.unk.length, T.unk.slice(0, S.open.tu ? 999 : 30).map(function (k) { return payRow(k); }).join('') + (T.unk.length > 30 && !S.open.tu ? '<button class="more" data-a="more" data-k="tu">' + t('Show all {0}', N(T.unk.length)) + '</button>' : '')) +
     sec(t('Contracts missing details'), t('Add the missing parts so payments and content can be tracked.'), T.inc.length, T.inc.map(function (d) {
       var p = S.P[d.pid] || {}, c = calc(d);
-      return '<div class="row">' + av(p) + '<div class="g click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><div class="t">' + esc(p.name || '') + ' <span>· ' + esc(d.title) + '</span></div><div class="s warn">' + t('Missing: {0}', c.missing.join(', ')) + '</div></div>' +
+      return '<div class="row">' + av(p) + '<div class="g click" data-go="#p/' + esc(d.pid) + '/' + esc(d.id) + '"><div class="t">' + esc(p.name || '') + ' <span>· ' + esc(dTitle(d)) + '</span></div><div class="s warn">' + t('Missing: {0}', c.missing.join(', ')) + '</div></div>' +
         '<div class="acts"><button class="btn sm pri" data-a="deal-edit" data-id="' + esc(d.id) + '">' + t('Fill in') + '</button><button class="btn sm ghost" data-a="deal-st" data-id="' + esc(d.id) + '" data-v="done">' + t('Mark ended') + '</button></div></div>';
     }).join('')) +
     sec(t('In talks, but no follow-up date'), t('Set a date so they come back on Today — or drop them.'), T.nonext.length, T.nonext.slice(0, S.open.tn ? 999 : 30).map(function (p) {
@@ -3503,8 +3981,9 @@ function settingsPage() {
     '<div><label class="fl">' + t('Theme (this device)') + '</label>' + segH('s_theme', [['dark', t('Dark')], ['light', t('Light')], ['auto', t('Auto')]], THEME, 'full') + '</div></div>' +
     '<div style="margin-top:14px;text-align:right"><button class="btn pri" data-a="set-gen">' + t('Save') + '</button></div></div>' +
     '<div class="card cpad"><h3>' + t('Reminders') + '</h3><div class="g2">' + nf('remindDays', 'Days before a payment', 0, 30) + nf('fuDays', 'Follow up after (days)', 1, 60) +
-    nf('contentDay', 'Day of month to flag missing content', 1, 28) + nf('endWarn', 'Days before a contract ends', 0, 120) + nf('weekGoal', 'New creators to find per week', 0, 200) + nf('signDays', 'Days to wait for a signed agreement', 1, 60) + '</div>' +
+    nf('contentDay', 'Day of month to flag missing content', 1, 28) + nf('endWarn', 'Days before a contract ends', 0, 120) + nf('renewDays', 'Ask about renewal (days before the end)', 7, 180) + nf('weekGoal', 'New creators to find per week', 0, 200) + nf('signDays', 'Days to wait for a signed agreement', 1, 60) + '</div>' +
     '<label class="fl">' + t('Who usually pays') + '</label>' + segH('s_payMode', objOpts(PMODE), s.payMode) +
+    '<label class="fl">' + t('Accounts WhatsApp number') + ' <em>(' + t('the payment message opens their chat directly') + ')</em></label><input class="in" id="s_accWa" value="' + esc(s.accWa || '') + '" placeholder="01…" style="max-width:260px">' +
     '<div style="margin-top:14px">' + sw('todo', 'Send tasks to To-Do', 'Follow-ups, payments (before and on the day), missing content, contract end') + sw('digest', 'Morning email', "Today's list at 7 am (skipped when empty)") + '</div>' +
     '<div style="margin-top:14px;text-align:right"><button class="btn pri" data-a="set-rem">' + t('Save') + '</button></div></div>' +
     '<div class="card cpad"><h3>' + t('Profile photos') + '</h3><div class="muted" style="font-size:13px;margin-top:6px">' + t('Taken from YouTube channels and Facebook pages. You can change any photo from the creator\'s profile.') + '</div>' +
@@ -4495,7 +4974,7 @@ function agImportOpen(pid, did) {
     '<div class="sh-sec">' + t('Or: an agreement made outside PR Desk') + '</div>';
   else h += '<div class="muted" style="font-size:12.5px;margin-top:6px">' + t('For an agreement made outside PR Desk (for example in Word) that the creator has signed and sent back.') + '</div>';
   h += '<input type="hidden" id="agi_pid" value="' + esc(pid) + '">' +
-    '<label class="fl">' + t('Contract') + '</label>' + sel([['', t('Not linked to a contract')]].concat(deals.map(function (d) { return [d.id, d.title + (d.start ? ' · ' + dShort(d.start) : '')]; })), d0 ? d0.id : '', 'id="agi_did"') +
+    '<label class="fl">' + t('Contract') + '</label>' + sel([['', t('Not linked to a contract')]].concat(deals.map(function (d) { return [d.id, dTitle(d) + (d.start ? ' · ' + dShort(d.start) : '')]; })), d0 ? d0.id : '', 'id="agi_did"') +
     '<label class="fl">' + t('Agreement number') + ' <em>(' + t('optional') + ')</em></label><input class="in" id="agi_ref" value="' + esc(refGuess) + '" placeholder="TEE/CCA/…" style="text-transform:uppercase">' +
     '<div class="g2"><div><label class="fl">' + t('Agreement date') + '</label><input class="in" type="date" id="agi_date" value="' + esc((d0 && d0.start) || today()) + '"></div>' +
     '<div><label class="fl">' + t('Date signed') + '</label><input class="in" type="date" id="agi_signed" value="' + today() + '"></div></div>' +
@@ -4643,8 +5122,11 @@ document.addEventListener('click', function (ev) {
     /* কনটেন্ট */
     case 'content-new': contentForm({ did: a.dataset.did || (S.page === 'profile' && S.did ? S.did : ''), m: a.dataset.m }); break;
     case 'content-edit': contentForm({ id: id }); break;
-    case 'cf-change': var keepM = $('cf_m') ? $('cf_m').value : ''; closeOv(); pickDeal(t('Whose content?'), function (did) { contentForm({ did: did, m: keepM }); }); break;
+    case 'cf-who': CF.did = id; CF.m = ''; cfDraw(); break;
+    case 'cf-other': var keepP = $('cf_paste') ? $('cf_paste').value : ''; closeOv(); pickDeal(t('Whose content?'), function (did) { contentForm({ did: did, paste: keepP }); }); break;
     case 'cf-save':
+      var badL = ['yt', 'fb', 'ig', 'tt', 'web', 'drive'].filter(function (x) { var v0 = $('cf_' + x).value.trim(); return v0 && !okUrl(v0); })[0];
+      if (badL) { $('cfBody').querySelector('details.cfmore').open = true; $('cf_' + badL).focus(); toast(t('This is not a full link: {0}', $('cf_' + badL).value.trim()), 5000); return; }
       var links = {}; PLAT.forEach(function (x) { var lv = $('cf_' + x[0]).value.trim(); if (lv) links[x[0]] = lv; });
       var cx = { id: CF.id, did: CF.did, month: $('cf_m') ? $('cf_m').value : ($('cf_date').value || today()).slice(0, 7), date: $('cf_date').value, item: $('cf_item') ? $('cf_item').value : '', title: $('cf_title').value,
                  drive: $('cf_drive').value.trim(), links: links, note: $('cf_note').value, paid: segVal('cf_paid') === '1' };
@@ -4799,10 +5281,15 @@ document.addEventListener('click', function (ev) {
 
     /* টাকা */
     case 'pay-open': paySheet(id); break;
-    case 'pay-req':
-      copyText(accText(S.K[id]));
-      api('apiPayAction', [id, 'req', {}], a).then(function (k) { upsert(S.pays, k); index(); closeOv(); rerender(); toast(t('Request copied — send it to accounts'), 6000); });
+    case 'pay-req': accSheet([id]); break;
+    case 'acc-msg': accSheet(String(a.dataset.ids || id || '').split(',').filter(Boolean)); break;
+    case 'am-copy': copyText($('am_txt').value).then(function () { toast(t('Copied — paste it to accounts')); }); accDone(a); break;
+    case 'am-wa': var accN = waNum(S.set.accWa || ''); window.open('https://wa.me/' + accN + '?text=' + encodeURIComponent($('am_txt').value), '_blank'); accDone(a); break;
+    case 'payto-edit': payToForm(id); break;
+    case 'payto-save':
+      api('apiSetPayTo', [id, $('pt_' + id).value], a).then(function (np) { upsert(S.partners, np); index(); toast(t('Saved')); if (AM && AM.ids) accSheet(AM.ids); else { closeOv(); rerender(); } });
       break;
+    case 'hm': S.hm = a.dataset.k === '0' ? '' : mAdd(S.hm || curM(), +a.dataset.k); if (S.hm === curM()) S.hm = ''; render(); window.scrollTo(0, 0); break;
     case 'pay-paid': paidForm(id); break;
     case 'pay-due': api('apiPayAction', [id, 'due', {}], a).then(function (k) { upsert(S.pays, k); index(); closeOv(); rerender(); toast(t('Marked as due')); }); break;
     case 'pp-save':
@@ -4810,10 +5297,7 @@ document.addEventListener('click', function (ev) {
         upsert(S.pays, k); index(); closeOv(); rerender(); toast(t('{0} paid — saved', tk(k.paidAmt || k.amount)));
       });
       break;
-    case 'copy-plan':
-      var lines = Array.prototype.map.call(document.querySelectorAll('.mon'), function (r) { return r.innerText.replace(/\n+/g, ' — '); });
-      copyText(t('PR payments for the next 6 months ({0}):', S.set.org || '') + '\n' + lines.join('\n')).then(function () { toast(t('Copied')); });
-      break;
+    case 'copy-plan': copyText(planText(3)).then(function () { toast(t('Copied')); }); break;
 
     /* নতুন খুঁজুন */
     case 'yt-search': FF.q = $('ffQ').value.trim() || kwOf(FF.cat, FF.lang); FF.min = +$('ffMin').value; ytRun(a, false); break;
@@ -4857,7 +5341,7 @@ document.addEventListener('click', function (ev) {
     case 'set-sw': a.classList.toggle('on'); break;
     case 'set-gen': saveSettings({ org: $('s_org').value, me: $('s_me').value }, a); break;
     case 'set-rem':
-      saveSettings({ remindDays: $('s_remindDays').value, fuDays: $('s_fuDays').value, endWarn: $('s_endWarn').value, weekGoal: $('s_weekGoal').value, contentDay: $('s_contentDay').value, signDays: $('s_signDays').value,
+      saveSettings({ renewDays: $('s_renewDays').value, accWa: $('s_accWa').value, remindDays: $('s_remindDays').value, fuDays: $('s_fuDays').value, endWarn: $('s_endWarn').value, weekGoal: $('s_weekGoal').value, contentDay: $('s_contentDay').value, signDays: $('s_signDays').value,
         payMode: segVal('s_payMode'), todo: document.querySelector('[data-k="todo"]').classList.contains('on'), digest: document.querySelector('[data-k="digest"]').classList.contains('on') }, a);
       break;
     case 'set-wa': saveSettings({ waBody: $('s_waBody').value }, a); break;
@@ -4882,7 +5366,8 @@ document.addEventListener('input', function (ev) {
   else if (tg.id === 'rfQ') { RF.wq = tg.value; var rp = tg.selectionStart; rerender(); var rn = $('rfQ'); if (rn) { rn.focus(); rn.setSelectionRange(rp, rp); } }
   else if (tg.id === 'rfTitle') { RF.title = tg.value; if ($('shMsg')) $('shMsg').textContent = shareText(shareRows().slice(0, 30)); }
   else if (tg.id === 'pr_body' || tg.id === 'pr_subj') { if ($('prPrev')) $('prPrev').innerHTML = letterPreview($('pr_body').value); }
-  else if (tg.classList && tg.classList.contains('cf-l')) { if (ev.inputType !== 'insertText' && ev.inputType !== 'deleteContentBackward') moveLink(tg); }   // পেস্ট করলে সঙ্গে সঙ্গে; লিখলে ঘর ছাড়ার পর
+  else if (tg.id === 'cf_paste') cfParse();
+  else if (tg.classList && tg.classList.contains('cf-l')) { if (ev.inputType !== 'insertText' && ev.inputType !== 'deleteContentBackward') moveLink(tg); cfFound(); }   // পেস্ট করলে সঙ্গে সঙ্গে; লিখলে ঘর ছাড়ার পর
   else if (tg.id === 'bkTxt') { var L = bulkParse(tg.value), dup = L.filter(function (x) { return findDup(x.name, [x.link]); }).length; $('bkPrev').textContent = L.length ? t('{0} found', N(L.length)) + (dup ? ' · ' + t('{0} already in your list (will be skipped)', N(dup)) : '') : ''; }
 });
 document.addEventListener('change', function (ev) {
@@ -4895,7 +5380,7 @@ document.addEventListener('change', function (ev) {
   else if (tg.id === 'rfSort') { RF.wsort = tg.value; rerender(); }
   else if (tg.id === 'rfA' || tg.id === 'rfB') { RF[tg.id === 'rfA' ? 'a' : 'b'] = tg.value; rerender(); }
   else if (tg.id === 'rfTitle') rerender();
-  else if (tg.classList && tg.classList.contains('cf-l')) moveLink(tg);
+  else if (tg.classList && tg.classList.contains('cf-l')) { moveLink(tg); cfFound(); }
   else if (tg.id === 'ph_file' && tg.files && tg.files[0]) {
     var fid = tg.getAttribute('data-id'), fu = URL.createObjectURL(tg.files[0]);
     toJpeg(fu).then(function (d) { URL.revokeObjectURL(fu); return setPhoto(fid, d, 'upload'); }).then(function () { toast(t('Photo saved')); }, function (e) { toast(srvMsg(e.message), 5000); });
